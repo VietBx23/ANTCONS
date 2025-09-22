@@ -123,7 +123,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-secondary relative">
+      <section className="relative">
         <ParallaxBackground 
             src="https://picsum.photos/seed/blueprint-bg/1920/1080"
             alt="background texture"
@@ -249,7 +249,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-secondary relative">
+      <section className="relative">
         <ParallaxBackground
             src="https://picsum.photos/seed/metal-bg/1920/1080"
             alt="background texture"
