@@ -42,7 +42,7 @@ export function Header() {
               "font-bold text-2xl font-headline transition-colors",
               isScrolled ? "text-foreground" : "text-white"
           )}>
-            ANTCONS
+            ANT<span className="text-primary">CONS</span>
           </span>
         </Link>
         <nav className="hidden items-center gap-1 md:flex">
@@ -51,10 +51,11 @@ export function Header() {
               key={link.href}
               href={link.href}
               className={cn(
-                "rounded-full px-4 py-2 text-sm font-medium transition-all duration-300",
-                pathname === link.href
-                  ? "bg-primary text-primary-foreground shadow-md"
-                  : isScrolled ? "text-muted-foreground hover:bg-secondary" : "text-gray-200 hover:bg-white/10"
+                "rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300",
+                 isScrolled 
+                    ? "text-foreground hover:text-primary"
+                    : "text-gray-200 hover:text-primary",
+                 pathname === link.href && "text-primary"
               )}
             >
               {link.label}
@@ -92,7 +93,7 @@ export function Header() {
                    <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
                     <Image src={logoUrl} alt="Antcons Logo" width={32} height={32} className="h-8 w-8" />
                     <span className="font-bold text-xl text-foreground font-headline">
-                      ANTCONS
+                      ANT<span className="text-primary">CONS</span>
                     </span>
                   </Link>
                    <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
