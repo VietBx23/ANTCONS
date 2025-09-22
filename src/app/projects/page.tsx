@@ -8,7 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { projects, projectCategories } from "@/lib/data";
 import { motion, AnimatePresence } from "framer-motion";
 import placeholderImages from "@/lib/placeholder-images.json";
-import { Info, Calendar, Maximize, MapPin } from "lucide-react";
+import { Calendar, Maximize, MapPin } from "lucide-react";
 
 
 export default function ProjectsPage() {
@@ -71,13 +71,14 @@ export default function ProjectsPage() {
                         <Image
                           src={projectImage.imageUrl}
                           alt={project.title}
+                          data-ai-hint={project.title.toLowerCase().split(' ').slice(0, 2).join(' ')}
                           fill
                           className="object-cover transition-transform duration-300 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
                          <Badge variant="secondary" className="absolute top-3 left-3">{project.category}</Badge>
                       </div>
-                      <div className="p-6 flex flex-col flex-grow">
+                      <div className="p-6 flex flex-col flex-grow bg-card">
                         <h3 className="text-xl font-bold mb-3">
                           {project.title}
                         </h3>

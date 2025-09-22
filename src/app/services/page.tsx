@@ -31,9 +31,7 @@ export default function ServicesPage() {
               return (
                 <div
                   key={service.title}
-                  className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${
-                    index % 2 !== 0 ? "lg:grid-flow-row-dense" : ""
-                  }`}
+                  className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16`}
                 >
                   <div
                     className={`space-y-6 ${
@@ -54,7 +52,9 @@ export default function ServicesPage() {
                       </Link>
                     </Button>
                   </div>
-                  <div className="relative h-[400px] w-full lg:h-[450px]">
+                  <div className={`relative h-[400px] w-full lg:h-[450px] ${
+                      index % 2 !== 0 ? "lg:col-start-1 lg:row-start-1" : ""
+                    }`}>
                     <Image
                       src={
                         serviceImage?.imageUrl ||

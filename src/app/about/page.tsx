@@ -34,7 +34,7 @@ export default function AboutPage() {
               <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
                 Chất lượng – Uy tín – Bền vững
               </h2>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground text-lg">
                 Antcons được thành lập từ năm 2010 với định hướng trở thành công
                 ty xây dựng hàng đầu Việt Nam, áp dụng những công nghệ tiên
                 tiến và quy trình quản lý chuyên nghiệp. Triết lý của chúng tôi
@@ -82,11 +82,11 @@ export default function AboutPage() {
               Nền Tảng Cho Mọi Thành Công
             </h2>
           </div>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {coreValues.map((value) => (
-              <Card key={value} className="text-center">
-                <CardContent className="p-6">
-                  <CheckCircle2 className="mx-auto h-10 w-10 text-accent mb-4" />
+              <Card key={value} className="text-center py-6">
+                <CardContent className="p-4">
+                  <CheckCircle2 className="mx-auto h-12 w-12 text-accent mb-4" />
                   <p className="text-lg font-semibold">{value}</p>
                 </CardContent>
               </Card>

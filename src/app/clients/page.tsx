@@ -43,11 +43,11 @@ export default function ClientsPage() {
                         <Star className="fill-current" />
                         <Star className="fill-current" />
                     </div>
-                    <q className="italic text-muted-foreground">
+                    <q className="italic text-muted-foreground text-base">
                       {testimonial.quote}
                     </q>
                   </CardContent>
-                  <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-secondary/50">
+                  <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-secondary">
                     <Avatar className="h-12 w-12">
                       <AvatarImage
                         src={testimonialImage?.imageUrl}
@@ -114,18 +114,18 @@ export default function ClientsPage() {
             </h2>
           </div>
            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-             <Card className="flex flex-col sm:flex-row items-center p-6 gap-6">
+             <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left">
                 <ShieldCheck className="w-16 h-16 text-accent flex-shrink-0" />
                 <div>
                   <h3 className="font-headline text-xl font-semibold">Chứng chỉ ISO 9001:2015</h3>
-                  <p className="text-muted-foreground mt-1">Hệ thống quản lý chất lượng đạt chuẩn quốc tế, đảm bảo quy trình làm việc chuyên nghiệp và hiệu quả.</p>
+                  <p className="text-muted-foreground mt-1">Hệ thống quản lý chất lượng đạt chuẩn quốc tế, đảm bảo quy trình chuyên nghiệp.</p>
                 </div>
              </Card>
-              <Card className="flex flex-col sm:flex-row items-center p-6 gap-6">
+              <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left">
                 <Award className="w-16 h-16 text-accent flex-shrink-0" />
                 <div>
-                  <h3 className="font-headline text-xl font-semibold">Chứng Chỉ Năng Lực Xây Dựng Hạng I</h3>
-                  <p className="text-muted-foreground mt-1">Minh chứng cho năng lực và kinh nghiệm của Antcons trong việc thực hiện các dự án quy mô lớn, phức tạp.</p>
+                  <h3 className="font-headline text-xl font-semibold">Năng Lực Xây Dựng Hạng I</h3>
+                  <p className="text-muted-foreground mt-1">Minh chứng năng lực và kinh nghiệm thực hiện các dự án quy mô lớn, phức tạp.</p>
                 </div>
              </Card>
            </div>

@@ -3,14 +3,8 @@ import Link from "next/link";
 import {
   ArrowRight,
   Award,
-  Building2,
   Check,
-  ChevronRight,
   ClipboardList,
-  HardHat,
-  Home as HomeIcon,
-  Paintbrush,
-  ShieldCheck,
   Star,
   Users,
 } from "lucide-react";
@@ -26,8 +20,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { Badge } from "@/components/ui/badge";
-import { featuredProjects, services, testimonials, partners } from "@/lib/data";
-import { AntconsLogo, CraneIcon } from "@/components/icons";
+import { featuredProjects, services, partners } from "@/lib/data";
 import placeholderImages from "@/lib/placeholder-images.json";
 import { MotionDiv } from "@/components/motion-div";
 
@@ -44,29 +37,29 @@ export default function HomePage() {
   const whyChooseUs = [
     {
       title: "Chất lượng hàng đầu",
-      description: "Chúng tôi cam kết sử dụng vật liệu tốt nhất và áp dụng tiêu chuẩn kỹ thuật cao nhất cho mọi công trình.",
+      description: "Cam kết vật liệu tốt nhất, tiêu chuẩn kỹ thuật cao nhất cho mọi công trình.",
       icon: Award
     },
     {
       title: "Đội ngũ chuyên nghiệp",
-      description: "Đội ngũ kiến trúc sư, kỹ sư giàu kinh nghiệm, nhiệt huyết và sáng tạo.",
+      description: "Kiến trúc sư, kỹ sư giàu kinh nghiệm, nhiệt huyết và không ngừng sáng tạo.",
       icon: Users
     },
     {
       title: "Tiến độ đảm bảo",
-      description: "Quy trình quản lý dự án chặt chẽ, đảm bảo hoàn thành đúng tiến độ đã cam kết.",
+      description: "Quy trình quản lý chặt chẽ, đảm bảo hoàn thành đúng tiến độ đã cam kết.",
       icon: ClipboardList
     },
     {
       title: "Chi phí hợp lý",
-      description: "Cung cấp các giải pháp tối ưu giúp khách hàng tiết kiệm chi phí mà vẫn đảm bảo chất lượng.",
+      description: "Giải pháp tối ưu giúp khách hàng tiết kiệm chi phí mà vẫn đảm bảo chất lượng.",
       icon: Check
     }
   ]
 
   return (
     <div className="flex flex-col min-h-[100dvh]">
-       <section className="relative w-full h-[90vh] md:h-screen flex items-center justify-center text-center text-white pt-20">
+       <section className="relative w-full h-screen flex items-center justify-center text-center text-white">
         <div className="absolute inset-0 bg-slate-900/60 z-10" />
         {heroImage && (
           <Image
@@ -91,7 +84,7 @@ export default function HomePage() {
             </MotionDiv>
             <MotionDiv variants={variants} transition={{ duration: 0.5, delay: 0.2 }}>
               <h1 className="font-bold tracking-tighter text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
-                Antcons – Đồng Hành Cùng Mọi Công Trình
+                Antcons – <span className="text-accent">Đồng Hành</span> Cùng Mọi Công Trình
               </h1>
             </MotionDiv>
             <MotionDiv variants={variants} transition={{ duration: 0.5, delay: 0.4 }}>
@@ -101,10 +94,10 @@ export default function HomePage() {
             </MotionDiv>
             <MotionDiv variants={variants} transition={{ duration: 0.5, delay: 0.6 }}>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-lg transition-transform hover:scale-105">
+              <Button asChild size="lg" className="font-bold shadow-lg transition-transform hover:scale-105">
                 <Link href="/contact">Yêu cầu báo giá</Link>
               </Button>
-              <Button asChild size="lg" variant="secondary" className="bg-white/20 text-white backdrop-blur-sm border border-white/30 hover:bg-white/30 shadow-lg transition-transform hover:scale-105">
+              <Button asChild size="lg" variant="outline" className="bg-transparent text-white border-white hover:bg-white hover:text-primary shadow-lg transition-transform hover:scale-105">
                 <Link href="/services">Khám phá dịch vụ</Link>
               </Button>
             </div>
@@ -113,10 +106,36 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section>
+        <div className="container px-4 md:px-6">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="relative h-[450px] rounded-xl overflow-hidden shadow-lg order-last lg:order-first">
+               <Image
+                src="https://picsum.photos/seed/about-main/600/800"
+                alt="Antcons Team"
+                data-ai-hint="construction team"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="space-y-6">
+              <Badge variant="outline">Về chúng tôi</Badge>
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Chất lượng – Uy tín – Bền vững</h2>
+              <p className="text-muted-foreground text-lg">
+                Với hơn 10 năm kinh nghiệm, Antcons tự hào là đơn vị tổng thầu uy tín, mang đến các giải pháp xây dựng toàn diện, áp dụng công nghệ tiên tiến và quy trình quản lý chuyên nghiệp, kiến tạo nên những công trình vượt thời gian.
+              </p>
+               <Button asChild variant="outline">
+                <Link href="/about">Tìm hiểu thêm <ArrowRight className="ml-2 h-4 w-4" /></Link>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <div className="text-center space-y-4 mb-12">
-            <Badge variant="outline" className="text-sm">Dịch vụ chính</Badge>
+            <Badge variant="outline">Dịch vụ chính</Badge>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
               Giải pháp toàn diện
             </h2>
@@ -124,19 +143,19 @@ export default function HomePage() {
               Chúng tôi cung cấp các giải pháp chuyên nghiệp, đáp ứng mọi nhu cầu xây dựng của bạn.
             </p>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {services.slice(0, 4).map((service, index) => {
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {services.slice(0, 4).map((service) => {
               const Icon = service.icon;
               return (
-                <Card key={service.title} className="text-center group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-0 bg-transparent shadow-none">
-                  <CardHeader className="p-0">
-                    <div className="mx-auto bg-primary/10 text-primary rounded-full p-4 w-fit group-hover:scale-110 group-hover:bg-primary group-hover:text-primary-foreground transition-all duration-300">
+                <Card key={service.title} className="text-center group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border bg-background">
+                  <CardHeader>
+                    <div className="mx-auto bg-primary text-primary-foreground rounded-full p-4 w-fit group-hover:scale-110 group-hover:bg-accent group-hover:text-accent-foreground transition-all duration-300">
                       <Icon className="h-8 w-8" />
                     </div>
-                    <CardTitle className="pt-4 text-lg">{service.title}</CardTitle>
+                    <CardTitle className="pt-4 text-xl">{service.title}</CardTitle>
                   </CardHeader>
-                  <CardContent className="p-0 pt-2">
-                    <p className="text-muted-foreground text-sm">{service.description}</p>
+                  <CardContent>
+                    <p className="text-muted-foreground">{service.description}</p>
                   </CardContent>
                 </Card>
               );
@@ -148,7 +167,7 @@ export default function HomePage() {
       <section>
         <div className="container px-4 md:px-6">
           <div className="text-center space-y-4 mb-12">
-            <Badge variant="outline" className="text-sm">Dự án</Badge>
+            <Badge variant="outline">Dự án</Badge>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
               Dự Án Tiêu Biểu
             </h2>
@@ -182,7 +201,7 @@ export default function HomePage() {
                             />
                              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
                           </div>
-                          <div className="p-4 bg-background">
+                          <div className="p-4 bg-card">
                             <Badge variant="secondary" className="mb-2">{project.category}</Badge>
                             <h3 className="font-bold text-lg group-hover:text-primary transition-colors">{project.title}</h3>
                             <p className="text-sm text-muted-foreground">{project.info.location}</p>
@@ -208,7 +227,7 @@ export default function HomePage() {
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
            <div className="text-center space-y-4 mb-12">
-            <Badge variant="outline" className="text-sm">Tại sao chọn Antcons</Badge>
+            <Badge variant="outline">Tại sao chọn Antcons</Badge>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
               Sự Khác Biệt Tạo Nên Uy Tín
             </h2>
@@ -219,7 +238,7 @@ export default function HomePage() {
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4 max-w-6xl mx-auto">
              {whyChooseUs.map((item) => (
                 <div key={item.title} className="flex items-start gap-4">
-                  <div className="bg-primary/10 text-primary p-3 rounded-full">
+                  <div className="bg-primary text-primary-foreground p-3 rounded-full">
                     <item.icon className="w-6 h-6"/>
                   </div>
                   <div>
@@ -260,7 +279,7 @@ export default function HomePage() {
                     <p className="text-muted-foreground">Giám đốc, Công ty ABC</p>
                   </div>
               </div>
-              <Button asChild variant="outline">
+              <Button asChild variant="link" className="p-0 h-auto text-base">
                 <Link href="/clients">Xem thêm đánh giá <ArrowRight className="ml-2 h-4 w-4" /></Link>
               </Button>
             </div>
