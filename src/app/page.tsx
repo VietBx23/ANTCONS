@@ -135,18 +135,21 @@ export default function HomePage() {
             variants={staggeredFadeIn}
             className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4"
           >
-            {achievements.map((achievement) => (
+            {achievements.map((achievement) => {
+              const Icon = achievement.icon;
+              return (
               <MotionDiv
                 variants={fadeIn}
                 key={achievement.label}
                 className="text-center p-6 rounded-lg bg-card shadow-sm border"
               >
+                <Icon className="h-12 w-12 text-primary mx-auto mb-4" />
                 <div className="text-4xl lg:text-5xl font-bold text-primary">
                   <AnimatedNumber value={achievement.value} />{achievement.suffix}
                 </div>
                 <p className="text-muted-foreground mt-2">{achievement.label}</p>
               </MotionDiv>
-            ))}
+            )})}
           </MotionDiv>
         </div>
       </section>
@@ -514,10 +517,4 @@ export default function HomePage() {
     </div>
   );
 }
-    
-
-    
-
-    
-
     
