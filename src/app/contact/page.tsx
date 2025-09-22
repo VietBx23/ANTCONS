@@ -21,9 +21,9 @@ export default function ContactPage() {
         <div className="container px-4 md:px-6">
           <div className="grid lg:grid-cols-5 gap-12">
             <div className="lg:col-span-3">
-                <Badge variant="outline">Yêu cầu báo giá</Badge>
+                <Badge variant="outline">Gửi yêu cầu</Badge>
                 <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl mt-2 mb-6">
-                    Gửi Yêu Cầu Của Bạn
+                    Mọi thắc mắc hoặc khen ngợi, vui lòng gọi: 0934.038.567 hoặc điền vào biểu mẫu sau
                 </h2>
                 <Card>
                     <CardContent className="p-6">
@@ -42,21 +42,22 @@ export default function ContactPage() {
                             <MapPin className="h-6 w-6 text-accent flex-shrink-0 mt-1" />
                             <div>
                                 <h3 className="font-semibold">Địa chỉ văn phòng</h3>
-                                <p className="text-muted-foreground">123 Đường ABC, Phường XYZ, Quận 1, Thành phố Hồ Chí Minh</p>
+                                <p className="text-muted-foreground">49 Đường số 8, Bình Hưng Hòa, Quận Bình Tân, HCM</p>
                             </div>
                         </div>
                         <div className="flex items-start gap-4">
                             <Phone className="h-6 w-6 text-accent flex-shrink-0 mt-1" />
                             <div>
                                 <h3 className="font-semibold">Hotline</h3>
-                                <a href="tel:0987654321" className="text-muted-foreground hover:text-primary">0987 654 321</a>
+                                <a href="tel:0934038567" className="text-muted-foreground hover:text-primary">0934-038-567</a>
                             </div>
                         </div>
                          <div className="flex items-start gap-4">
                             <Mail className="h-6 w-6 text-accent flex-shrink-0 mt-1" />
                             <div>
                                 <h3 className="font-semibold">Email hỗ trợ</h3>
-                                <a href="mailto:info@antcons.vn" className="text-muted-foreground hover:text-primary">info@antcons.vn</a>
+                                <a href="mailto:antcons68@gmail.com" className="text-muted-foreground hover:text-primary">antcons68@gmail.com</a>
+                                <p className="text-sm text-muted-foreground mt-1">Để ứng tuyển, vui lòng gửi CV về địa chỉ email này.</p>
                             </div>
                         </div>
                     </div>
@@ -67,7 +68,7 @@ export default function ContactPage() {
                     </h3>
                     <div className="overflow-hidden rounded-lg border">
                     <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.447176473017!2d106.70014891533413!3d10.77701399232077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f4977465067%3A0x6d82e185e78696d0!2zQml0ZXhjbyBGaW5hbmNpYWwgVG93ZXIg!5e0!3m2!1sen!2s!4v1678886568864!5m2!1sen!2s"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.124578132926!2d106.6006248153342!3d10.80164899230438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752be358a69d67%3A0x889355a605897e68!2zNDkgxJAuIFPhu5EgOCwgQsOsbmggSMawbmcgSMOyYSwgQsOsbmggVMOibiwgVGjDoG5oIHBo4buRIEjhu5MgQ2jDrSBNaW5oLCBWaeG7h3QgTmFt!5e0!3m2!1sen!2s!4v1689843657321!5m2!1sen!2s"
                         width="100%"
                         height="300"
                         style={{ border: 0 }}

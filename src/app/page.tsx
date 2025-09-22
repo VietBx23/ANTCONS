@@ -7,6 +7,19 @@ import {
   ClipboardList,
   Star,
   Users,
+  MessageCircle,
+  PenTool,
+  FileText,
+  Construction,
+  CheckCircle,
+  Key,
+  Calendar,
+  Building2,
+  ThumbsUp,
+  ShieldCheck,
+  Gem,
+  LifeBuoy,
+  CalendarDays,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -20,7 +33,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { Badge } from "@/components/ui/badge";
-import { featuredProjects, services, partners, testimonials } from "@/lib/data";
+import { featuredProjects, services, partners, testimonials, teamMembers, newsArticles, workflowSteps, achievements, commitments } from "@/lib/data";
 import placeholderImages from "@/lib/placeholder-images.json";
 import { MotionDiv } from "@/components/motion-div";
 
@@ -135,6 +148,60 @@ export default function HomePage() {
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <div className="text-center space-y-4 mb-12">
+            <Badge variant="outline">Quy trình làm việc</Badge>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              Minh Bạch & Rõ Ràng
+            </h2>
+            <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
+              Khách hàng dễ dàng hình dung cách Antcons triển khai một dự án.
+            </p>
+          </div>
+          <div className="relative">
+            <div className="absolute left-1/2 top-8 bottom-8 w-0.5 bg-border -translate-x-1/2 hidden md:block"></div>
+            <div className="grid md:grid-cols-2 gap-x-16 gap-y-12">
+              {workflowSteps.map((step, index) => {
+                const Icon = step.icon;
+                return (
+                  <div
+                    key={step.title}
+                    className={`flex gap-6 items-start ${index % 2 === 1 ? "md:flex-row-reverse" : ""}`}
+                  >
+                    <div className="bg-background border-4 border-secondary p-4 rounded-full relative">
+                      <Icon className="h-8 w-8 text-primary" />
+                      <div className="absolute top-1/2 -translate-y-1/2 w-4 h-0.5 bg-border hidden md:block" style={index % 2 === 1 ? {left: "100%"} : {right: "100%"}}></div>
+                    </div>
+                    <div className={index % 2 === 1 ? "text-left md:text-right" : "text-left"}>
+                      <h3 className="font-bold text-lg">{step.title}</h3>
+                      <p className="text-muted-foreground mt-1">{step.description}</p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+         <div className="container px-4 md:px-6">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {achievements.map((achievement) => {
+              const Icon = achievement.icon;
+              return (
+                <div key={achievement.label} className="text-center">
+                  <Icon className="h-12 w-12 text-accent mx-auto mb-4" />
+                  <p className="text-4xl font-bold">{achievement.value}</p>
+                  <p className="text-muted-foreground mt-1">{achievement.label}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-secondary">
+        <div className="container px-4 md:px-6">
+          <div className="text-center space-y-4 mb-12">
             <Badge variant="outline">Dịch vụ chính</Badge>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
               Giải pháp toàn diện
@@ -226,28 +293,123 @@ export default function HomePage() {
       
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
-           <div className="text-center space-y-4 mb-12">
-            <Badge variant="outline">Tại sao chọn Antcons</Badge>
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-              Sự Khác Biệt Tạo Nên Uy Tín
+          <div className="mx-auto max-w-3xl text-center space-y-4">
+            <Badge variant="outline">Đội ngũ chuyên gia</Badge>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
+              Con Người Là Yếu Tố Then Chốt
             </h2>
-            <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
-              Chúng tôi không chỉ xây dựng công trình, chúng tôi kiến tạo niềm tin và giá trị bền vững.
+            <p className="text-muted-foreground md:text-xl">
+              Chúng tôi tự hào sở hữu đội ngũ kỹ sư, kiến trúc sư và chuyên gia
+              giàu kinh nghiệm, nhiệt huyết và không ngừng học hỏi.
             </p>
           </div>
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4 max-w-6xl mx-auto">
-             {whyChooseUs.map((item) => (
-                <div key={item.title} className="flex items-start gap-4">
-                  <div className="bg-primary text-primary-foreground p-3 rounded-full">
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {teamMembers.map((member) => {
+              const memberImage = placeholderImages.placeholderImages.find(
+                (img) => img.id === member.imageId
+              );
+              return (
+                <Card key={member.name} className="overflow-hidden text-center group">
+                  <div className="relative h-64 w-full">
+                    <Image
+                      src={memberImage?.imageUrl || "https://picsum.photos/seed/team/400/400"}
+                      alt={member.name}
+                      data-ai-hint={memberImage?.imageHint}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                  <CardHeader className="p-4">
+                    <CardTitle className="text-lg">
+                      {member.name}
+                    </CardTitle>
+                    <p className="text-primary font-semibold text-sm">
+                      {member.role}
+                    </p>
+                  </CardHeader>
+                </Card>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="container px-4 md:px-6">
+           <div className="text-center space-y-4 mb-12">
+            <Badge variant="outline">Cam kết</Badge>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              Sự An Tâm Của Khách Hàng Là Ưu Tiên
+            </h2>
+          </div>
+          <div className="grid gap-8 md:grid-cols-2 max-w-4xl mx-auto">
+             {commitments.map((item) => (
+                <Card key={item.title} className="flex items-start gap-4 p-6">
+                  <div className="bg-primary/10 text-primary p-3 rounded-full">
                     <item.icon className="w-6 h-6"/>
                   </div>
                   <div>
                     <h3 className="font-bold text-lg mb-1">{item.title}</h3>
                     <p className="text-muted-foreground">{item.description}</p>
                   </div>
-                </div>
+                </Card>
             ))}
           </div>
+        </div>
+      </section>
+
+       <section className="bg-secondary">
+        <div className="container px-4 md:px-6">
+           <div className="text-center space-y-4 mb-12">
+            <Badge variant="outline">Tin tức & kiến thức</Badge>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              Cập nhật cùng Antcons
+            </h2>
+             <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
+              Những bài viết mới nhất về xu hướng, kinh nghiệm và công nghệ trong ngành xây dựng.
+            </p>
+          </div>
+          <div className="grid lg:grid-cols-3 gap-8">
+              {newsArticles.map((article) => {
+                 const articleImage = placeholderImages.placeholderImages.find(
+                  (img) => img.id === article.imageId
+                );
+                return (
+                  <Card key={article.title} className="flex flex-col overflow-hidden group">
+                     <Link href="/news" className="block">
+                      <div className="relative aspect-video">
+                        <Image
+                          src={articleImage?.imageUrl || "https://picsum.photos/seed/news/400/250"}
+                          alt={article.title}
+                          data-ai-hint={articleImage?.imageHint}
+                          fill
+                          className="object-cover group-hover:scale-105 transition-transform duration-300"
+                        />
+                      </div>
+                    </Link>
+                    <div className="flex flex-col p-6 flex-grow">
+                        <Badge variant="outline" className="w-fit">{article.category}</Badge>
+                        <h3 className="font-headline text-lg font-bold mt-2 mb-2 group-hover:text-primary transition-colors">
+                            <Link href="/news">{article.title}</Link>
+                        </h3>
+                        <div className="text-sm text-muted-foreground flex items-center gap-2 mb-3">
+                            <CalendarDays className="h-4 w-4" />
+                            <span>{article.date}</span>
+                        </div>
+                        <p className="text-muted-foreground text-sm flex-grow">{article.excerpt}</p>
+                        <Button variant="link" asChild className="p-0 h-auto self-start mt-4 text-sm">
+                           <Link href="/news">Đọc thêm <ArrowRight className="h-4 w-4 ml-1" /></Link>
+                        </Button>
+                    </div>
+                  </Card>
+                )
+              })}
+            </div>
+             <div className="text-center mt-12">
+                <Button asChild size="lg">
+                    <Link href="/news">Xem tất cả tin tức <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                </Button>
+            </div>
         </div>
       </section>
 

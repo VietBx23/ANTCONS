@@ -7,7 +7,20 @@ import {
   Home,
   Factory,
   Landmark,
-  Icon
+  Icon,
+  MessageCircle,
+  PenTool,
+  FileText,
+  Construction,
+  CheckCircle,
+  Key,
+  Calendar,
+  Building,
+  ThumbsUp,
+  ShieldCheck,
+  Award,
+  Gem,
+  LifeBuoy
 } from "lucide-react";
 import { CraneIcon } from "@/components/icons";
 
@@ -207,3 +220,82 @@ export const newsArticles = [
         excerpt: "Công nghệ in 3D đang cách mạng hóa ngành xây dựng, giúp rút ngắn thời gian thi công và tạo ra những kiến trúc phức tạp một cách dễ dàng."
     }
 ]
+
+export const workflowSteps = [
+  {
+    icon: MessageCircle,
+    title: "Tư vấn & Tiếp nhận",
+    description: "Lắng nghe nhu cầu, tư vấn giải pháp sơ bộ và tiếp nhận thông tin dự án từ khách hàng.",
+  },
+  {
+    icon: PenTool,
+    title: "Thiết kế & Báo giá",
+    description: "Phát triển phương án thiết kế chi tiết và lập dự toán, báo giá minh bạch, rõ ràng.",
+  },
+  {
+    icon: FileText,
+    title: "Ký kết hợp đồng",
+    description: "Thống nhất các điều khoản, ký kết hợp đồng thi công để đảm bảo quyền lợi đôi bên.",
+  },
+  {
+    icon: Construction,
+    title: "Triển khai Thi công",
+    description: "Tổ chức thi công chuyên nghiệp, giám sát chặt chẽ, đảm bảo an toàn và tiến độ.",
+  },
+  {
+    icon: CheckCircle,
+    title: "Nghiệm thu & Hoàn thiện",
+    description: "Kiểm tra chất lượng công trình, hoàn thiện các chi tiết cuối cùng trước khi bàn giao.",
+  },
+  {
+    icon: Key,
+    title: "Bàn giao & Bảo hành",
+    description: "Bàn giao công trình đúng hẹn và kích hoạt chính sách bảo hành, bảo trì dài hạn.",
+  },
+];
+
+export const achievements = [
+  {
+    icon: Calendar,
+    value: "10+",
+    label: "Năm kinh nghiệm",
+  },
+  {
+    icon: Building,
+    value: "200+",
+    label: "Công trình đã hoàn thành",
+  },
+  {
+    icon: Users,
+    value: "50+",
+    label: "Đối tác chiến lược",
+  },
+  {
+    icon: ThumbsUp,
+    value: "95%",
+    label: "Khách hàng hài lòng",
+  },
+];
+
+export const commitments = [
+  {
+    icon: ShieldCheck,
+    title: "An toàn lao động tuyệt đối",
+    description: "Tuân thủ nghiêm ngặt các quy định về an toàn, đảm bảo môi trường làm việc an toàn cho tất cả mọi người.",
+  },
+  {
+    icon: Award,
+    title: "Bảo hành công trình dài hạn",
+    description: "Cung cấp chính sách bảo hành rõ ràng, minh bạch, đồng hành cùng khách hàng sau khi bàn giao.",
+  },
+  {
+    icon: Gem,
+    title: "Sử dụng vật liệu chính hãng",
+    description: "Cam kết sử dụng vật liệu đúng chủng loại, nguồn gốc xuất xứ rõ ràng, chất lượng đảm bảo.",
+  },
+  {
+    icon: LifeBuoy,
+    title: "Tư vấn miễn phí trọn đời",
+    description: "Sẵn sàng hỗ trợ, tư vấn mọi vấn đề liên quan đến công trình ngay cả sau khi đã hết thời gian bảo hành.",
+  },
+];

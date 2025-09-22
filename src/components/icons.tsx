@@ -4,22 +4,22 @@ export function AntconsLogo(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
       width="40"
-      height="40"
-      viewBox="0 0 40 40"
+      height="41"
+      viewBox="0 0 40 41"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       {...props}
     >
       <path
-        d="M20 0L40 11.547V34.641L20 40L0 34.641V11.547L20 0Z"
+        d="M20 0.5L40 12.047V35.141L20 40.5L0 35.141V12.047L20 0.5Z"
         fill="currentColor"
       />
       <path
-        d="M20 5.3L34.2857 13.4V26.6L20 34.7L5.71429 26.6V13.4L20 5.3Z"
+        d="M20 5.8L34.2857 13.9V27.1L20 35.2L5.71429 27.1V13.9L20 5.8Z"
         fill="#E8F0FE"
       />
       <path
-        d="M12.8 25.5V15.5H15.4L20.1 22.4L24.8 15.5H27.2V25.5H24.8V17.9L20.5 24.5H19.7L15.4 17.9V25.5H12.8Z"
+        d="M12.8 26V16H15.4L20.1 22.9L24.8 16H27.2V26H24.8V18.4L20.5 25H19.7L15.4 18.4V26H12.8Z"
         fill="#0A2540"
       />
     </svg>
