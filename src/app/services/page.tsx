@@ -1,12 +1,15 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { services } from "@/lib/data";
-import placeholderImages from "@/lib/placeholder-images.json";
+import placeholderImagesData from "@/lib/placeholder-images.json";
 import { ArrowRight } from "lucide-react";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
+
+const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function ServicesPage() {
   return (
@@ -38,7 +41,7 @@ export default function ServicesPage() {
         <div className="container px-4 md:px-6">
           <div className="space-y-20">
             {services.map((service, index) => {
-              const serviceImage = placeholderImages.placeholderImages.find(
+              const serviceImage = placeholderImages.find(
                 (img) => img.id === service.imageId
               );
               return (

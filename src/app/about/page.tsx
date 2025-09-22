@@ -1,12 +1,14 @@
+
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { teamMembers } from "@/lib/data";
-import placeholderImages from "@/lib/placeholder-images.json";
+import placeholderImagesData from "@/lib/placeholder-images.json";
 import { CheckCircle2 } from "lucide-react";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
 
+const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function AboutPage() {
   const coreValues = [
@@ -163,7 +165,7 @@ export default function AboutPage() {
             transition={{ staggerChildren: 0.1 }}
             className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {teamMembers.map((member) => {
-              const memberImage = placeholderImages.placeholderImages.find(
+              const memberImage = placeholderImages.find(
                 (img) => img.id === member.imageId
               );
               return (

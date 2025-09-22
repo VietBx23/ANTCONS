@@ -1,13 +1,16 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { newsArticles } from "@/lib/data";
-import placeholderImages from "@/lib/placeholder-images.json";
+import placeholderImagesData from "@/lib/placeholder-images.json";
 import { ArrowRight, CalendarDays } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
+
+const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function NewsPage() {
   const featuredArticle = newsArticles[0];
@@ -50,7 +53,7 @@ export default function NewsPage() {
                 Bài viết mới nhất
               </h2>
               {newsArticles.map((article) => {
-                 const articleImage = placeholderImages.placeholderImages.find(
+                 const articleImage = placeholderImages.find(
                   (img) => img.id === article.imageId
                 );
                 return (

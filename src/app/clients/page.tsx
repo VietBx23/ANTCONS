@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -10,10 +11,12 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { testimonials, partners } from "@/lib/data";
-import placeholderImages from "@/lib/placeholder-images.json";
+import placeholderImagesData from "@/lib/placeholder-images.json";
 import { Award, ShieldCheck, Star } from "lucide-react";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
+
+const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function ClientsPage() {
   return (
@@ -72,7 +75,7 @@ export default function ClientsPage() {
             >
               <CarouselContent>
                 {testimonials.map((testimonial) => {
-                  const testimonialImage = placeholderImages.placeholderImages.find(
+                  const testimonialImage = placeholderImages.find(
                     (img) => img.id === testimonial.imageId
                   );
                   return (
@@ -151,7 +154,7 @@ export default function ClientsPage() {
             transition={{ staggerChildren: 0.1 }}
             className="flex flex-wrap justify-center items-center gap-8 md:gap-12 lg:gap-16">
             {partners.map((partner) => {
-              const partnerImage = placeholderImages.placeholderImages.find(
+              const partnerImage = placeholderImages.find(
                 (img) => img.id === partner.imageId
               );
               return (

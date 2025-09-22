@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -7,9 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { projects, projectCategories } from "@/lib/data";
 import { motion, AnimatePresence } from "framer-motion";
-import placeholderImages from "@/lib/placeholder-images.json";
+import placeholderImagesData from "@/lib/placeholder-images.json";
 import { Calendar, Maximize, MapPin } from "lucide-react";
 
+const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function ProjectsPage() {
   const [activeCategory, setActiveCategory] = useState("Tất cả");
@@ -52,7 +54,7 @@ export default function ProjectsPage() {
           <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <AnimatePresence>
               {filteredProjects.map((project, index) => {
-                 const projectImage = placeholderImages.placeholderImages.find(
+                 const projectImage = placeholderImages.find(
                     (img) => img.id === project.imageId
                   ) || { imageUrl: project.imageId };
 
