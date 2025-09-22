@@ -52,10 +52,10 @@ export function Header() {
               href={link.href}
               className={cn(
                 "rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300",
-                 isScrolled 
-                    ? "text-foreground hover:text-primary"
-                    : "text-gray-200 hover:text-primary",
-                 pathname === link.href && "text-primary"
+                "hover:text-primary",
+                pathname === link.href
+                  ? "text-primary"
+                  : isScrolled ? "text-foreground" : "text-gray-200"
               )}
             >
               {link.label}
