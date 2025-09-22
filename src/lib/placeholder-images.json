@@ -2,171 +2,177 @@
   "placeholderImages": [
     {
       "id": "hero-1",
-      "description": "Modern building exterior at dusk",
-      "imageUrl": "https://picsum.photos/seed/hero1/1920/1080",
-      "imageHint": "modern architecture"
+      "description": "Architectural sketch of a modern building",
+      "imageUrl": "https://picsum.photos/seed/arch-sketch/1920/1080",
+      "imageHint": "architectural sketch"
     },
     {
       "id": "project-residential-1",
-      "description": "Modern villa with pool",
-      "imageUrl": "https://picsum.photos/seed/res1/600/400",
+      "description": "Modern villa exterior at dusk",
+      "imageUrl": "https://picsum.photos/seed/modern-villa/600/400",
       "imageHint": "modern villa"
     },
     {
       "id": "project-residential-2",
-      "description": "Suburban family house",
-      "imageUrl": "https://picsum.photos/seed/res2/600/400",
-      "imageHint": "family house"
+      "description": "Interior of a luxury apartment living room",
+      "imageUrl": "https://picsum.photos/seed/luxury-apartment/600/400",
+      "imageHint": "luxury apartment"
     },
     {
       "id": "project-office-1",
-      "description": "Glass skyscraper office building",
-      "imageUrl": "https://picsum.photos/seed/office1/600/400",
+      "description": "Glass facade of a modern office building",
+      "imageUrl": "https://picsum.photos/seed/glass-facade/600/400",
       "imageHint": "office building"
     },
     {
       "id": "project-office-2",
-      "description": "Modern low-rise office campus",
-      "imageUrl": "https://picsum.photos/seed/office2/600/400",
-      "imageHint": "office campus"
+      "description": "Bright and open modern office interior",
+      "imageUrl": "https://picsum.photos/seed/office-interior/600/400",
+      "imageHint": "office interior"
     },
     {
       "id": "project-industrial-1",
-      "description": "Large industrial warehouse",
-      "imageUrl": "https://picsum.photos/seed/ind1/600/400",
-      "imageHint": "industrial warehouse"
+      "description": "Large construction site with cranes",
+      "imageUrl": "https://picsum.photos/seed/construction-site/600/400",
+      "imageHint": "construction site"
     },
     {
       "id": "project-industrial-2",
-      "description": "Factory building with smokestacks",
-      "imageUrl": "https://picsum.photos/seed/ind2/600/400",
-      "imageHint": "factory building"
+      "description": "Interior of a modern factory warehouse",
+      "imageUrl": "https://picsum.photos/seed/factory-interior/600/400",
+      "imageHint": "factory interior"
     },
     {
       "id": "project-infra-1",
-      "description": "Pedestrian bridge",
-      "imageUrl": "https://picsum.photos/seed/infra1/600/400",
-      "imageHint": "pedestrian bridge"
+      "description": "Newly constructed highway overpass",
+      "imageUrl": "https://picsum.photos/seed/highway-overpass/600/400",
+      "imageHint": "highway overpass"
     },
      {
       "id": "project-infra-2",
-      "description": "Bridge construction",
-      "imageUrl": "https://picsum.photos/seed/infra2/600/400",
+      "description": "Workers constructing a bridge",
+      "imageUrl": "https://picsum.photos/seed/bridge-construction/600/400",
       "imageHint": "bridge construction"
     },
     {
       "id": "testimonial-1",
-      "description": "Portrait of a smiling man",
-      "imageUrl": "https://picsum.photos/seed/person1/100/100",
+      "description": "Portrait of a male client",
+      "imageUrl": "https://picsum.photos/seed/male-client/100/100",
       "imageHint": "man portrait"
     },
     {
       "id": "testimonial-2",
-      "description": "Portrait of a smiling woman",
-      "imageUrl": "https://picsum.photos/seed/person2/100/100",
+      "description": "Portrait of a female property developer",
+      "imageUrl": "https://picsum.photos/seed/female-developer/100/100",
       "imageHint": "woman portrait"
     },
     {
       "id": "testimonial-3",
-      "description": "Portrait of a person in business attire",
-      "imageUrl": "https://picsum.photos/seed/person3/100/100",
-      "imageHint": "business person"
+      "description": "Portrait of a male CEO in a suit",
+      "imageUrl": "https://picsum.photos/seed/male-ceo/100/100",
+      "imageHint": "ceo portrait"
     },
     {
       "id": "partner-vingroup",
       "description": "Vingroup logo",
-      "imageUrl": "https://picsum.photos/seed/vingroup/140/60",
+      "imageUrl": "https://picsum.photos/seed/vingroup-logo/140/60",
       "imageHint": "vingroup logo"
     },
     {
       "id": "partner-novaland",
       "description": "Novaland logo",
-      "imageUrl": "https://picsum.photos/seed/novaland/140/60",
+      "imageUrl": "https://picsum.photos/seed/novaland-logo/140/60",
       "imageHint": "novaland logo"
     },
     {
       "id": "partner-sungroup",
       "description": "SunGroup logo",
-      "imageUrl": "https://picsum.photos/seed/sungroup/140/60",
+      "imageUrl": "https://picsum.photos/seed/sungroup-logo/140/60",
       "imageHint": "sungroup logo"
     },
     {
       "id": "partner-other1",
-      "description": "Generic partner logo 1",
-      "imageUrl": "https://picsum.photos/seed/partner1/140/60",
-      "imageHint": "company logo"
+      "description": "Hoa Phat Group logo",
+      "imageUrl": "https://picsum.photos/seed/hoaphat-logo/140/60",
+      "imageHint": "steel company"
     },
     {
       "id": "partner-other2",
-      "description": "Generic partner logo 2",
-      "imageUrl": "https://picsum.photos/seed/partner2/140/60",
-      "imageHint": "company logo"
+      "description": "Coteccons logo",
+      "imageUrl": "https://picsum.photos/seed/coteccons-logo/140/60",
+      "imageHint": "construction company"
     },
     {
       "id": "team-1",
-      "description": "Portrait of a male architect",
-      "imageUrl": "https://picsum.photos/seed/team1/400/400",
+      "description": "Portrait of a senior male architect",
+      "imageUrl": "https://picsum.photos/seed/male-architect/400/400",
       "imageHint": "male architect"
     },
     {
       "id": "team-2",
-      "description": "Portrait of a female engineer",
-      "imageUrl": "https://picsum.photos/seed/team2/400/400",
+      "description": "Portrait of a female civil engineer",
+      "imageUrl": "https://picsum.photos/seed/female-engineer/400/400",
       "imageHint": "female engineer"
     },
     {
       "id": "team-3",
-      "description": "Portrait of a project manager",
-      "imageUrl": "https://picsum.photos/seed/team3/400/400",
+      "description": "Portrait of a construction project manager",
+      "imageUrl": "https://picsum.photos/seed/project-manager/400/400",
       "imageHint": "project manager"
     },
     {
       "id": "team-4",
-      "description": "Portrait of a construction worker",
-      "imageUrl": "https://picsum.photos/seed/team4/400/400",
-      "imageHint": "construction worker"
+      "description": "Portrait of a female interior designer",
+      "imageUrl": "https://picsum.photos/seed/interior-designer/400/400",
+      "imageHint": "interior designer"
     },
     {
       "id": "service-design",
-      "description": "3D architectural rendering",
-      "imageUrl": "https://picsum.photos/seed/servicedesign/600/400",
-      "imageHint": "architectural rendering"
+      "description": "Architects reviewing blueprints in an office",
+      "imageUrl": "https://picsum.photos/seed/architect-blueprints/600/400",
+      "imageHint": "architects blueprints"
     },
     {
       "id": "service-construction",
-      "description": "Building under construction",
-      "imageUrl": "https://picsum.photos/seed/servicecon/600/400",
+      "description": "Crane on a high-rise building construction site",
+      "imageUrl": "https://picsum.photos/seed/highrise-construction/600/400",
       "imageHint": "building construction"
     },
     {
       "id": "service-interior",
-      "description": "Modern living room interior",
-      "imageUrl": "https://picsum.photos/seed/serviceint/600/400",
-      "imageHint": "modern interior"
+      "description": "Workers installing fixtures in a modern kitchen",
+      "imageUrl": "https://picsum.photos/seed/interior-fitting/600/400",
+      "imageHint": "interior fitting"
     },
     {
       "id": "service-consulting",
-      "description": "Engineers reviewing blueprints",
-      "imageUrl": "https://picsum.photos/seed/serviceconsult/600/400",
-      "imageHint": "engineers blueprints"
+      "description": "Engineer in a hard hat inspecting a construction site",
+      "imageUrl": "https://picsum.photos/seed/site-inspection/600/400",
+      "imageHint": "site inspection"
     },
     {
       "id": "news-1",
-      "description": "Sustainable building materials",
-      "imageUrl": "https://picsum.photos/seed/news1/400/250",
-      "imageHint": "sustainable materials"
+      "description": "Eco-friendly building with green walls",
+      "imageUrl": "https://picsum.photos/seed/green-building/400/250",
+      "imageHint": "green building"
     },
     {
       "id": "news-2",
-      "description": "Smart home technology",
-      "imageUrl": "https://picsum.photos/seed/news2/400/250",
-      "imageHint": "smart home"
+      "description": "Robotic arm in a modern factory",
+      "imageUrl": "https://picsum.photos/seed/construction-tech/400/250",
+      "imageHint": "construction technology"
     },
     {
       "id": "news-3",
-      "description": "Construction worker with hard hat",
-      "imageUrl": "https://picsum.photos/seed/news3/400/250",
-      "imageHint": "construction worker"
+      "description": "Two construction workers shaking hands on site",
+      "imageUrl": "https://picsum.photos/seed/construction-deal/400/250",
+      "imageHint": "construction workers"
+    },
+    {
+      "id": "about-story",
+      "description": "A team of architects and engineers in a meeting",
+      "imageUrl": "https://picsum.photos/seed/arch-team-meeting/600/800",
+      "imageHint": "team meeting"
     }
   ]
 }
