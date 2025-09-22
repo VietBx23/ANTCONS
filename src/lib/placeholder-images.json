@@ -3,9 +3,9 @@
   "placeholderImages": [
     {
       "id": "hero-main",
-      "description": "A stunning wide shot of a modern architectural building with clean lines and a beautiful sky.",
-      "imageUrl": "https://picsum.photos/seed/hero-architect/1920/1080",
-      "imageHint": "modern architecture"
+      "description": "A close-up image of construction blueprints, a helmet, and tools on a table.",
+      "imageUrl": "https://picsum.photos/seed/construct-plan/1920/1080",
+      "imageHint": "construction blueprints"
     },
     {
       "id": "project-residential-1",
@@ -186,6 +186,12 @@
       "description": "A diverse team of professionals collaborating around a table with blueprints.",
       "imageUrl": "https://picsum.photos/seed/team-collaboration/600/800",
       "imageHint": "team collaboration"
+    },
+    {
+      "id": "about-main",
+      "description": "A diverse team of professionals collaborating around a table with blueprints.",
+      "imageUrl": "https://picsum.photos/seed/about-main/600/800",
+      "imageHint": "team meeting"
     }
   ]
 }
