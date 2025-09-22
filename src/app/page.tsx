@@ -114,7 +114,7 @@ export default function HomePage() {
                 className="text-center p-6 rounded-lg bg-background shadow-sm"
               >
                 <div className="text-4xl lg:text-5xl font-bold text-primary">
-                  <AnimatedNumber value={achievement.value} />+
+                  <AnimatedNumber value={achievement.value} />{achievement.suffix}
                 </div>
                 <p className="text-muted-foreground mt-2">{achievement.label}</p>
               </MotionDiv>

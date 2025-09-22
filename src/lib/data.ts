@@ -257,23 +257,27 @@ export const workflowSteps = [
 export const achievements = [
   {
     icon: Calendar,
-    value: "10+",
+    value: 10,
     label: "Năm kinh nghiệm",
+    suffix: "+"
   },
   {
     icon: Building,
-    value: "200+",
+    value: 200,
     label: "Công trình đã hoàn thành",
+    suffix: "+"
   },
   {
     icon: Users,
-    value: "50+",
+    value: 50,
     label: "Đối tác chiến lược",
+    suffix: "+"
   },
   {
     icon: ThumbsUp,
-    value: "95%",
+    value: 95,
     label: "Khách hàng hài lòng",
+    suffix: "%"
   },
 ];
 
