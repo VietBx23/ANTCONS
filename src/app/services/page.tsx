@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { services } from "@/lib/data";
 import placeholderImages from "@/lib/placeholder-images.json";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
 
@@ -93,36 +93,17 @@ export default function ServicesPage() {
       
       <section className="bg-primary text-primary-foreground">
         <div className="container px-4 md:px-6">
-          <MotionDiv 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ staggerChildren: 0.2 }}
-            className="grid md:grid-cols-2 gap-8 items-center">
-            <MotionDiv variants={variants} className="space-y-4">
+           <div className="max-w-3xl mx-auto text-center space-y-6">
               <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
-                Trực Quan Hóa Dự Án Của Bạn Với AI
+                Sẵn sàng để bắt đầu dự án của bạn?
               </h2>
               <p className="text-primary-foreground/80 md:text-lg">
-                Tải lên bản vẽ và mô tả ý tưởng của bạn, công nghệ AI của chúng tôi sẽ tạo ra một hình ảnh trực quan về công trình hoàn thiện. Trải nghiệm tương lai của ngành xây dựng ngay hôm nay!
+                Hãy để Antcons đồng hành cùng bạn kiến tạo nên những công trình mơ ước. Liên hệ ngay với chúng tôi để nhận được sự tư vấn chuyên nghiệp và báo giá chi tiết nhất.
               </p>
-              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold gap-2">
-                <Link href="/ai-visualizer">
-                  <Sparkles className="h-5 w-5" />
-                  Thử Ngay AI Visualizer
-                </Link>
+              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-lg transition-transform hover:scale-105">
+                <Link href="/contact">Liên hệ ngay</Link>
               </Button>
-            </MotionDiv>
-            <MotionDiv variants={variants} className="relative aspect-video rounded-xl overflow-hidden shadow-2xl">
-                 <Image
-                    src="https://picsum.photos/seed/aiviz/600/338"
-                    alt="AI Visualization"
-                    data-ai-hint="futuristic architecture"
-                    fill
-                    className="object-cover"
-                  />
-            </MotionDiv>
-          </MotionDiv>
+            </div>
         </div>
       </section>
     </div>

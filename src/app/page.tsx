@@ -51,23 +51,24 @@ export default function HomePage() {
           <MotionDiv 
             initial="hidden"
             animate="visible"
+            transition={{ staggerChildren: 0.2 }}
             className="max-w-4xl mx-auto space-y-6">
-            <MotionDiv variants={variants} custom={0}>
+            <MotionDiv variants={variants}>
               <Badge variant="secondary" className="text-sm backdrop-blur-sm bg-white/20 text-white border-white/30">
                 Kiến tạo công trình – Xây dựng tương lai
               </Badge>
             </MotionDiv>
-            <MotionDiv variants={variants} custom={1}>
+            <MotionDiv variants={variants}>
               <h1 className="font-bold tracking-tighter text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
                 Antcons – <span className="text-accent">Đồng Hành</span> Cùng Mọi Công Trình
               </h1>
             </MotionDiv>
-            <MotionDiv variants={variants} custom={2}>
+            <MotionDiv variants={variants}>
               <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto">
                 Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự án, từ thiết kế đến thi công hoàn thiện.
               </p>
             </MotionDiv>
-            <MotionDiv variants={variants} custom={3}>
+            <MotionDiv variants={variants}>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="font-bold shadow-lg transition-transform hover:scale-105">
                 <Link href="/contact">Yêu cầu báo giá</Link>

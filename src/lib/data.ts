@@ -12,7 +12,6 @@ import {
   PenTool,
   FileText,
   Construction,
-  CheckCircle,
   Key,
   Calendar,
   Building,
@@ -243,14 +242,9 @@ export const workflowSteps = [
     description: "Tổ chức thi công chuyên nghiệp, giám sát chặt chẽ, đảm bảo an toàn và tiến độ.",
   },
   {
-    icon: CheckCircle,
-    title: "Nghiệm thu & Hoàn thiện",
-    description: "Kiểm tra chất lượng công trình, hoàn thiện các chi tiết cuối cùng trước khi bàn giao.",
-  },
-  {
     icon: Key,
-    title: "Bàn giao & Bảo hành",
-    description: "Bàn giao công trình đúng hẹn và kích hoạt chính sách bảo hành, bảo trì dài hạn.",
+    title: "Nghiệm thu & Bàn giao",
+    description: "Nghiệm thu, kiểm tra chất lượng công trình, hoàn thiện các chi tiết cuối cùng và bàn giao.",
   },
 ];
 

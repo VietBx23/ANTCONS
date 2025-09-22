@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, X, Sparkles } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -42,7 +42,7 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-4">
            <Button asChild className="hidden md:flex bg-accent hover:bg-accent/90 text-accent-foreground gap-2">
-            <Link href="/ai-visualizer"><Sparkles className="h-4 w-4" /> AI Visualizer</Link>
+             <Link href="/contact"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
           </Button>
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
@@ -82,7 +82,7 @@ export function Header() {
                     </Link>
                   ))}
                    <Button asChild className="w-full bg-accent hover:bg-accent/90 text-accent-foreground gap-2 mt-4">
-                    <Link href="/ai-visualizer"><Sparkles className="h-4 w-4" /> AI Visualizer</Link>
+                     <Link href="/contact"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
                   </Button>
                 </nav>
               </div>
