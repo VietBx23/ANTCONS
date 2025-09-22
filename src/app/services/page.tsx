@@ -11,7 +11,7 @@ export default function ServicesPage() {
     <div className="bg-background pt-16">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
-          <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
             Dịch Vụ Của Chúng Tôi
           </h1>
           <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
@@ -40,8 +40,8 @@ export default function ServicesPage() {
                       index % 2 !== 0 ? "lg:col-start-2" : ""
                     }`}
                   >
-                    <Badge variant="outline">{service.title}</Badge>
-                    <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+                    <Badge variant="outline" className="text-primary border-primary">{service.title}</Badge>
+                    <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
                       {service.title}
                     </h2>
                     <p className="text-muted-foreground text-lg">
@@ -77,7 +77,7 @@ export default function ServicesPage() {
         <div className="container px-4 md:px-6">
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="space-y-4">
-              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
                 Trực Quan Hóa Dự Án Của Bạn Với AI
               </h2>
               <p className="text-primary-foreground/80 md:text-lg">

@@ -17,7 +17,7 @@ export default function AboutPage() {
     <div className="bg-background pt-16">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
-          <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
             Về Antcons
           </h1>
           <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
@@ -31,7 +31,7 @@ export default function AboutPage() {
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
             <div className="space-y-6">
               <Badge variant="outline">Câu chuyện thương hiệu</Badge>
-              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
                 Chất lượng – Uy tín – Bền vững
               </h2>
               <p className="text-muted-foreground">
@@ -44,7 +44,7 @@ export default function AboutPage() {
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <h3 className="font-headline text-xl font-semibold mb-2">Tầm nhìn</h3>
+                  <h3 className="text-xl font-semibold mb-2">Tầm nhìn</h3>
                   <p className="text-muted-foreground">
                     Trở thành thương hiệu dẫn đầu trong ngành xây dựng tại Việt
                     Nam và vươn tầm khu vực, tiên phong trong các giải pháp
@@ -52,7 +52,7 @@ export default function AboutPage() {
                   </p>
                 </div>
                 <div>
-                  <h3 className="font-headline text-xl font-semibold mb-2">Sứ mệnh</h3>
+                  <h3 className="text-xl font-semibold mb-2">Sứ mệnh</h3>
                   <p className="text-muted-foreground">
                     Mang đến giải pháp xây dựng hiện đại, an toàn, tiết kiệm
                     chi phí và tối ưu công năng cho mọi khách hàng, góp phần
@@ -78,7 +78,7 @@ export default function AboutPage() {
         <div className="container px-4 md:px-6">
           <div className="mx-auto max-w-3xl text-center space-y-4">
             <Badge variant="outline">Giá trị cốt lõi</Badge>
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
               Nền Tảng Cho Mọi Thành Công
             </h2>
           </div>
@@ -87,7 +87,7 @@ export default function AboutPage() {
               <Card key={value} className="text-center">
                 <CardContent className="p-6">
                   <CheckCircle2 className="mx-auto h-10 w-10 text-accent mb-4" />
-                  <p className="font-headline text-lg font-semibold">{value}</p>
+                  <p className="text-lg font-semibold">{value}</p>
                 </CardContent>
               </Card>
             ))}
@@ -99,7 +99,7 @@ export default function AboutPage() {
         <div className="container px-4 md:px-6">
           <div className="mx-auto max-w-3xl text-center space-y-4">
             <Badge variant="outline">Đội ngũ chuyên gia</Badge>
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
               Con Người Là Yếu Tố Then Chốt
             </h2>
             <p className="text-muted-foreground md:text-xl">
@@ -124,10 +124,10 @@ export default function AboutPage() {
                     />
                   </div>
                   <CardHeader className="p-4">
-                    <CardTitle className="font-headline text-lg">
+                    <CardTitle className="text-lg">
                       {member.name}
                     </CardTitle>
-                    <p className="text-accent font-semibold text-sm">
+                    <p className="text-primary font-semibold text-sm">
                       {member.role}
                     </p>
                   </CardHeader>

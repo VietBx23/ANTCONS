@@ -7,6 +7,9 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { projects, projectCategories } from "@/lib/data";
 import { motion, AnimatePresence } from "framer-motion";
+import placeholderImages from "@/lib/placeholder-images.json";
+import { Info, Calendar, Maximize, MapPin } from "lucide-react";
+
 
 export default function ProjectsPage() {
   const [activeCategory, setActiveCategory] = useState("Tất cả");
@@ -20,7 +23,7 @@ export default function ProjectsPage() {
     <div className="bg-background pt-16">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
-          <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
             Dự Án Của Chúng Tôi
           </h1>
           <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
@@ -46,45 +49,59 @@ export default function ProjectsPage() {
             ))}
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <AnimatePresence>
-              {filteredProjects.map((project, index) => (
+              {filteredProjects.map((project, index) => {
+                 const projectImage = placeholderImages.placeholderImages.find(
+                    (img) => img.id === project.imageId
+                  ) || { imageUrl: project.imageId };
+
+                 return (
                 <motion.div
-                  key={project.title}
+                  key={`${activeCategory}-${project.title}`}
                   layout
                   initial={{ opacity: 0, scale: 0.8 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.8 }}
-                  transition={{ duration: 0.3, delay: index * 0.05 }}
+                  transition={{ duration: 0.4, ease: "easeInOut" }}
                 >
-                  <Card className="overflow-hidden group h-full">
-                    <CardContent className="p-0">
+                  <Card className="overflow-hidden group h-full flex flex-col">
+                    <CardContent className="p-0 flex-grow flex flex-col">
                       <div className="relative aspect-video">
                         <Image
-                          src={project.imageId}
+                          src={projectImage.imageUrl}
                           alt={project.title}
                           fill
                           className="object-cover transition-transform duration-300 group-hover:scale-105"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+                         <Badge variant="secondary" className="absolute top-3 left-3">{project.category}</Badge>
                       </div>
-                      <div className="p-6">
-                        <Badge variant="secondary">{project.category}</Badge>
-                        <h3 className="font-headline text-xl font-bold mt-2 mb-3">
+                      <div className="p-6 flex flex-col flex-grow">
+                        <h3 className="text-xl font-bold mb-3">
                           {project.title}
                         </h3>
-                        <div className="text-sm text-muted-foreground space-y-2">
-                           <p><strong>Diện tích:</strong> {project.info.area}</p>
-                           <p><strong>Thời gian:</strong> {project.info.duration}</p>
-                           <p><strong>Vị trí:</strong> {project.info.location}</p>
+                        <div className="text-sm text-muted-foreground space-y-3 mt-auto">
+                           <div className="flex items-center gap-2">
+                             <Maximize className="w-4 h-4 text-primary"/>
+                             <span><strong>Diện tích:</strong> {project.info.area}</span>
+                           </div>
+                           <div className="flex items-center gap-2">
+                            <Calendar className="w-4 h-4 text-primary"/>
+                            <span><strong>Thời gian:</strong> {project.info.duration}</span>
+                           </div>
+                           <div className="flex items-center gap-2">
+                            <MapPin className="w-4 h-4 text-primary"/>
+                            <span><strong>Vị trí:</strong> {project.info.location}</span>
+                           </div>
                         </div>
                       </div>
                     </CardContent>
                   </Card>
                 </motion.div>
-              ))}
+              )})}
             </AnimatePresence>
-          </div>
+          </motion.div>
            {filteredProjects.length === 0 && (
             <div className="text-center py-16 text-muted-foreground">
               <p>Không có dự án nào trong danh mục này.</p>
