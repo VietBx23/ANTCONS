@@ -48,7 +48,7 @@ const heroVariants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.8,
+      duration: 1,
       ease: "easeInOut",
     },
   },
@@ -73,7 +73,7 @@ export default function HomePage() {
                   <div className="absolute inset-0 bg-black/60 z-10" />
                   <Image
                     src={slide.imageUrl}
-                    alt={slide.description}
+                    alt={slide.alt}
                     data-ai-hint={slide.imageHint}
                     fill
                     className="object-cover"
@@ -87,16 +87,13 @@ export default function HomePage() {
                       className="max-w-4xl mx-auto space-y-6"
                     >
                       <MotionDiv variants={heroVariants}>
-                        <h1 className="font-headline tracking-tight text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
-                          Kiến Tạo Tương Lai,
-                          <br />
-                          <span className="text-primary">Xây Dựng Đẳng Cấp</span>
+                        <h1 className="font-headline tracking-tight text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight"
+                         dangerouslySetInnerHTML={{ __html: slide.title || "" }}>
                         </h1>
                       </MotionDiv>
                       <MotionDiv variants={heroVariants}>
                         <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto">
-                          Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự
-                          án, từ thiết kế đến thi công hoàn thiện.
+                          {slide.description}
                         </p>
                       </MotionDiv>
                       <MotionDiv variants={heroVariants}>
@@ -129,7 +126,7 @@ export default function HomePage() {
         </Carousel>
       </section>
 
-      <section>
+      <section className="pt-8">
         <div className="container px-4 md:px-6">
           <MotionDiv
             initial="hidden"
@@ -158,7 +155,6 @@ export default function HomePage() {
         src="https://picsum.photos/seed/blueprint-bg/1920/1080"
         alt="background texture"
         data-ai-hint="blueprint drawing"
-        className="opacity-[0.08]"
       />
 
       <section>
@@ -225,7 +221,6 @@ export default function HomePage() {
         src="https://picsum.photos/seed/metal-bg/1920/1080"
         alt="background texture"
         data-ai-hint="metal texture"
-        className="opacity-[0.08]"
       />
 
       <section>
@@ -335,7 +330,6 @@ export default function HomePage() {
         src="https://picsum.photos/seed/concrete-bg/1920/1080"
         alt="background texture"
         data-ai-hint="concrete texture"
-        className="opacity-[0.08]"
       />
 
       <section>
@@ -396,7 +390,6 @@ export default function HomePage() {
         src="https://picsum.photos/seed/wood-bg/1920/1080"
         alt="background texture"
         data-ai-hint="wood texture"
-        className="opacity-[0.08]"
       />
 
       <section>
@@ -521,6 +514,8 @@ export default function HomePage() {
     </div>
   );
 }
+    
+
     
 
     
