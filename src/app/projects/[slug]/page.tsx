@@ -68,16 +68,16 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
                 className="grid lg:grid-cols-3 gap-12"
             >
                 <MotionDiv variants={variants} className="lg:col-span-2">
-                    <Carousel className="w-full mb-8">
+                    <Carousel className="w-full mb-8 rounded-lg overflow-hidden border shadow-lg">
                         <CarouselContent>
                             {project.images.map(imageId => {
                                 const image = placeholderImages.find(img => img.id === imageId);
                                 return (
                                     <CarouselItem key={imageId}>
-                                        <div className="aspect-video relative rounded-lg overflow-hidden border">
+                                        <div className="aspect-video relative">
                                             <Image 
                                                 src={image?.imageUrl || `https://picsum.photos/seed/${imageId}/800/450`}
-                                                alt={image?.description || project.title}
+                                                alt={image?.alt || project.title}
                                                 data-ai-hint={image?.imageHint}
                                                 fill
                                                 className="object-cover"
@@ -87,8 +87,8 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
                                 )
                             })}
                         </CarouselContent>
-                         <CarouselPrevious className="hidden sm:flex -left-4" />
-                         <CarouselNext className="hidden sm:flex -right-4" />
+                         <CarouselPrevious className="hidden sm:flex left-4" />
+                         <CarouselNext className="hidden sm:flex right-4" />
                     </Carousel>
                     <div className="prose prose-lg max-w-none text-muted-foreground">
                         <h2 className="text-2xl font-bold text-foreground mb-4">Mô tả dự án</h2>
@@ -98,29 +98,29 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
 
                 <MotionDiv variants={variants} className="lg:col-span-1">
                     <div className="sticky top-24">
-                        <Card className="bg-card border">
+                        <Card className="bg-card border shadow-sm">
                             <CardHeader>
                                 <CardTitle>Thông tin chi tiết</CardTitle>
                             </CardHeader>
                             <CardContent className="space-y-4">
-                               <div className="flex items-center gap-3">
-                                 <Maximize className="w-5 h-5 text-primary flex-shrink-0"/>
+                               <div className="flex items-start gap-3">
+                                 <Maximize className="w-5 h-5 text-primary flex-shrink-0 mt-1"/>
                                  <div>
-                                    <span className="font-semibold">Diện tích:</span>
+                                    <h3 className="font-semibold text-card-foreground">Diện tích:</h3>
                                     <p className="text-muted-foreground">{project.info.area}</p>
                                  </div>
                                </div>
-                               <div className="flex items-center gap-3">
-                                <Calendar className="w-5 h-5 text-primary flex-shrink-0"/>
+                               <div className="flex items-start gap-3">
+                                <Calendar className="w-5 h-5 text-primary flex-shrink-0 mt-1"/>
                                  <div>
-                                    <span className="font-semibold">Thời gian:</span>
+                                    <h3 className="font-semibold text-card-foreground">Thời gian:</h3>
                                     <p className="text-muted-foreground">{project.info.duration}</p>
                                  </div>
                                </div>
-                               <div className="flex items-center gap-3">
-                                <MapPin className="w-5 h-5 text-primary flex-shrink-0"/>
+                               <div className="flex items-start gap-3">
+                                <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-1"/>
                                  <div>
-                                    <span className="font-semibold">Vị trí:</span>
+                                    <h3 className="font-semibold text-card-foreground">Vị trí:</h3>
                                     <p className="text-muted-foreground">{project.info.location}</p>
                                  </div>
                                </div>
@@ -146,7 +146,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
                     const projectImage = placeholderImages.find(img => img.id === p.imageId);
                     return (
                         <Link key={p.slug} href={`/projects/${p.slug}`} className="block group">
-                          <Card className="overflow-hidden shadow-lg bg-card border h-full">
+                          <Card className="overflow-hidden shadow-lg bg-card border h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                             <CardContent className="p-0">
                               <div className="relative aspect-[4/3]">
                                 <Image
