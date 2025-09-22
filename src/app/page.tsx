@@ -159,7 +159,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/blueprint-bg/1920/1080"
+        src="https://wallpapers.com/images/hd/construction-background-03659pnre0vs29gf.jpg"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -225,7 +225,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/metal-bg/1920/1080"
+        src="https://png.pngtree.com/thumb_back/fh260/background/20240726/pngtree-the-hoisting-crane-working-begins-building-construction-site-image_15927094.jpg"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -334,7 +334,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/concrete-bg/1920/1080"
+        src="https://images.wallpaperscraft.com/image/single/building_construction_city_849772_3840x2160.jpg"
         alt="background with concrete texture"
         data-ai-hint="concrete texture"
       />
@@ -394,7 +394,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/wood-bg/1920/1080"
+        src="https://t4.ftcdn.net/jpg/03/00/13/51/360_F_300135186_OLvr4cgD5uiiidmPKXh5dtn2we2oWDbl.jpg"
         alt="background with wood texture"
         data-ai-hint="wood texture"
       />
