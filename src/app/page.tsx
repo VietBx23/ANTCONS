@@ -4,6 +4,7 @@ import {
   ArrowRight,
   Award,
   Building2,
+  Check,
   ChevronRight,
   ClipboardList,
   HardHat,
@@ -11,6 +12,7 @@ import {
   Paintbrush,
   ShieldCheck,
   Star,
+  Users,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -39,9 +41,32 @@ const variants = {
 };
 
 export default function HomePage() {
+  const whyChooseUs = [
+    {
+      title: "Chất lượng hàng đầu",
+      description: "Chúng tôi cam kết sử dụng vật liệu tốt nhất và áp dụng tiêu chuẩn kỹ thuật cao nhất cho mọi công trình.",
+      icon: Award
+    },
+    {
+      title: "Đội ngũ chuyên nghiệp",
+      description: "Đội ngũ kiến trúc sư, kỹ sư giàu kinh nghiệm, nhiệt huyết và sáng tạo.",
+      icon: Users
+    },
+    {
+      title: "Tiến độ đảm bảo",
+      description: "Quy trình quản lý dự án chặt chẽ, đảm bảo hoàn thành đúng tiến độ đã cam kết.",
+      icon: ClipboardList
+    },
+    {
+      title: "Chi phí hợp lý",
+      description: "Cung cấp các giải pháp tối ưu giúp khách hàng tiết kiệm chi phí mà vẫn đảm bảo chất lượng.",
+      icon: Check
+    }
+  ]
+
   return (
     <div className="flex flex-col min-h-[100dvh]">
-       <section className="relative w-full h-[80vh] md:h-screen flex items-center justify-center text-center text-white pt-16">
+       <section className="relative w-full h-[90vh] md:h-screen flex items-center justify-center text-center text-white pt-20">
         <div className="absolute inset-0 bg-slate-900/60 z-10" />
         {heroImage && (
           <Image
@@ -66,12 +91,12 @@ export default function HomePage() {
             </MotionDiv>
             <MotionDiv variants={variants} transition={{ duration: 0.5, delay: 0.2 }}>
               <h1 className="font-bold tracking-tighter text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
-                Antcons – Đồng hành cùng mọi công trình của bạn
+                Antcons – Đồng Hành Cùng Mọi Công Trình
               </h1>
             </MotionDiv>
             <MotionDiv variants={variants} transition={{ duration: 0.5, delay: 0.4 }}>
-              <p className="text-lg md:text-xl text-primary-foreground/90">
-                Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự án.
+              <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto">
+                Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự án, từ thiết kế đến thi công hoàn thiện.
               </p>
             </MotionDiv>
             <MotionDiv variants={variants} transition={{ duration: 0.5, delay: 0.6 }}>
@@ -88,84 +113,30 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-background">
-        <div className="container px-4 md:px-6">
-          <div className="grid gap-10 lg:grid-cols-2 lg:gap-16 items-center">
-            <div className="space-y-4">
-              <Badge variant="outline" className="text-sm">Về chúng tôi</Badge>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-                Tạo Nên Những Công Trình Vững Chắc
-              </h2>
-              <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Với hơn 10 năm kinh nghiệm trong ngành, Antcons tự hào đã đồng
-                hành cùng hàng trăm khách hàng để tạo nên những công trình vững
-                chắc, bền đẹp với thời gian.
-              </p>
-              <Button asChild>
-                <Link href="/about">
-                  Tìm hiểu thêm <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-            </div>
-             <div className="grid grid-cols-2 gap-4">
-               <Image
-                src="https://picsum.photos/seed/about1/600/400"
-                alt="Construction site"
-                data-ai-hint="construction site"
-                width={600}
-                height={400}
-                className="rounded-lg object-cover aspect-[3/2] shadow-lg"
-              />
-               <Image
-                src="https://picsum.photos/seed/about2/600/400"
-                alt="Engineers planning"
-                data-ai-hint="engineers planning"
-                width={600}
-                height={400}
-                className="rounded-lg object-cover aspect-[3/2] shadow-lg"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <div className="text-center space-y-4 mb-12">
-            <Badge variant="outline" className="text-sm">Dịch vụ</Badge>
+            <Badge variant="outline" className="text-sm">Dịch vụ chính</Badge>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-              Dịch Vụ Nổi Bật
+              Giải pháp toàn diện
             </h2>
             <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
-              Chúng tôi cung cấp các giải pháp toàn diện cho dự án xây dựng của
-              bạn.
+              Chúng tôi cung cấp các giải pháp chuyên nghiệp, đáp ứng mọi nhu cầu xây dựng của bạn.
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {services.slice(0, 4).map((service, index) => {
-              const Icon =
-                index === 0
-                  ? HardHat
-                  : index === 1
-                  ? CraneIcon
-                  : index === 2
-                  ? Paintbrush
-                  : ClipboardList;
+              const Icon = service.icon;
               return (
-                <Card key={service.title} className="text-center group hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
-                  <CardHeader>
+                <Card key={service.title} className="text-center group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-0 bg-transparent shadow-none">
+                  <CardHeader className="p-0">
                     <div className="mx-auto bg-primary/10 text-primary rounded-full p-4 w-fit group-hover:scale-110 group-hover:bg-primary group-hover:text-primary-foreground transition-all duration-300">
                       <Icon className="h-8 w-8" />
                     </div>
-                    <CardTitle className="pt-4">{service.title}</CardTitle>
+                    <CardTitle className="pt-4 text-lg">{service.title}</CardTitle>
                   </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground mb-4">{service.description}</p>
-                    <Button variant="ghost" asChild className="text-primary hover:text-primary">
-                      <Link href="/services">
-                        Xem chi tiết <ChevronRight className="h-4 w-4 ml-1" />
-                      </Link>
-                    </Button>
+                  <CardContent className="p-0 pt-2">
+                    <p className="text-muted-foreground text-sm">{service.description}</p>
                   </CardContent>
                 </Card>
               );
@@ -198,27 +169,27 @@ export default function HomePage() {
                  return(
                 <CarouselItem key={project.title} className="md:basis-1/2 lg:basis-1/3">
                   <div className="p-1">
-                    <Card className="overflow-hidden group">
-                      <CardContent className="p-0">
-                        <div className="relative aspect-video">
-                          <Image
-                            src={projectImage?.imageUrl || "https://picsum.photos/seed/project/400/300"}
-                            alt={project.title}
-                            data-ai-hint={projectImage?.imageHint}
-                            fill
-                            className="object-cover transition-transform duration-300 group-hover:scale-105"
-                          />
-                           <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
-                            <div className="absolute top-3 right-3">
-                               <Badge variant="secondary">{project.category}</Badge>
-                            </div>
-                        </div>
-                        <div className="p-4 absolute bottom-0 text-white">
-                          <h3 className="font-bold text-xl">{project.title}</h3>
-                          <p className="text-sm opacity-90">{project.info.location}</p>
-                        </div>
-                      </CardContent>
-                    </Card>
+                     <Link href="/projects" className="block group">
+                      <Card className="overflow-hidden">
+                        <CardContent className="p-0">
+                          <div className="relative aspect-[4/3]">
+                            <Image
+                              src={projectImage?.imageUrl || "https://picsum.photos/seed/project/400/300"}
+                              alt={project.title}
+                              data-ai-hint={projectImage?.imageHint}
+                              fill
+                              className="object-cover transition-transform duration-300 group-hover:scale-105"
+                            />
+                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                          </div>
+                          <div className="p-4 bg-background">
+                            <Badge variant="secondary" className="mb-2">{project.category}</Badge>
+                            <h3 className="font-bold text-lg group-hover:text-primary transition-colors">{project.title}</h3>
+                            <p className="text-sm text-muted-foreground">{project.info.location}</p>
+                          </div>
+                        </CardContent>
+                      </Card>
+                    </Link>
                   </div>
                 </CarouselItem>
               )})}
@@ -226,8 +197,8 @@ export default function HomePage() {
             <CarouselPrevious className="hidden sm:flex" />
             <CarouselNext className="hidden sm:flex" />
           </Carousel>
-           <div className="text-center mt-8">
-            <Button asChild>
+           <div className="text-center mt-12">
+            <Button asChild size="lg">
                 <Link href="/projects">Xem tất cả dự án <ArrowRight className="ml-2 h-4 w-4" /></Link>
             </Button>
            </div>
@@ -237,39 +208,94 @@ export default function HomePage() {
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
            <div className="text-center space-y-4 mb-12">
-            <Badge variant="outline" className="text-sm">Đánh giá</Badge>
+            <Badge variant="outline" className="text-sm">Tại sao chọn Antcons</Badge>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-              Khách Hàng Nói Gì Về Antcons
+              Sự Khác Biệt Tạo Nên Uy Tín
             </h2>
+            <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
+              Chúng tôi không chỉ xây dựng công trình, chúng tôi kiến tạo niềm tin và giá trị bền vững.
+            </p>
           </div>
-          <div className="grid gap-8 lg:grid-cols-3">
-             {testimonials.map((testimonial) => {
-               const testimonialImage = placeholderImages.placeholderImages.find(img => img.id === testimonial.imageId);
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4 max-w-6xl mx-auto">
+             {whyChooseUs.map((item) => (
+                <div key={item.title} className="flex items-start gap-4">
+                  <div className="bg-primary/10 text-primary p-3 rounded-full">
+                    <item.icon className="w-6 h-6"/>
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-lg mb-1">{item.title}</h3>
+                    <p className="text-muted-foreground">{item.description}</p>
+                  </div>
+                </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="container px-4 md:px-6">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="space-y-6">
+              <Badge variant="outline">Đánh giá từ khách hàng</Badge>
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
+                "Chuyên nghiệp, tận tâm và chất lượng vượt trội."
+              </h2>
+              <div className="flex text-accent">
+                  <Star className="w-6 h-6 fill-current" />
+                  <Star className="w-6 h-6 fill-current" />
+                  <Star className="w-6 h-6 fill-current" />
+                  <Star className="w-6 h-6 fill-current" />
+                  <Star className="w-6 h-6 fill-current" />
+              </div>
+              <p className="text-lg text-muted-foreground italic">
+                "Đội ngũ Antcons đã biến ngôi nhà mơ ước của chúng tôi thành hiện thực. Chúng tôi hoàn toàn hài lòng với chất lượng công trình và thái độ làm việc chuyên nghiệp của họ."
+              </p>
+              <div className="flex items-center gap-4">
+                 <Avatar className="w-14 h-14">
+                    <AvatarImage src="https://picsum.photos/seed/person1/100/100" alt="Anh Trần Văn An" />
+                    <AvatarFallback>A</AvatarFallback>
+                  </Avatar>
+                  <div>
+                    <p className="font-bold">Anh Trần Văn An</p>
+                    <p className="text-muted-foreground">Giám đốc, Công ty ABC</p>
+                  </div>
+              </div>
+              <Button asChild variant="outline">
+                <Link href="/clients">Xem thêm đánh giá <ArrowRight className="ml-2 h-4 w-4" /></Link>
+              </Button>
+            </div>
+             <div className="relative h-[450px] rounded-xl overflow-hidden shadow-lg">
+               <Image
+                src="https://picsum.photos/seed/testimonial-bg/600/800"
+                alt="Happy client"
+                data-ai-hint="happy client modern home"
+                fill
+                className="object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+       <section className="bg-secondary">
+        <div className="container px-4 md:px-6 text-center">
+            <h2 className="text-2xl font-bold tracking-tighter sm:text-3xl mb-8">
+              Đối Tác Tin Cậy Của Các Thương Hiệu Hàng Đầu
+            </h2>
+          <div className="flex flex-wrap justify-center items-center gap-x-12 gap-y-8">
+            {partners.map((partner) => {
+              const partnerImage = placeholderImages.placeholderImages.find(img => img.id === partner.imageId);
               return (
-                <Card key={testimonial.name} className="flex flex-col bg-background/50">
-                   <CardHeader className="flex flex-row items-center gap-4 p-6 pb-2">
-                    <Avatar className="w-12 h-12">
-                      <AvatarImage src={testimonialImage?.imageUrl} alt={testimonial.name} data-ai-hint={testimonialImage?.imageHint} />
-                      <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                    </Avatar>
-                    <div>
-                      <CardTitle className="text-base">{testimonial.name}</CardTitle>
-                      <p className="text-sm text-muted-foreground">{testimonial.company}</p>
-                    </div>
-                  </CardHeader>
-                  <CardContent className="p-6 pt-2 flex-grow">
-                    <div className="flex text-accent mb-2">
-                        <Star className="w-5 h-5 fill-current" />
-                        <Star className="w-5 h-5 fill-current" />
-                        <Star className="w-5 h-5 fill-current" />
-                        <Star className="w-5 h-5 fill-current" />
-                        <Star className="w-5 h-5 fill-current" />
-                    </div>
-                    <q className="italic text-muted-foreground">
-                      {testimonial.quote}
-                    </q>
-                  </CardContent>
-                </Card>
+              <div key={partner.name} title={partner.name} className="grayscale opacity-60 hover:opacity-100 hover:grayscale-0 transition-all duration-300">
+                <Image
+                  src={partnerImage?.imageUrl || "https://picsum.photos/seed/partner/150/70"}
+                  alt={partner.name}
+                  data-ai-hint={partnerImage?.imageHint}
+                  width={140}
+                  height={50}
+                  className="object-contain"
+                />
+              </div>
             )})}
           </div>
         </div>
@@ -277,62 +303,18 @@ export default function HomePage() {
 
       <section>
         <div className="container px-4 md:px-6">
-          <div className="text-center space-y-4 mb-12">
-             <Badge variant="outline" className="text-sm">Đối tác &amp; Chứng chỉ</Badge>
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-              Uy Tín Được khẳng định
-            </h2>
-             <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
-              Chúng tôi tự hào là đối tác tin cậy của các thương hiệu lớn và đạt được các chứng chỉ uy tín trong ngành.
-            </p>
-          </div>
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12 lg:gap-16">
-            {partners.map((partner) => {
-              const partnerImage = placeholderImages.placeholderImages.find(img => img.id === partner.imageId);
-              return (
-              <div key={partner.name} className="grayscale opacity-60 hover:opacity-100 hover:grayscale-0 transition-all duration-300">
-                <Image
-                  src={partnerImage?.imageUrl || "https://picsum.photos/seed/partner/150/70"}
-                  alt={partner.name}
-                  data-ai-hint={partnerImage?.imageHint}
-                  width={140}
-                  height={60}
-                  className="object-contain"
-                />
-              </div>
-            )})}
-          </div>
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              <div className="flex items-center gap-4 rounded-lg border p-6">
-                <ShieldCheck className="w-12 h-12 text-primary" />
-                <div>
-                  <h3 className="font-semibold text-lg">ISO 9001:2015</h3>
-                  <p className="text-muted-foreground text-sm">Hệ thống quản lý chất lượng đạt chuẩn quốc tế.</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-4 rounded-lg border p-6">
-                <Award className="w-12 h-12 text-primary" />
-                <div>
-                   <h3 className="font-semibold text-lg">Chứng Chỉ Năng Lực Hạng I</h3>
-                   <p className="text-muted-foreground text-sm">Năng lực thực hiện các dự án quy mô lớn, phức tạp.</p>
-                </div>
-              </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-secondary">
-        <div className="container px-4 md:px-6">
-          <div className="max-w-3xl mx-auto text-center space-y-6">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
-              Bạn đang tìm đơn vị xây dựng uy tín?
-            </h2>
-            <p className="text-muted-foreground md:text-lg">
-              Liên hệ ngay với Antcons để nhận tư vấn miễn phí và bắt đầu hiện thực hóa dự án của bạn.
-            </p>
-            <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-lg transition-transform hover:scale-105">
-              <Link href="/contact">Liên hệ ngay</Link>
-            </Button>
+          <div className="bg-primary text-primary-foreground rounded-2xl p-8 md:p-16">
+            <div className="max-w-3xl mx-auto text-center space-y-6">
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
+                Sẵn sàng để bắt đầu dự án của bạn?
+              </h2>
+              <p className="text-primary-foreground/80 md:text-lg">
+                Hãy để Antcons đồng hành cùng bạn kiến tạo nên những công trình mơ ước. Liên hệ ngay với chúng tôi để nhận được sự tư vấn chuyên nghiệp và báo giá chi tiết nhất.
+              </p>
+              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-lg transition-transform hover:scale-105">
+                <Link href="/contact">Liên hệ ngay</Link>
+              </Button>
+            </div>
           </div>
         </div>
       </section>

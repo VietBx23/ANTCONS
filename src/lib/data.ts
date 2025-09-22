@@ -6,7 +6,8 @@ import {
   Building2,
   Home,
   Factory,
-  Landmark
+  Landmark,
+  Icon
 } from "lucide-react";
 import { CraneIcon } from "@/components/icons";
 
@@ -20,31 +21,39 @@ export const navLinks = [
   { href: "/contact", label: "Liên hệ" },
 ];
 
-export const services = [
+type Service = {
+  title: string;
+  description: string;
+  icon: Icon;
+  imageId: string;
+  details: string;
+}
+
+export const services: Service[] = [
   {
     title: "Thiết kế kiến trúc",
-    description: "Giải pháp thiết kế hiện đại, tối ưu công năng và thẩm mỹ.",
+    description: "Giải pháp sáng tạo, tối ưu công năng, thẩm mỹ.",
     icon: HardHat,
     imageId: "service-design",
     details: "Chúng tôi cung cấp các giải pháp thiết kế kiến trúc sáng tạo và bền vững, từ khâu lên ý tưởng sơ bộ đến hoàn thiện bản vẽ thi công chi tiết. Đội ngũ kiến trúc sư tài năng của chúng tôi luôn lắng nghe và biến tầm nhìn của bạn thành hiện thực.",
   },
   {
     title: "Thi công xây dựng",
-    description: "Từ nhà ở đến cao ốc văn phòng, cam kết tiến độ và an toàn.",
+    description: "Cam kết tiến độ, chất lượng và an toàn tuyệt đối.",
     icon: CraneIcon,
     imageId: "service-construction",
     details: "Với năng lực và kinh nghiệm dày dặn, Antcons nhận tổng thầu thi công các loại hình công trình: nhà ở, biệt thự, cao ốc văn phòng, nhà xưởng công nghiệp. Chúng tôi cam kết chất lượng, tiến độ và an toàn lao động tuyệt đối.",
   },
   {
     title: "Nội thất & Hoàn thiện",
-    description: "Cung cấp giải pháp trọn gói, mang lại không gian sống đẳng cấp.",
+    description: "Giải pháp trọn gói, mang lại không gian đẳng cấp.",
     icon: Paintbrush,
     imageId: "service-interior",
     details: "Dịch vụ hoàn thiện nội thất trọn gói của chúng tôi bao gồm từ thiết kế 3D đến thi công lắp đặt, mang đến cho bạn một không gian sống và làm việc hoàn hảo, đồng bộ và thể hiện đúng phong cách cá nhân.",
   },
   {
     title: "Tư vấn & Giám sát",
-    description: "Đảm bảo chất lượng công trình theo đúng tiêu chuẩn kỹ thuật.",
+    description: "Đảm bảo chất lượng theo đúng tiêu chuẩn kỹ thuật.",
     icon: ClipboardList,
     imageId: "service-consulting",
     details: "Đội ngũ kỹ sư giám sát chuyên nghiệp của Antcons sẽ thay mặt chủ đầu tư theo dõi, kiểm tra và đảm bảo mọi hạng mục thi công đều tuân thủ nghiêm ngặt thiết kế, tiêu chuẩn kỹ thuật và hợp đồng đã ký kết.",
