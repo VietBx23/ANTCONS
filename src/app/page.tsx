@@ -55,7 +55,7 @@ export default function HomePage() {
           opts={{ loop: true }}
         >
           <CarouselContent>
-            {heroSlides.map((slide) => (
+            {heroSlides.map((slide, index) => (
               <CarouselItem key={slide.id}>
                 <div className="w-full h-[90vh] md:h-screen relative">
                   <div className="absolute inset-0 bg-slate-900/60 z-10" />
@@ -65,7 +65,7 @@ export default function HomePage() {
                     data-ai-hint={slide.imageHint}
                     fill
                     className="object-cover"
-                    priority={heroSlides.indexOf(slide) === 0}
+                    priority={index === 0}
                   />
                   <div className="container relative z-20 flex items-center justify-center h-full px-4 md:px-6">
                     <MotionDiv

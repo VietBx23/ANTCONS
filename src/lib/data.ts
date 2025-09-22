@@ -1,3 +1,4 @@
+
 import {
   HardHat,
   Paintbrush,
@@ -46,45 +47,45 @@ type Service = {
 export const services: Service[] = [
   {
     title: "Thiết kế kiến trúc",
-    description: "Giải pháp sáng tạo, tối ưu công năng, thẩm mỹ.",
+    description: "Giải pháp sáng tạo, tối ưu công năng và thẩm mỹ cho từng không gian sống.",
     icon: HardHat,
     imageId: "service-design",
-    details: "Chúng tôi cung cấp các giải pháp thiết kế kiến trúc sáng tạo và bền vững, từ khâu lên ý tưởng sơ bộ đến hoàn thiện bản vẽ thi công chi tiết. Đội ngũ kiến trúc sư tài năng của chúng tôi luôn lắng nghe và biến tầm nhìn của bạn thành hiện thực.",
+    details: "Chúng tôi cung cấp các giải pháp thiết kế kiến trúc sáng tạo và bền vững, từ khâu lên ý tưởng sơ bộ đến hoàn thiện bản vẽ thi công chi tiết. Đội ngũ kiến trúc sư tài năng của chúng tôi luôn lắng nghe và biến tầm nhìn của bạn thành hiện thực, đảm bảo sự hài hòa giữa công năng và thẩm mỹ.",
   },
   {
     title: "Thi công xây dựng",
-    description: "Cam kết tiến độ, chất lượng và an toàn tuyệt đối.",
+    description: "Tổng thầu uy tín, cam kết tiến độ, chất lượng và an toàn tuyệt đối.",
     icon: CraneIcon,
     imageId: "service-construction",
-    details: "Với năng lực và kinh nghiệm dày dặn, Antcons nhận tổng thầu thi công các loại hình công trình: nhà ở, biệt thự, cao ốc văn phòng, nhà xưởng công nghiệp. Chúng tôi cam kết chất lượng, tiến độ và an toàn lao động tuyệt đối.",
+    details: "Với năng lực và kinh nghiệm dày dặn, Antcons nhận tổng thầu thi công các loại hình công trình: nhà ở, biệt thự, cao ốc văn phòng, nhà xưởng công nghiệp. Chúng tôi áp dụng quy trình quản lý chuyên nghiệp, cam kết chất lượng, tiến độ và an toàn lao động tuyệt đối.",
   },
   {
     title: "Nội thất & Hoàn thiện",
-    description: "Giải pháp trọn gói, mang lại không gian đẳng cấp.",
+    description: "Giải pháp trọn gói, kiến tạo không gian sống và làm việc đẳng cấp.",
     icon: Paintbrush,
     imageId: "service-interior",
     details: "Dịch vụ hoàn thiện nội thất trọn gói của chúng tôi bao gồm từ thiết kế 3D đến thi công lắp đặt, mang đến cho bạn một không gian sống và làm việc hoàn hảo, đồng bộ và thể hiện đúng phong cách cá nhân.",
   },
   {
     title: "Tư vấn & Giám sát",
-    description: "Đảm bảo chất lượng theo đúng tiêu chuẩn kỹ thuật.",
+    description: "Đảm bảo chất lượng công trình theo đúng tiêu chuẩn kỹ thuật quốc tế.",
     icon: ClipboardList,
     imageId: "service-consulting",
-    details: "Đội ngũ kỹ sư giám sát chuyên nghiệp của Antcons sẽ thay mặt chủ đầu tư theo dõi, kiểm tra và đảm bảo mọi hạng mục thi công đều tuân thủ nghiêm ngặt thiết kế, tiêu chuẩn kỹ thuật và hợp đồng đã ký kết.",
+    details: "Đội ngũ kỹ sư giám sát chuyên nghiệp của Antcons sẽ thay mặt chủ đầu tư theo dõi, kiểm tra và đảm bảo mọi hạng mục thi công đều tuân thủ nghiêm ngặt thiết kế, tiêu chuẩn kỹ thuật và hợp đồng đã ký kết, mang lại sự yên tâm tuyệt đối.",
   },
   {
     title: "Quản lý dự án",
-    description: "Tối ưu hóa nguồn lực, đảm bảo dự án thành công.",
+    description: "Tối ưu hóa nguồn lực, kiểm soát tiến độ và chi phí, đảm bảo dự án thành công.",
     icon: Users,
     imageId: "service-management",
-    details: "Cung cấp dịch vụ quản lý dự án chuyên nghiệp, giúp chủ đầu tư kiểm soát tiến độ, chi phí và chất lượng công trình một cách hiệu quả, từ khi khởi công đến lúc bàn giao.",
+    details: "Cung cấp dịch vụ quản lý dự án chuyên nghiệp, giúp chủ đầu tư kiểm soát chặt chẽ tiến độ, chi phí và chất lượng công trình một cách hiệu quả, từ khi khởi công đến lúc bàn giao và đưa vào sử dụng.",
   },
   {
     title: "Sửa chữa & Cải tạo",
-    description: "Mang lại diện mạo mới cho công trình hiện hữu.",
+    description: "Mang lại diện mạo mới và giá trị bền vững cho công trình hiện hữu.",
     icon: Wrench,
     imageId: "service-renovation",
-    details: "Dịch vụ sửa chữa và cải tạo của chúng tôi giúp nâng cấp và làm mới các công trình cũ, từ nhà ở, văn phòng đến các cơ sở sản xuất, mang lại giá trị và công năng sử dụng mới.",
+    details: "Dịch vụ sửa chữa và cải tạo của chúng tôi giúp nâng cấp và làm mới các công trình cũ, từ nhà ở, văn phòng đến các cơ sở sản xuất, mang lại giá trị và công năng sử dụng mới, phù hợp với nhu cầu phát triển.",
   },
 ];
 
@@ -160,19 +161,19 @@ export const testimonials = [
   {
     name: "Anh Trần Văn An",
     company: "Giám đốc, Công ty ABC",
-    quote: "Đội ngũ Antcons rất chuyên nghiệp và tận tâm. Họ đã biến ngôi nhà mơ ước của chúng tôi thành hiện thực, chất lượng vượt cả mong đợi.",
+    quote: "Đội ngũ Antcons rất chuyên nghiệp và tận tâm. Họ đã biến ngôi nhà mơ ước của chúng tôi thành hiện thực, chất lượng vượt cả mong đợi. Mọi chi tiết đều được chăm chút tỉ mỉ.",
     imageId: "testimonial-1",
   },
   {
     name: "Chị Lê Thị Bích",
     company: "Chủ đầu tư dự án The Villa",
-    quote: "Chúng tôi hoàn toàn tin tưởng vào năng lực quản lý dự án và thi công của Antcons. Tiến độ nhanh, an toàn và chất lượng đảm bảo.",
+    quote: "Chúng tôi hoàn toàn tin tưởng vào năng lực quản lý dự án và thi công của Antcons. Tiến độ luôn được đảm bảo, an toàn lao động được đặt lên hàng đầu và chất lượng công trình thì không có gì phải bàn cãi.",
     imageId: "testimonial-2",
   },
   {
     name: "Ông John Doe",
     company: "CEO, Starlight Factory",
-    quote: "Antcons demonstrated exceptional professionalism and technical expertise throughout the construction of our new factory. Highly recommended.",
+    quote: "Antcons demonstrated exceptional professionalism and technical expertise throughout the construction of our new factory. They are a reliable partner we would confidently recommend.",
     imageId: "testimonial-3",
   },
 ];
@@ -187,28 +188,28 @@ export const partners = [
 
 export const teamMembers = [
     {
-        name: "Nguyễn Văn A",
+        name: "Nguyễn Văn An",
         role: "Tổng Giám đốc",
         imageId: "team-1",
-        bio: "Hơn 20 năm kinh nghiệm trong lĩnh vực quản lý và xây dựng. Dẫn dắt Antcons với tầm nhìn trở thành thương hiệu hàng đầu Việt Nam."
+        bio: "Với hơn 20 năm kinh nghiệm trong ngành, ông An dẫn dắt Antcons bằng tầm nhìn chiến lược và cam kết không ngừng về chất lượng."
     },
     {
-        name: "Trần Thị B",
+        name: "Trần Thị Bích",
         role: "Kiến trúc sư trưởng",
         imageId: "team-2",
-        bio: "Chuyên gia thiết kế các công trình kiến trúc hiện đại, bền vững. Đã đoạt nhiều giải thưởng uy tín trong và ngoài nước."
+        bio: "Chuyên gia thiết kế với nhiều giải thưởng danh giá, bà Bích là người thổi hồn vào các công trình, tạo ra những không gian đầy cảm hứng."
     },
     {
-        name: "Lê Văn C",
+        name: "Lê Văn Cường",
         role: "Giám đốc dự án",
         imageId: "team-3",
-        bio: "Quản lý và điều phối hàng trăm dự án lớn nhỏ, luôn đảm bảo tiến độ, chất lượng và sự hài lòng của khách hàng."
+        bio: "Kinh nghiệm quản lý và điều phối hàng trăm dự án lớn nhỏ, luôn đảm bảo tiến độ, chất lượng và sự hài lòng tuyệt đối của khách hàng."
     },
     {
-        name: "Phạm Thị D",
+        name: "Phạm Thị Dung",
         role: "Trưởng phòng Kỹ thuật",
         imageId: "team-4",
-        bio: "Am hiểu sâu sắc về các giải pháp kỹ thuật và công nghệ mới, tối ưu hóa chi phí và hiệu quả cho mọi công trình."
+        bio: "Am hiểu sâu sắc về giải pháp kỹ thuật và công nghệ mới, bà Dung luôn tìm ra những phương án tối ưu nhất cho mọi công trình."
     }
 ]
 
@@ -218,21 +219,21 @@ export const newsArticles = [
         category: "Xu hướng kiến trúc",
         date: "20/07/2024",
         imageId: "news-1",
-        excerpt: "Vật liệu xanh, tiết kiệm năng lượng và giảm thiểu tác động môi trường đang là những yếu tố được quan tâm hàng đầu trong ngành..."
+        excerpt: "Vật liệu xanh, tiết kiệm năng lượng và giảm thiểu tác động môi trường đang là những yếu tố được quan tâm hàng đầu trong ngành kiến trúc và xây dựng hiện đại."
     },
     {
         title: "5 Kinh nghiệm 'vàng' khi chọn nhà thầu xây dựng",
         category: "Mẹo & kinh nghiệm xây dựng",
         date: "15/07/2024",
         imageId: "news-3",
-        excerpt: "Lựa chọn đúng nhà thầu quyết định đến 80% sự thành công của công trình. Dưới đây là những lưu ý bạn không thể bỏ qua..."
+        excerpt: "Lựa chọn đúng nhà thầu quyết định đến 80% sự thành công của công trình. Dưới đây là những lưu ý quan trọng bạn không thể bỏ qua để tìm được đối tác tin cậy."
     },
     {
         title: "Công nghệ in 3D trong xây dựng: Tương lai đã đến",
         category: "Tin ngành xây dựng",
         date: "10/07/2024",
         imageId: "news-2",
-        excerpt: "Công nghệ in 3D đang cách mạng hóa ngành xây dựng, giúp rút ngắn thời gian thi công và tạo ra những kiến trúc phức tạp một cách dễ dàng."
+        excerpt: "Công nghệ in 3D đang cách mạng hóa ngành xây dựng toàn cầu, giúp rút ngắn thời gian thi công và tạo ra những kiến trúc phức tạp một cách dễ dàng và hiệu quả."
     }
 ]
 

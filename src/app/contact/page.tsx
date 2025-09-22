@@ -1,26 +1,46 @@
+
 import { Mail, Phone, MapPin } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { ContactForm } from "./contact-form";
+import { MotionDiv } from "@/components/motion-div";
+import { variants } from "@/lib/animations";
 
 export default function ContactPage() {
   return (
     <div className="bg-background pt-16">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
-          <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-            Liên Hệ Với Chúng Tôi
-          </h1>
-          <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
-            Sẵn sàng lắng nghe và tư vấn giải pháp tối ưu nhất cho dự án của bạn.
-          </p>
+           <MotionDiv 
+            initial="hidden"
+            animate="visible"
+            transition={{ staggerChildren: 0.2 }}
+            className="max-w-4xl mx-auto space-y-4"
+          >
+            <MotionDiv variants={variants}>
+              <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+                Liên Hệ Với Chúng Tôi
+              </h1>
+            </MotionDiv>
+            <MotionDiv variants={variants}>
+              <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
+                Sẵn sàng lắng nghe và tư vấn giải pháp tối ưu nhất cho dự án của bạn.
+              </p>
+            </MotionDiv>
+          </MotionDiv>
         </div>
       </section>
 
       <section>
         <div className="container px-4 md:px-6">
           <div className="grid lg:grid-cols-5 gap-12">
-            <div className="lg:col-span-3">
+            <MotionDiv
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ staggerChildren: 0.2, duration: 0.5 }} 
+              variants={variants}
+              className="lg:col-span-3">
                 <Badge variant="outline">Gửi yêu cầu</Badge>
                 <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl mt-2 mb-6">
                     Mọi thắc mắc hoặc khen ngợi, vui lòng gọi: 0934.038.567 hoặc điền vào biểu mẫu sau
@@ -30,9 +50,14 @@ export default function ContactPage() {
                         <ContactForm />
                     </CardContent>
                 </Card>
-            </div>
-            <div className="lg:col-span-2 space-y-8">
-                 <div>
+            </MotionDiv>
+            <MotionDiv 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ staggerChildren: 0.1, delay: 0.1 }}
+              className="lg:col-span-2 space-y-8">
+                 <MotionDiv variants={variants}>
                     <Badge variant="outline">Thông tin công ty</Badge>
                     <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl mt-2 mb-6">
                         Antcons
@@ -61,8 +86,8 @@ export default function ContactPage() {
                             </div>
                         </div>
                     </div>
-                </div>
-                <div>
+                </MotionDiv>
+                <MotionDiv variants={variants}>
                      <h3 className="font-headline text-2xl font-bold tracking-tighter mb-4">
                         Tìm chúng tôi trên bản đồ
                     </h3>
@@ -78,8 +103,8 @@ export default function ContactPage() {
                         title="Google Maps"
                     ></iframe>
                     </div>
-                </div>
-            </div>
+                </MotionDiv>
+            </MotionDiv>
           </div>
         </div>
       </section>
