@@ -5,19 +5,32 @@ import { Button } from "@/components/ui/button";
 import { services } from "@/lib/data";
 import placeholderImages from "@/lib/placeholder-images.json";
 import { ArrowRight, Sparkles } from "lucide-react";
+import { MotionDiv } from "@/components/motion-div";
+import { variants } from "@/lib/animations";
 
 export default function ServicesPage() {
   return (
     <div className="bg-background pt-16">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
-          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-            Dịch Vụ Của Chúng Tôi
-          </h1>
-          <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
-            Cung cấp giải pháp xây dựng toàn diện, hiện đại, an toàn và tối ưu
-            chi phí.
-          </p>
+          <MotionDiv 
+            initial="hidden"
+            animate="visible"
+            transition={{ staggerChildren: 0.2 }}
+            className="max-w-4xl mx-auto space-y-4"
+          >
+            <MotionDiv variants={variants}>
+              <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+                Dịch Vụ Của Chúng Tôi
+              </h1>
+            </MotionDiv>
+            <MotionDiv variants={variants}>
+              <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
+                Cung cấp giải pháp xây dựng toàn diện, hiện đại, an toàn và tối ưu
+                chi phí.
+              </p>
+            </MotionDiv>
+          </MotionDiv>
         </div>
       </section>
 
@@ -29,11 +42,16 @@ export default function ServicesPage() {
                 (img) => img.id === service.imageId
               );
               return (
-                <div
+                <MotionDiv
                   key={service.title}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true, amount: 0.3 }}
+                  transition={{ staggerChildren: 0.2 }}
                   className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16`}
                 >
-                  <div
+                  <MotionDiv
+                    variants={variants}
                     className={`space-y-6 ${
                       index % 2 !== 0 ? "lg:col-start-2" : ""
                     }`}
@@ -51,8 +69,8 @@ export default function ServicesPage() {
                         <ArrowRight className="ml-2 h-4 w-4" />
                       </Link>
                     </Button>
-                  </div>
-                  <div className={`relative h-[400px] w-full lg:h-[450px] ${
+                  </MotionDiv>
+                  <MotionDiv variants={variants} className={`relative h-[400px] w-full lg:h-[450px] ${
                       index % 2 !== 0 ? "lg:col-start-1 lg:row-start-1" : ""
                     }`}>
                     <Image
@@ -65,8 +83,8 @@ export default function ServicesPage() {
                       fill
                       className="rounded-xl object-cover shadow-lg"
                     />
-                  </div>
-                </div>
+                  </MotionDiv>
+                </MotionDiv>
               );
             })}
           </div>
@@ -75,8 +93,13 @@ export default function ServicesPage() {
       
       <section className="bg-primary text-primary-foreground">
         <div className="container px-4 md:px-6">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="space-y-4">
+          <MotionDiv 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ staggerChildren: 0.2 }}
+            className="grid md:grid-cols-2 gap-8 items-center">
+            <MotionDiv variants={variants} className="space-y-4">
               <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
                 Trực Quan Hóa Dự Án Của Bạn Với AI
               </h2>
@@ -89,8 +112,8 @@ export default function ServicesPage() {
                   Thử Ngay AI Visualizer
                 </Link>
               </Button>
-            </div>
-            <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl">
+            </MotionDiv>
+            <MotionDiv variants={variants} className="relative aspect-video rounded-xl overflow-hidden shadow-2xl">
                  <Image
                     src="https://picsum.photos/seed/aiviz/600/338"
                     alt="AI Visualization"
@@ -98,8 +121,8 @@ export default function ServicesPage() {
                     fill
                     className="object-cover"
                   />
-            </div>
-          </div>
+            </MotionDiv>
+          </MotionDiv>
         </div>
       </section>
     </div>

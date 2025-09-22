@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { Be_Vietnam_Pro } from "next/font/google";
+import { FloatingButtons } from "@/components/layout/floating-buttons";
 
 const beVietnamPro = Be_Vietnam_Pro({
   weight: ["400", "500", "600", "700", "800"],
@@ -29,6 +30,7 @@ export default function RootLayout({
         <main className="min-h-screen">{children}</main>
         <Footer />
         <Toaster />
+        <FloatingButtons />
       </body>
     </html>
   );
