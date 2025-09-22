@@ -38,7 +38,7 @@ const variants = {
   visible: { opacity: 1, y: 0 },
 };
 
-export default function Home() {
+export default function HomePage() {
   return (
     <div className="flex flex-col min-h-[100dvh]">
        <section className="relative w-full h-[80vh] md:h-screen flex items-center justify-center text-center text-white pt-16">
@@ -321,13 +321,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-primary text-primary-foreground">
+      <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <div className="max-w-3xl mx-auto text-center space-y-6">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
               Bạn đang tìm đơn vị xây dựng uy tín?
             </h2>
-            <p className="text-primary-foreground/80 md:text-lg">
+            <p className="text-muted-foreground md:text-lg">
               Liên hệ ngay với Antcons để nhận tư vấn miễn phí và bắt đầu hiện thực hóa dự án của bạn.
             </p>
             <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-lg transition-transform hover:scale-105">

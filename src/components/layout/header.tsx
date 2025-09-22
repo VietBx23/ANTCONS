@@ -16,23 +16,23 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-card/80 backdrop-blur-lg shadow-sm">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b">
+      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
-          <AntconsLogo className="h-8 w-8 text-primary" />
-          <span className="font-headline text-xl font-bold text-primary">
+          <AntconsLogo className="h-10 w-10 text-primary" />
+          <span className="font-bold text-2xl text-primary">
             ANTCONS
           </span>
         </Link>
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm font-medium transition-colors hover:text-primary",
+                "text-sm font-medium transition-colors hover:text-primary relative after:absolute after:bottom-[-4px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out hover:after:scale-x-100",
                 pathname === link.href
-                  ? "text-primary"
+                  ? "text-primary after:scale-x-100"
                   : "text-muted-foreground"
               )}
             >
@@ -48,21 +48,21 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Open navigation menu</span>
+                <span className="sr-only">Mở menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="left" className="w-[300px] bg-card">
-              <div className="flex h-full flex-col">
+            <SheetContent side="left" className="w-[300px] bg-background">
+              <div className="flex h-full flex-col p-4">
                 <div className="flex items-center justify-between border-b pb-4">
                    <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
                     <AntconsLogo className="h-8 w-8 text-primary" />
-                    <span className="font-headline text-xl font-bold text-primary">
+                    <span className="font-bold text-xl text-primary">
                       ANTCONS
                     </span>
                   </Link>
                    <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
                     <X className="h-6 w-6" />
-                    <span className="sr-only">Close navigation menu</span>
+                    <span className="sr-only">Đóng menu</span>
                    </Button>
                 </div>
                 <nav className="flex-1 space-y-4 pt-6">
@@ -81,8 +81,8 @@ export function Header() {
                       {link.label}
                     </Link>
                   ))}
-                   <Button asChild className="w-full bg-accent hover:bg-accent/90 text-accent-foreground gap-2">
-                    <Link href="/ai-visualizer"><Sparkles className="h-4 w-4" /> AI Project Visualizer</Link>
+                   <Button asChild className="w-full bg-accent hover:bg-accent/90 text-accent-foreground gap-2 mt-4">
+                    <Link href="/ai-visualizer"><Sparkles className="h-4 w-4" /> AI Visualizer</Link>
                   </Button>
                 </nav>
               </div>
