@@ -58,7 +58,7 @@ export default function NewsPage() {
                 );
                 return (
                   <MotionDiv variants={variants} key={article.title}>
-                    <Card className="flex flex-col md:flex-row overflow-hidden group transition-shadow hover:shadow-lg">
+                    <Card className="flex flex-col md:flex-row overflow-hidden group transition-shadow hover:shadow-lg bg-card">
                       <div className="md:w-2/5 relative aspect-video md:aspect-auto">
                         <Image
                           src={articleImage?.imageUrl || "https://picsum.photos/seed/news/400/250"}

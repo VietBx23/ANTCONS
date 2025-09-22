@@ -81,7 +81,7 @@ export default function ClientsPage() {
                   return (
                     <CarouselItem key={testimonial.name} className="md:basis-1/2">
                       <div className="p-4 h-full">
-                        <Card className="flex flex-col h-full shadow-sm">
+                        <Card className="flex flex-col h-full shadow-sm bg-card">
                           <CardContent className="p-6 flex-grow space-y-4">
                             <div className="flex text-accent">
                               <Star className="fill-current" />
@@ -198,7 +198,7 @@ export default function ClientsPage() {
               transition={{ staggerChildren: 0.2 }}
               className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
              <MotionDiv variants={variants}>
-               <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full">
+               <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full bg-card">
                   <ShieldCheck className="w-16 h-16 text-accent flex-shrink-0" />
                   <div>
                     <h3 className="font-headline text-xl font-semibold">Chứng chỉ ISO 9001:2015</h3>
@@ -207,7 +207,7 @@ export default function ClientsPage() {
                </Card>
              </MotionDiv>
               <MotionDiv variants={variants}>
-                <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full">
+                <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full bg-card">
                   <Award className="w-16 h-16 text-accent flex-shrink-0" />
                   <div>
                     <h3 className="font-headline text-xl font-semibold">Năng Lực Xây Dựng Hạng I</h3>

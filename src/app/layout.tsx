@@ -24,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="vi" suppressHydrationWarning>
+    <html lang="vi" className="dark" suppressHydrationWarning>
       <body className={`${beVietnamPro.variable} font-sans antialiased bg-background text-foreground`}>
         <Header />
         <main className="min-h-screen">{children}</main>

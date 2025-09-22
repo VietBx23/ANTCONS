@@ -41,7 +41,7 @@ const heroImage = placeholderImages.find((img) => img.id === "hero-main");
 
 export default function HomePage() {
   return (
-    <div className="flex flex-col min-h-[100dvh] bg-neutral-50 overflow-x-hidden">
+    <div className="flex flex-col min-h-[100dvh] bg-background overflow-x-hidden">
       <section className="relative w-full h-[90vh] md:h-screen flex items-center justify-center text-center">
         <div className="absolute inset-0 bg-slate-900/60 z-10" />
         {heroImage && (
@@ -110,7 +110,7 @@ export default function HomePage() {
               <MotionDiv
                 variants={fadeIn}
                 key={achievement.label}
-                className="text-center p-6 rounded-lg bg-background shadow-sm"
+                className="text-center p-6 rounded-lg bg-card shadow-sm"
               >
                 <div className="text-4xl lg:text-5xl font-bold text-primary">
                   <AnimatedNumber value={achievement.value} />{achievement.suffix}
@@ -122,7 +122,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-background relative">
+      <section className="bg-secondary relative">
         <Image
             src="https://picsum.photos/seed/blueprint-bg/1920/1080"
             alt="background texture"
@@ -231,7 +231,7 @@ export default function HomePage() {
               const Icon = step.icon;
               return (
                 <MotionDiv variants={fadeIn} key={step.title}>
-                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border-transparent bg-background hover:bg-card hover:shadow-xl transition-all duration-300">
+                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border-transparent bg-card hover:shadow-xl transition-all duration-300">
                     <div className="text-3xl font-bold text-primary/20">
                       0{index + 1}
                     </div>
@@ -250,7 +250,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-background relative">
+      <section className="bg-secondary relative">
         <Image
             src="https://picsum.photos/seed/metal-bg/1920/1080"
             alt="background texture"
@@ -306,7 +306,7 @@ export default function HomePage() {
                     >
                       <div className="p-1">
                         <Link href="/projects" className="block group">
-                          <Card className="overflow-hidden shadow-lg">
+                          <Card className="overflow-hidden shadow-lg bg-card">
                             <CardContent className="p-0">
                               <div className="relative aspect-[4/3]">
                                 <Image
@@ -321,7 +321,7 @@ export default function HomePage() {
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
                               </div>
-                              <div className="p-6 bg-card">
+                              <div className="p-6">
                                 <Badge variant="secondary" className="mb-2">
                                   {project.category}
                                 </Badge>
@@ -422,7 +422,7 @@ export default function HomePage() {
                               {testimonial.quote}
                             </q>
                           </CardContent>
-                          <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-neutral-100/80">
+                          <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-secondary/80">
                             <div className="relative h-14 w-14 rounded-full overflow-hidden border-2 border-primary">
                                <Image
                                 src={
@@ -478,7 +478,7 @@ export default function HomePage() {
               <Button
                 asChild
                 size="lg"
-                className="bg-white text-primary hover:bg-neutral-200 font-bold shadow-lg transition-transform hover:scale-105"
+                className="bg-accent text-accent-foreground hover:bg-accent/90 font-bold shadow-lg transition-transform hover:scale-105"
               >
                 <Link href="/contact">Liên hệ ngay</Link>
               </Button>

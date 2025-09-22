@@ -67,7 +67,7 @@ export default function ProjectsPage() {
                   exit={{ opacity: 0, scale: 0.8 }}
                   transition={{ duration: 0.4, ease: "easeInOut" }}
                 >
-                  <Card className="overflow-hidden group h-full flex flex-col">
+                  <Card className="overflow-hidden group h-full flex flex-col bg-card">
                     <CardContent className="p-0 flex-grow flex flex-col">
                       <div className="relative aspect-video">
                         <Image
@@ -80,7 +80,7 @@ export default function ProjectsPage() {
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
                          <Badge variant="secondary" className="absolute top-3 left-3">{project.category}</Badge>
                       </div>
-                      <div className="p-6 flex flex-col flex-grow bg-card">
+                      <div className="p-6 flex flex-col flex-grow">
                         <h3 className="text-xl font-bold mb-3">
                           {project.title}
                         </h3>

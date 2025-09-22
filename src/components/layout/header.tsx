@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, X, Phone, Sparkles } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -20,7 +20,7 @@ export function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
           <AntconsLogo className="h-10 w-10 text-primary" />
-          <span className="font-bold text-2xl text-primary font-headline">
+          <span className="font-bold text-2xl text-foreground font-headline">
             ANTCONS
           </span>
         </Link>
@@ -41,6 +41,9 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-4">
+           <Button asChild className="hidden sm:flex" variant="outline">
+             <Link href="/contact"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
+           </Button>
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">
@@ -53,7 +56,7 @@ export function Header() {
                 <div className="flex items-center justify-between border-b pb-4">
                    <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
                     <AntconsLogo className="h-8 w-8 text-primary" />
-                    <span className="font-bold text-xl text-primary font-headline">
+                    <span className="font-bold text-xl text-foreground font-headline">
                       ANTCONS
                     </span>
                   </Link>
