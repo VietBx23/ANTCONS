@@ -7,6 +7,10 @@ import {
   ArrowRight,
   ChevronRight,
   Star,
+  Calendar,
+  Building,
+  Users,
+  ThumbsUp
 } from "lucide-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
@@ -83,7 +87,7 @@ export default function HomePage() {
                     <MotionDiv
                       initial="hidden"
                       animate="visible"
-                      transition={{ staggerChildren: 0.4 }}
+                      transition={{ staggerChildren: 0.4, delayChildren: 0.2 }}
                       className="max-w-4xl mx-auto space-y-6"
                     >
                       <MotionDiv variants={heroVariants}>
@@ -207,7 +211,7 @@ export default function HomePage() {
                         {service.description}
                       </p>
                       <Button variant="link" asChild className="p-0 h-auto mt-4">
-                        <Link href="/services">
+                        <Link href={`/services/${service.slug}`}>
                           Tìm hiểu thêm <ChevronRight className="h-4 w-4 ml-1" />
                         </Link>
                       </Button>
@@ -274,7 +278,7 @@ export default function HomePage() {
                       className="md:basis-1/2 lg:basis-1/3"
                     >
                       <div className="p-1">
-                        <Link href="/projects" className="block group">
+                        <Link href={`/projects/${project.slug}`} className="block group">
                           <Card className="overflow-hidden shadow-lg bg-card border">
                             <CardContent className="p-0">
                               <div className="relative aspect-[4/3]">
@@ -517,4 +521,6 @@ export default function HomePage() {
     </div>
   );
 }
+    
+
     

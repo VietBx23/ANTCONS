@@ -67,8 +67,8 @@ export default function ServicesPage() {
                       {service.details}
                     </p>
                     <Button asChild>
-                      <Link href="/contact">
-                        Đăng ký dịch vụ{" "}
+                      <Link href={`/services/${service.slug}`}>
+                        Khám phá chi tiết{" "}
                         <ArrowRight className="ml-2 h-4 w-4" />
                       </Link>
                     </Button>
@@ -112,3 +112,5 @@ export default function ServicesPage() {
     </div>
   );
 }
+
+    

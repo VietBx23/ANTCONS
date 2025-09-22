@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -84,38 +85,40 @@ export default function ProjectsPage() {
                   transition={{ duration: 0.4, ease: "easeInOut" }}
                 >
                   <Card className="overflow-hidden group h-full flex flex-col bg-card border">
-                    <CardContent className="p-0 flex-grow flex flex-col">
-                      <div className="relative aspect-video">
-                        <Image
-                          src={projectImage.imageUrl}
-                          alt={project.title}
-                          data-ai-hint={project.title.toLowerCase().split(' ').slice(0, 2).join(' ')}
-                          fill
-                          className="object-cover transition-transform duration-300 group-hover:scale-105"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
-                         <Badge variant="secondary" className="absolute top-3 left-3">{project.category}</Badge>
-                      </div>
-                      <div className="p-6 flex flex-col flex-grow">
-                        <h3 className="text-xl font-bold mb-3">
-                          {project.title}
-                        </h3>
-                        <div className="text-sm text-muted-foreground space-y-3 mt-auto">
-                           <div className="flex items-center gap-2">
-                             <Maximize className="w-4 h-4 text-primary"/>
-                             <span><strong>Diện tích:</strong> {project.info.area}</span>
-                           </div>
-                           <div className="flex items-center gap-2">
-                            <Calendar className="w-4 h-4 text-primary"/>
-                            <span><strong>Thời gian:</strong> {project.info.duration}</span>
-                           </div>
-                           <div className="flex items-center gap-2">
-                            <MapPin className="w-4 h-4 text-primary"/>
-                            <span><strong>Vị trí:</strong> {project.info.location}</span>
-                           </div>
-                        </div>
-                      </div>
-                    </CardContent>
+                     <Link href={`/projects/${project.slug}`} className="flex flex-col flex-grow">
+                        <CardContent className="p-0 flex-grow flex flex-col">
+                          <div className="relative aspect-video">
+                            <Image
+                              src={projectImage.imageUrl}
+                              alt={project.title}
+                              data-ai-hint={project.title.toLowerCase().split(' ').slice(0, 2).join(' ')}
+                              fill
+                              className="object-cover transition-transform duration-300 group-hover:scale-105"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+                            <Badge variant="secondary" className="absolute top-3 left-3">{project.category}</Badge>
+                          </div>
+                          <div className="p-6 flex flex-col flex-grow">
+                            <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors">
+                              {project.title}
+                            </h3>
+                            <div className="text-sm text-muted-foreground space-y-3 mt-auto">
+                              <div className="flex items-center gap-2">
+                                <Maximize className="w-4 h-4 text-primary"/>
+                                <span><strong>Diện tích:</strong> {project.info.area}</span>
+                              </div>
+                              <div className="flex items-center gap-2">
+                                <Calendar className="w-4 h-4 text-primary"/>
+                                <span><strong>Thời gian:</strong> {project.info.duration}</span>
+                              </div>
+                              <div className="flex items-center gap-2">
+                                <MapPin className="w-4 h-4 text-primary"/>
+                                <span><strong>Vị trí:</strong> {project.info.location}</span>
+                              </div>
+                            </div>
+                          </div>
+                        </CardContent>
+                      </Link>
                   </Card>
                 </motion.div>
               )})}
@@ -131,3 +134,5 @@ export default function ProjectsPage() {
     </div>
   );
 }
+
+    

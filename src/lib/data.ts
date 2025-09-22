@@ -38,6 +38,7 @@ export const navLinks = [
 
 type Service = {
   title: string;
+  slug: string;
   description: string;
   icon: Icon;
   imageId: string;
@@ -47,6 +48,7 @@ type Service = {
 export const services: Service[] = [
   {
     title: "Thiết kế kiến trúc",
+    slug: "thiet-ke-kien-truc",
     description: "Giải pháp sáng tạo, tối ưu công năng và thẩm mỹ cho từng không gian sống.",
     icon: HardHat,
     imageId: "service-design",
@@ -54,6 +56,7 @@ export const services: Service[] = [
   },
   {
     title: "Thi công xây dựng",
+    slug: "thi-cong-xay-dung",
     description: "Tổng thầu uy tín, cam kết tiến độ, chất lượng và an toàn tuyệt đối.",
     icon: CraneIcon,
     imageId: "service-construction",
@@ -61,6 +64,7 @@ export const services: Service[] = [
   },
   {
     title: "Nội thất & Hoàn thiện",
+    slug: "noi-that-hoan-thien",
     description: "Giải pháp trọn gói, kiến tạo không gian sống và làm việc đẳng cấp.",
     icon: Paintbrush,
     imageId: "service-interior",
@@ -68,6 +72,7 @@ export const services: Service[] = [
   },
   {
     title: "Tư vấn & Giám sát",
+    slug: "tu-van-giam-sat",
     description: "Đảm bảo chất lượng công trình theo đúng tiêu chuẩn kỹ thuật quốc tế.",
     icon: ClipboardList,
     imageId: "service-consulting",
@@ -75,6 +80,7 @@ export const services: Service[] = [
   },
   {
     title: "Quản lý dự án",
+    slug: "quan-ly-du-an",
     description: "Tối ưu hóa nguồn lực, kiểm soát tiến độ và chi phí, đảm bảo dự án thành công.",
     icon: Users,
     imageId: "service-management",
@@ -82,6 +88,7 @@ export const services: Service[] = [
   },
   {
     title: "Sửa chữa & Cải tạo",
+    slug: "sua-chua-cai-tao",
     description: "Mang lại diện mạo mới và giá trị bền vững cho công trình hiện hữu.",
     icon: Wrench,
     imageId: "service-renovation",
@@ -92,30 +99,36 @@ export const services: Service[] = [
 export const projects = [
   {
     title: "Biệt thự Hiện đại Quận 2",
+    slug: "biet-thu-hien-dai-quan-2",
     category: "Nhà ở & biệt thự",
     imageId: "project-residential-1",
+    description: "Dự án biệt thự sang trọng với thiết kế không gian mở, hồ bơi vô cực và nội thất tinh tế. Antcons đảm nhận vai trò tổng thầu, từ thiết kế kiến trúc, thi công xây dựng đến hoàn thiện nội thất, mang đến một không gian sống đẳng cấp và hài hòa với thiên nhiên.",
     info: {
       area: "450 m²",
       duration: "12 tháng",
       location: "Quận 2, TP.HCM",
     },
-    images: ["project-residential-1", "service-interior", "about1"]
+    images: ["project-residential-1", "service-interior", "about-main"]
   },
   {
     title: "Tòa nhà Văn phòng The Peak",
+    slug: "toa-nha-van-phong-the-peak",
     category: "Cao ốc văn phòng",
     imageId: "project-office-1",
+    description: "Là một trong những tòa nhà văn phòng hạng A tại trung tâm thành phố, The Peak sở hữu kiến trúc mặt dựng kính ấn tượng và không gian làm việc hiện đại. Dự án là minh chứng cho năng lực của Antcons trong việc triển khai các công trình quy mô lớn, đòi hỏi kỹ thuật phức tạp.",
     info: {
       area: "12,000 m²",
       duration: "24 tháng",
       location: "Quận 1, TP.HCM",
     },
-    images: ["project-office-1", "project-office-2", "about2"]
+    images: ["project-office-1", "project-office-2", "hero-slide-2"]
   },
   {
     title: "Nhà máy Chế biến Starlight",
+    slug: "nha-may-che-bien-starlight",
     category: "Công trình công nghiệp",
     imageId: "project-industrial-1",
+    description: "Dự án nhà xưởng công nghệ cao, đáp ứng các tiêu chuẩn khắt khe về an toàn và sản xuất. Antcons đã áp dụng các giải pháp xây dựng tiên tiến, kết cấu thép tiền chế để tối ưu hóa tiến độ và chi phí, bàn giao công trình vượt mong đợi của chủ đầu tư.",
     info: {
       area: "30,000 m²",
       duration: "18 tháng",
@@ -125,19 +138,23 @@ export const projects = [
   },
   {
     title: "Nhà phố Tân Cổ điển",
+    slug: "nha-pho-tan-co-dien",
     category: "Nhà ở & biệt thự",
     imageId: "project-residential-2",
+    description: "Sự kết hợp hài hòa giữa nét đẹp cổ điển châu Âu và tiện nghi hiện đại. Công trình được đội ngũ Antcons chăm chút trong từng chi tiết, từ những đường phào chỉ tinh xảo đến việc lựa chọn vật liệu cao cấp, tạo nên một không gian sống sang trọng và ấm cúng.",
     info: {
       area: "300 m²",
       duration: "8 tháng",
       location: "Quận 7, TP.HCM",
     },
-    images: ["project-residential-2", "service-design", "hero-1"]
+    images: ["project-residential-2", "service-design", "hero-slide-1"]
   },
   {
     title: "Cải tạo Khách sạn Majestic",
+    slug: "cai-tao-khach-san-majestic",
     category: "Hạ tầng & công cộng",
     imageId: "project-infra-1",
+    description: "Dự án cải tạo và nâng cấp một trong những khách sạn lâu đời và mang tính biểu tượng của thành phố. Antcons đã thực hiện việc làm mới không gian nội thất, hiện đại hóa hệ thống kỹ thuật mà vẫn giữ trọn vẹn nét đẹp kiến trúc di sản của công trình.",
     info: {
         area: "5,000 m²",
         duration: "10 tháng",
@@ -147,8 +164,10 @@ export const projects = [
   },
   {
       title: "Khu phức hợp The Sun",
+      slug: "khu-phuc-hop-the-sun",
       category: "Cao ốc văn phòng",
       imageId: "project-office-2",
+      description: "Một tổ hợp đa chức năng bao gồm trung tâm thương mại, văn phòng cho thuê và căn hộ cao cấp. Antcons tự hào là nhà thầu chính, góp phần kiến tạo nên một biểu tượng mới cho thành phố Đà Nẵng, một công trình hiện đại và năng động.",
       info: {
           area: "25,000 m²",
           duration: "36 tháng",
@@ -331,3 +350,5 @@ export const commitments = [
     description: "Sẵn sàng hỗ trợ, tư vấn mọi vấn đề liên quan đến công trình ngay cả sau khi đã hết thời gian bảo hành.",
   },
 ];
+
+    
