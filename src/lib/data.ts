@@ -52,7 +52,12 @@ export const services: Service[] = [
     description: "Giải pháp sáng tạo, tối ưu công năng và thẩm mỹ cho từng không gian sống.",
     icon: HardHat,
     imageId: "service-design",
-    details: "Dịch vụ thiết kế kiến trúc của Antcons không chỉ dừng lại ở việc tạo ra những bản vẽ đẹp, mà là quá trình kiến tạo nên những không gian sống và làm việc thực sự tối ưu, bền vững và mang đậm dấu ấn cá nhân. Quy trình của chúng tôi bắt đầu bằng việc lắng nghe sâu sắc ý tưởng và nhu cầu của bạn, từ đó phát triển thành các phương án mặt bằng công năng, phối cảnh 3D trực quan và cuối cùng là bộ hồ sơ thiết kế kỹ thuật thi công chi tiết. Chúng tôi am hiểu các quy chuẩn xây dựng, các giải pháp vật liệu mới và xu hướng kiến trúc đương đại để đảm bảo mỗi công trình là sự kết hợp hoàn hảo giữa thẩm mỹ, công năng, phong thủy và hiệu quả kinh tế.",
+    details: `
+      <h2>Quy Trình Thiết Kế Toàn Diện</h2>
+      <p>Dịch vụ thiết kế kiến trúc của Antcons không chỉ dừng lại ở việc tạo ra những bản vẽ đẹp, mà là quá trình kiến tạo nên những không gian sống và làm việc thực sự tối ưu, bền vững và mang đậm dấu ấn cá nhân. Quy trình của chúng tôi bắt đầu bằng việc lắng nghe sâu sắc ý tưởng và nhu cầu của bạn, từ đó phát triển thành các phương án mặt bằng công năng, phối cảnh 3D trực quan và cuối cùng là bộ hồ sơ thiết kế kỹ thuật thi công chi tiết.</p>
+      <h2>Am Hiểu Chuyên Sâu & Sáng Tạo Vượt Bậc</h2>
+      <p>Chúng tôi am hiểu các quy chuẩn xây dựng, các giải pháp vật liệu mới và xu hướng kiến trúc đương đại để đảm bảo mỗi công trình là sự kết hợp hoàn hảo giữa thẩm mỹ, công năng, phong thủy và hiệu quả kinh tế. Đội ngũ kiến trúc sư của chúng tôi luôn tìm tòi, sáng tạo để đưa ra những giải pháp đột phá, tối ưu hóa không gian và ánh sáng tự nhiên, mang lại trải nghiệm sống đẳng cấp cho gia chủ.</p>
+    `,
   },
   {
     title: "Thi công xây dựng",
@@ -60,7 +65,12 @@ export const services: Service[] = [
     description: "Tổng thầu uy tín, cam kết tiến độ, chất lượng và an toàn tuyệt đối.",
     icon: CraneIcon,
     imageId: "service-construction",
-    details: "Với vai trò tổng thầu thi công, Antcons tự tin đảm nhận trọn vẹn việc hiện thực hóa bản vẽ thiết kế thành công trình thực tế. Năng lực của chúng tôi trải dài trên nhiều loại hình dự án, từ nhà phố, biệt thự, cao ốc văn phòng cho đến nhà xưởng công nghiệp quy mô lớn. Chúng tôi áp dụng hệ thống quản lý chất lượng nghiêm ngặt theo tiêu chuẩn ISO, kết hợp với đội ngũ kỹ sư giám sát giàu kinh nghiệm và công nhân lành nghề. Mỗi công đoạn, từ xử lý nền móng, xây dựng phần thô đến hoàn thiện chi tiết, đều được kiểm soát chặt chẽ để đảm bảo công trình không chỉ đẹp mà còn bền vững, an toàn tuyệt đối và đúng tiến độ cam kết.",
+    details: `
+      <h2>Tổng Thầu Uy Tín & Chuyên Nghiệp</h2>
+      <p>Với vai trò tổng thầu thi công, Antcons tự tin đảm nhận trọn vẹn việc hiện thực hóa bản vẽ thiết kế thành công trình thực tế. Năng lực của chúng tôi trải dài trên nhiều loại hình dự án, từ nhà phố, biệt thự, cao ốc văn phòng cho đến nhà xưởng công nghiệp quy mô lớn.</p>
+      <h2>Quản Lý Chất Lượng Nghiêm Ngặt</h2>
+      <p>Chúng tôi áp dụng hệ thống quản lý chất lượng nghiêm ngặt theo tiêu chuẩn ISO, kết hợp với đội ngũ kỹ sư giám sát giàu kinh nghiệm và công nhân lành nghề. Mỗi công đoạn, từ xử lý nền móng, xây dựng phần thô đến hoàn thiện chi tiết, đều được kiểm soát chặt chẽ để đảm bảo công trình không chỉ đẹp mà còn bền vững, an toàn tuyệt đối và đúng tiến độ cam kết. An toàn lao động là ưu tiên số một trên mọi công trường của chúng tôi.</p>
+    `,
   },
   {
     title: "Nội thất & Hoàn thiện",
@@ -68,7 +78,12 @@ export const services: Service[] = [
     description: "Giải pháp trọn gói, kiến tạo không gian sống và làm việc đẳng cấp.",
     icon: Paintbrush,
     imageId: "service-interior",
-    details: "Một công trình chỉ thực sự hoàn hảo khi không gian nội thất được chăm chút tỉ mỉ. Antcons cung cấp giải pháp hoàn thiện nội thất 'chìa khóa trao tay', đồng bộ từ phong cách thiết kế đến chất lượng thi công. Dù bạn yêu thích phong cách hiện đại, tối giản, tân cổ điển hay industrial, đội ngũ thiết kế của chúng tôi sẽ tạo ra những không gian 3D sống động, giúp bạn hình dung rõ nét về tổ ấm tương lai. Chúng tôi có hệ thống xưởng sản xuất và đối tác cung cấp vật liệu uy tín, đảm bảo từng sản phẩm đồ gỗ, từng chi tiết trang trí đều đạt đến độ tinh xảo cao nhất, mang lại một không gian sống đẳng cấp và tiện nghi.",
+    details: `
+      <h2>Giải Pháp "Chìa Khóa Trao Tay"</h2>
+      <p>Một công trình chỉ thực sự hoàn hảo khi không gian nội thất được chăm chút tỉ mỉ. Antcons cung cấp giải pháp hoàn thiện nội thất 'chìa khóa trao tay', đồng bộ từ phong cách thiết kế đến chất lượng thi công. Dù bạn yêu thích phong cách hiện đại, tối giản, tân cổ điển hay industrial, đội ngũ thiết kế của chúng tôi sẽ tạo ra những không gian 3D sống động, giúp bạn hình dung rõ nét về tổ ấm tương lai.</p>
+      <h2>Chất Lượng Tinh Xảo</h2>
+      <p>Chúng tôi có hệ thống xưởng sản xuất và đối tác cung cấp vật liệu uy tín, đảm bảo từng sản phẩm đồ gỗ, từng chi tiết trang trí đều đạt đến độ tinh xảo cao nhất, mang lại một không gian sống đẳng cấp, tiện nghi và thể hiện rõ cá tính của chủ nhân.</p>
+    `,
   },
   {
     title: "Tư vấn & Giám sát",
@@ -76,7 +91,12 @@ export const services: Service[] = [
     description: "Đảm bảo chất lượng công trình theo đúng tiêu chuẩn kỹ thuật quốc tế.",
     icon: ClipboardList,
     imageId: "service-consulting",
-    details: "Đối với các chủ đầu tư không có nhiều kinh nghiệm trong xây dựng, việc kiểm soát chất lượng nhà thầu là một thách thức. Dịch vụ tư vấn và giám sát của Antcons ra đời để trở thành 'cánh tay phải' đắc lực của bạn. Đội ngũ kỹ sư giám sát độc lập của chúng tôi sẽ thay mặt bạn làm việc tại công trường, kiểm tra chất lượng vật liệu đầu vào, giám sát quy trình thi công của nhà thầu, đảm bảo mọi thứ đều tuân thủ đúng bản vẽ thiết kế và tiêu chuẩn kỹ thuật. Dịch vụ này giúp bạn ngăn ngừa các sai sót tiềm ẩn, tránh phát sinh chi phí không đáng có và đảm bảo chất lượng công trình ở mức cao nhất.",
+    details: `
+      <h2>Người "Bảo Vệ" Quyền Lợi Cho Chủ Đầu Tư</h2>
+      <p>Đối với các chủ đầu tư không có nhiều kinh nghiệm trong xây dựng, việc kiểm soát chất lượng nhà thầu là một thách thức. Dịch vụ tư vấn và giám sát của Antcons ra đời để trở thành 'cánh tay phải' đắc lực, bảo vệ quyền lợi và chất lượng công trình cho bạn.</p>
+      <h2>Quy Trình Giám Sát Chặt Chẽ</h2>
+      <p>Đội ngũ kỹ sư giám sát độc lập của chúng tôi sẽ thay mặt bạn làm việc tại công trường, kiểm tra chất lượng vật liệu đầu vào, giám sát quy trình thi công của nhà thầu, đảm bảo mọi thứ đều tuân thủ đúng bản vẽ thiết kế và tiêu chuẩn kỹ thuật. Dịch vụ này giúp bạn ngăn ngừa các sai sót tiềm ẩn, tránh phát sinh chi phí không đáng có và đảm bảo chất lượng công trình ở mức cao nhất.</p>
+    `,
   },
   {
     title: "Quản lý dự án",
@@ -84,7 +104,12 @@ export const services: Service[] = [
     description: "Tối ưu hóa nguồn lực, kiểm soát tiến độ và chi phí, đảm bảo dự án thành công.",
     icon: Users,
     imageId: "service-management",
-    details: "Quản lý một dự án xây dựng đòi hỏi sự phối hợp phức tạp giữa nhiều bên, từ thiết kế, nhà thầu, nhà cung cấp đến các cơ quan chức năng. Dịch vụ quản lý dự án chuyên nghiệp của Antcons giúp bạn đơn giản hóa quá trình này. Chúng tôi sẽ thay bạn lập kế hoạch tổng thể, điều phối công việc, quản lý dòng tiền, kiểm soát tiến độ và xử lý mọi vấn đề phát sinh. Bằng cách áp dụng các công cụ quản lý hiện đại và kinh nghiệm thực tiễn, chúng tôi giúp tối ưu hóa nguồn lực, đảm bảo dự án hoàn thành đúng ngân sách, đúng thời hạn và đạt chất lượng như kỳ vọng.",
+    details: `
+      <h2>Đơn Giản Hóa Sự Phức Tạp</h2>
+      <p>Quản lý một dự án xây dựng đòi hỏi sự phối hợp phức tạp giữa nhiều bên, từ thiết kế, nhà thầu, nhà cung cấp đến các cơ quan chức năng. Dịch vụ quản lý dự án chuyên nghiệp của Antcons giúp bạn đơn giản hóa quá trình này, giải phóng bạn khỏi những lo toan thường nhật.</p>
+      <h2>Tối Ưu Hóa & Hiệu Quả</h2>
+      <p>Chúng tôi sẽ thay bạn lập kế hoạch tổng thể, điều phối công việc, quản lý dòng tiền, kiểm soát tiến độ và xử lý mọi vấn đề phát sinh. Bằng cách áp dụng các công cụ quản lý hiện đại như BIM và kinh nghiệm thực tiễn, chúng tôi giúp tối ưu hóa nguồn lực, đảm bảo dự án hoàn thành đúng ngân sách, đúng thời hạn và đạt chất lượng như kỳ vọng.</p>
+    `,
   },
   {
     title: "Sửa chữa & Cải tạo",
@@ -92,7 +117,12 @@ export const services: Service[] = [
     description: "Mang lại diện mạo mới và giá trị bền vững cho công trình hiện hữu.",
     icon: Wrench,
     imageId: "service-renovation",
-    details: "Thời gian và quá trình sử dụng có thể làm công trình xuống cấp hoặc không còn phù hợp với nhu cầu hiện tại. Dịch vụ sửa chữa và cải tạo của Antcons giúp 'thổi một luồng sinh khí mới' vào không gian cũ của bạn. Chúng tôi thực hiện từ các công việc nhỏ như sơn mới, chống thấm, sửa chữa hệ thống điện nước, đến các dự án lớn như thay đổi công năng, cơi nới không gian, hay làm mới hoàn toàn mặt tiền. Với sự khảo sát kỹ lưỡng và tư vấn tận tâm, chúng tôi sẽ đưa ra giải pháp cải tạo thông minh, tiết kiệm chi phí và giúp nâng cao giá trị bất động sản của bạn.",
+    details: `
+      <h2>"Thổi Hồn" Cho Không Gian Cũ</h2>
+      <p>Thời gian và quá trình sử dụng có thể làm công trình xuống cấp hoặc không còn phù hợp với nhu cầu hiện tại. Dịch vụ sửa chữa và cải tạo của Antcons giúp 'thổi một luồng sinh khí mới' vào không gian cũ của bạn, biến những điều không thể thành có thể.</p>
+      <h2>Giải Pháp Toàn Diện & Tiết Kiệm</h2>
+      <p>Chúng tôi thực hiện từ các công việc nhỏ như sơn mới, chống thấm, sửa chữa hệ thống điện nước, đến các dự án lớn như thay đổi công năng, cơi nới không gian, hay làm mới hoàn toàn mặt tiền. Với sự khảo sát kỹ lưỡng và tư vấn tận tâm, chúng tôi sẽ đưa ra giải pháp cải tạo thông minh, tiết kiệm chi phí và giúp nâng cao giá trị bất động sản của bạn một cách bền vững.</p>
+    `,
   },
 ];
 

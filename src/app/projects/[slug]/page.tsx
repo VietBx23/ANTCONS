@@ -98,7 +98,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
 
                 <MotionDiv variants={variants} className="lg:col-span-1">
                     <div className="sticky top-24">
-                        <Card className="bg-card border shadow-sm">
+                        <Card className="bg-card border shadow-md">
                             <CardHeader>
                                 <CardTitle>Thông tin chi tiết</CardTitle>
                             </CardHeader>
@@ -126,7 +126,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
                                </div>
                             </CardContent>
                         </Card>
-                        <Button asChild variant="outline" className="w-full mt-6">
+                        <Button asChild className="w-full mt-6">
                             <Link href="/projects">
                                 <ArrowLeft className="h-4 w-4 mr-2" />
                                 Quay lại danh sách dự án
@@ -159,7 +159,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
                     return (
                         <MotionDiv variants={variants} custom={i} key={p.slug}>
                             <Link href={`/projects/${p.slug}`} className="block group">
-                            <Card className="overflow-hidden shadow-lg bg-card border h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                            <Card className="overflow-hidden shadow-md bg-card border h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                                 <CardContent className="p-0">
                                 <div className="relative aspect-[4/3]">
                                     <Image

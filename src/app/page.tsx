@@ -50,7 +50,7 @@ export default function HomePage() {
    const autoplayPlugin = useRef(Autoplay({ delay: 5000, stopOnInteraction: true }));
   return (
     <div className="flex flex-col min-h-[100dvh] bg-background overflow-x-hidden">
-      <section className="relative w-full h-[90vh] md:h-screen text-center">
+      <section className="relative w-full h-[90vh] md:h-screen text-center group">
         <Carousel 
           plugins={[autoplayPlugin.current]}
           className="w-full h-full"
@@ -113,8 +113,8 @@ export default function HomePage() {
               </CarouselItem>
             ))}
           </CarouselContent>
-           <CarouselPrevious className="absolute left-4 top-1/2 -translate-y-1/2 z-20 text-white bg-white/20 hover:bg-white/40 border-white/40 hidden md:flex" />
-           <CarouselNext className="absolute right-4 top-1/2 -translate-y-1/2 z-20 text-white bg-white/20 hover:bg-white/40 border-white/40 hidden md:flex" />
+           <CarouselPrevious className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-20 text-white bg-white/20 hover:bg-white/40 border-white/40 hidden md:flex opacity-0 group-hover:opacity-100 transition-opacity" />
+           <CarouselNext className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-20 text-white bg-white/20 hover:bg-white/40 border-white/40 hidden md:flex opacity-0 group-hover:opacity-100 transition-opacity" />
         </Carousel>
       </section>
 
@@ -134,7 +134,7 @@ export default function HomePage() {
                 variants={variants}
                 custom={i}
                 key={achievement.label}
-                className="text-center p-6 rounded-lg bg-card shadow-sm border transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+                className="text-center p-6 rounded-lg bg-card shadow-md border transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
               >
                 <Icon className="h-12 w-12 text-primary mx-auto mb-4" />
                 <div className="text-4xl lg:text-5xl font-bold text-primary">
@@ -189,7 +189,7 @@ export default function HomePage() {
               const Icon = service.icon;
               return (
                 <MotionDiv variants={variants} custom={i} key={service.title}>
-                  <Card className="text-left group transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border shadow-lg bg-card h-full overflow-hidden">
+                  <Card className="text-left group transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border shadow-md bg-card h-full overflow-hidden">
                     <CardHeader className="flex-row items-center gap-5 space-y-0">
                       <div className="bg-primary/10 text-primary rounded-full p-3 w-fit">
                         <Icon className="h-7 w-7" />
@@ -270,7 +270,7 @@ export default function HomePage() {
                     >
                       <div className="p-1">
                         <Link href={`/projects/${project.slug}`} className="block group">
-                          <Card className="overflow-hidden shadow-lg bg-card border transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                          <Card className="overflow-hidden shadow-md bg-card border transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                             <CardContent className="p-0">
                               <div className="relative aspect-[4/3]">
                                 <Image
@@ -366,7 +366,7 @@ export default function HomePage() {
               const Icon = step.icon;
               return (
                 <MotionDiv variants={variants} custom={index} key={step.title}>
-                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border bg-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-md border bg-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                     <div className="text-4xl font-bold text-primary/20">
                       0{index + 1}
                     </div>

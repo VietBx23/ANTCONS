@@ -30,8 +30,8 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
 
   return (
     <div className="bg-background pt-16">
-      <section className="bg-secondary relative h-[40vh] flex items-center justify-center text-center">
-        <div className="absolute inset-0 bg-black/50 z-10" />
+      <section className="bg-secondary relative h-[50vh] flex items-center justify-center text-center">
+        <div className="absolute inset-0 bg-black/60 z-10" />
         <Image 
             src={serviceImage?.imageUrl || `https://picsum.photos/seed/${service.slug}/1920/1080`}
             alt={service.title}
@@ -61,21 +61,21 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
 
       <section>
         <div className="container px-4 md:px-6">
-            <div className="max-w-3xl mx-auto">
+            <div className="max-w-4xl mx-auto">
                  <MotionDiv 
                     initial="hidden"
                     whileInView="visible"
                     viewport={{ once: true, amount: 0.2 }}
                     transition={{ staggerChildren: 0.2 }}
-                    className="prose prose-lg max-w-none text-muted-foreground"
+                    className="prose prose-lg max-w-none text-muted-foreground prose-h2:text-foreground prose-h2:font-bold prose-h2:mb-4 prose-h2:border-b prose-h2:pb-2 prose-p:mb-6"
                 >
                     <MotionDiv variants={variants}>
-                        <p className="text-xl leading-relaxed">{service.details}</p>
+                        <p className="text-xl leading-relaxed">{service.description}</p>
                     </MotionDiv>
                     <MotionDiv variants={variants}>
-                        <p>{service.description}</p>
+                         <div dangerouslySetInnerHTML={{ __html: service.details }} />
                     </MotionDiv>
-                    <MotionDiv variants={variants} className="mt-8">
+                    <MotionDiv variants={variants} className="mt-8 not-prose">
                          <Button asChild size="lg">
                             <Link href="/contact">
                                 Đăng ký tư vấn dịch vụ <ArrowRight className="ml-2 h-4 w-4" />

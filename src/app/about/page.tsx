@@ -120,7 +120,7 @@ export default function AboutPage() {
             className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {coreValues.map((value, i) => (
               <MotionDiv variants={variants} custom={i} key={value.title}>
-                <Card className="text-center py-6 h-full hover:-translate-y-2 transition-transform duration-300 bg-card border">
+                <Card className="text-center py-6 h-full hover:-translate-y-2 transition-transform duration-300 bg-card border shadow-md hover:shadow-xl">
                   <CardHeader>
                     <CheckCircle2 className="mx-auto h-10 w-10 text-accent" />
                     <CardTitle>{value.title}</CardTitle>
@@ -162,7 +162,7 @@ export default function AboutPage() {
                 const Icon = commitment.icon;
                 return (
                  <MotionDiv variants={variants} custom={i} key={commitment.title}>
-                   <Card className="p-6 text-center h-full bg-card border hover:shadow-xl transition-shadow hover:-translate-y-2">
+                   <Card className="p-6 text-center h-full bg-card border shadow-md hover:shadow-xl transition-shadow hover:-translate-y-2">
                       <Icon className="w-12 h-12 text-accent mx-auto mb-4" />
                         <h3 className="font-headline text-xl font-semibold">{commitment.title}</h3>
                         <p className="text-muted-foreground mt-2 text-sm">{commitment.description}</p>
@@ -209,7 +209,7 @@ export default function AboutPage() {
               );
               return (
                 <MotionDiv variants={variants} custom={i} key={member.name}>
-                  <Card className="overflow-hidden text-center group h-full bg-card border hover:-translate-y-2 transition-transform duration-300">
+                  <Card className="overflow-hidden text-center group h-full bg-card border shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
                     <div className="relative h-64 w-full">
                       <Image
                         src={memberImage?.imageUrl || "https://picsum.photos/seed/team/400/400"}

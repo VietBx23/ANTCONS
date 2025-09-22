@@ -80,10 +80,10 @@ export default function ClientsPage() {
                   );
                   return (
                     <CarouselItem key={testimonial.name} className="md:basis-1/2">
-                      <MotionDiv variants={variants} custom={i} className="p-4 h-full">
-                        <Card className="flex flex-col h-full shadow-sm bg-card border">
-                          <CardContent className="p-6 flex-grow space-y-4">
-                            <div className="flex text-accent">
+                      <div className="p-4 h-full">
+                        <Card className="flex flex-col h-full shadow-lg bg-card border">
+                          <CardContent className="p-8 flex-grow space-y-4">
+                            <div className="flex text-primary">
                               <Star className="fill-current" />
                               <Star className="fill-current" />
                               <Star className="fill-current" />
@@ -94,26 +94,30 @@ export default function ClientsPage() {
                               {testimonial.quote}
                             </q>
                           </CardContent>
-                          <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-secondary/50">
-                            <Avatar className="h-12 w-12">
-                              <AvatarImage
-                                src={testimonialImage?.imageUrl}
+                          <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-secondary/80">
+                            <div className="relative h-14 w-14 rounded-full overflow-hidden border-2 border-primary">
+                               <Image
+                                src={
+                                  testimonialImage?.imageUrl || "https://picsum.photos/seed/person/100/100"
+                                }
                                 alt={testimonial.name}
                                 data-ai-hint={testimonialImage?.imageHint}
+                                fill
+                                className="object-cover"
                               />
-                              <AvatarFallback>
-                                {testimonial.name.charAt(0)}
-                              </AvatarFallback>
-                            </Avatar>
+                            </div>
+                           
                             <div>
-                              <CardTitle className="text-base">{testimonial.name}</CardTitle>
+                              <CardTitle className="text-base">
+                                {testimonial.name}
+                              </CardTitle>
                               <p className="text-sm text-muted-foreground">
                                 {testimonial.company}
                               </p>
                             </div>
                           </CardHeader>
                         </Card>
-                      </MotionDiv>
+                      </div>
                     </CarouselItem>
                   );
                 })}
@@ -198,7 +202,7 @@ export default function ClientsPage() {
               transition={{ staggerChildren: 0.2 }}
               className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
              <MotionDiv variants={variants}>
-               <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full bg-card border">
+               <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full bg-card border shadow-md">
                   <ShieldCheck className="w-16 h-16 text-accent flex-shrink-0" />
                   <div>
                     <h3 className="font-headline text-xl font-semibold">Chứng chỉ ISO 9001:2015</h3>
@@ -207,7 +211,7 @@ export default function ClientsPage() {
                </Card>
              </MotionDiv>
               <MotionDiv variants={variants}>
-                <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full bg-card border">
+                <Card className="flex flex-col sm:flex-row items-center p-6 gap-6 text-center sm:text-left h-full bg-card border shadow-md">
                   <Award className="w-16 h-16 text-accent flex-shrink-0" />
                   <div>
                     <h3 className="font-headline text-xl font-semibold">Năng Lực Xây Dựng Hạng I</h3>
