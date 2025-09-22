@@ -43,7 +43,7 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-4">
            <Button asChild className="hidden sm:flex" variant="outline">
-             <Link href="/contact"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
+             <Link href="/contact" className="gap-2"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
            </Button>
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
@@ -82,7 +82,7 @@ export function Header() {
                       {link.label}
                     </Link>
                   ))}
-                   <Button asChild className="w-full bg-accent hover:bg-accent/90 text-accent-foreground gap-2 mt-4">
+                   <Button asChild className="w-full gap-2 mt-4">
                      <Link href="/contact"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
                   </Button>
                 </nav>
