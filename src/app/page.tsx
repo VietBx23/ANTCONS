@@ -73,7 +73,7 @@ export default function HomePage() {
                   <div className="absolute inset-0 bg-black/60 z-10" />
                   <Image
                     src={slide.imageUrl}
-                    alt={slide.alt}
+                    alt={slide.alt || "Banner image for Antcons"}
                     data-ai-hint={slide.imageHint}
                     fill
                     className="object-cover"
@@ -126,7 +126,7 @@ export default function HomePage() {
         </Carousel>
       </section>
 
-      <section className="pt-8">
+      <section className="pt-16">
         <div className="container px-4 md:px-6">
           <MotionDiv
             initial="hidden"
@@ -153,8 +153,8 @@ export default function HomePage() {
 
       <ParallaxBackground
         src="https://picsum.photos/seed/blueprint-bg/1920/1080"
-        alt="background texture"
-        data-ai-hint="blueprint drawing"
+        alt="background with architectural blueprints"
+        data-ai-hint="architectural blueprints"
       />
 
       <section>
@@ -219,8 +219,8 @@ export default function HomePage() {
 
       <ParallaxBackground
         src="https://picsum.photos/seed/metal-bg/1920/1080"
-        alt="background texture"
-        data-ai-hint="metal texture"
+        alt="background with metal structure"
+        data-ai-hint="metal structure"
       />
 
       <section>
@@ -328,7 +328,7 @@ export default function HomePage() {
 
       <ParallaxBackground
         src="https://picsum.photos/seed/concrete-bg/1920/1080"
-        alt="background texture"
+        alt="background with concrete texture"
         data-ai-hint="concrete texture"
       />
 
@@ -388,7 +388,7 @@ export default function HomePage() {
 
       <ParallaxBackground
         src="https://picsum.photos/seed/wood-bg/1920/1080"
-        alt="background texture"
+        alt="background with wood texture"
         data-ai-hint="wood texture"
       />
 
