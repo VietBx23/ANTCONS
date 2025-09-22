@@ -67,7 +67,7 @@ export default function ProjectsPage() {
                   exit={{ opacity: 0, scale: 0.8 }}
                   transition={{ duration: 0.4, ease: "easeInOut" }}
                 >
-                  <Card className="overflow-hidden group h-full flex flex-col bg-card">
+                  <Card className="overflow-hidden group h-full flex flex-col bg-card border">
                     <CardContent className="p-0 flex-grow flex flex-col">
                       <div className="relative aspect-video">
                         <Image

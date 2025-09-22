@@ -110,7 +110,7 @@ export default function HomePage() {
               <MotionDiv
                 variants={fadeIn}
                 key={achievement.label}
-                className="text-center p-6 rounded-lg bg-card shadow-sm"
+                className="text-center p-6 rounded-lg bg-card shadow-sm border"
               >
                 <div className="text-4xl lg:text-5xl font-bold text-primary">
                   <AnimatedNumber value={achievement.value} />{achievement.suffix}
@@ -164,7 +164,7 @@ export default function HomePage() {
               const Icon = service.icon;
               return (
                 <MotionDiv variants={fadeIn} key={service.title}>
-                  <Card className="text-left group transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border-transparent shadow-lg bg-card h-full overflow-hidden">
+                  <Card className="text-left group transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border shadow-lg bg-card h-full overflow-hidden">
                     <CardHeader className="flex-row items-center gap-5 space-y-0">
                       <div className="bg-primary/10 text-primary rounded-full p-3 w-fit">
                         <Icon className="h-7 w-7" />
@@ -231,7 +231,7 @@ export default function HomePage() {
               const Icon = step.icon;
               return (
                 <MotionDiv variants={fadeIn} key={step.title}>
-                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border-transparent bg-card hover:shadow-xl transition-all duration-300">
+                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border bg-card hover:shadow-xl transition-all duration-300">
                     <div className="text-3xl font-bold text-primary/20">
                       0{index + 1}
                     </div>
@@ -306,7 +306,7 @@ export default function HomePage() {
                     >
                       <div className="p-1">
                         <Link href="/projects" className="block group">
-                          <Card className="overflow-hidden shadow-lg bg-card">
+                          <Card className="overflow-hidden shadow-lg bg-card border">
                             <CardContent className="p-0">
                               <div className="relative aspect-[4/3]">
                                 <Image
@@ -409,7 +409,7 @@ export default function HomePage() {
                       className="md:basis-1/2"
                     >
                       <div className="p-4 h-full">
-                        <Card className="flex flex-col h-full shadow-lg bg-card border-transparent">
+                        <Card className="flex flex-col h-full shadow-lg bg-card border">
                           <CardContent className="p-8 flex-grow space-y-4">
                             <div className="flex text-primary">
                               <Star className="fill-current" />

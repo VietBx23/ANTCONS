@@ -1,190 +1,191 @@
+
 {
   "placeholderImages": [
     {
       "id": "hero-main",
-      "description": "A stunning view of a modern building with a unique facade against a clear sky.",
-      "imageUrl": "https://picsum.photos/seed/new-banner/1920/1080",
+      "description": "A stunning wide shot of a modern architectural building with clean lines and a beautiful sky.",
+      "imageUrl": "https://picsum.photos/seed/hero-architect/1920/1080",
       "imageHint": "modern architecture"
     },
     {
       "id": "project-residential-1",
-      "description": "Modern villa exterior at dusk",
-      "imageUrl": "https://picsum.photos/seed/modern-villa/600/400",
-      "imageHint": "modern villa"
+      "description": "Exterior of a luxurious modern house with a swimming pool.",
+      "imageUrl": "https://picsum.photos/seed/luxury-house/600/400",
+      "imageHint": "luxury house"
     },
     {
       "id": "project-residential-2",
-      "description": "Interior of a luxury apartment living room",
-      "imageUrl": "https://picsum.photos/seed/luxury-apartment/600/400",
-      "imageHint": "luxury apartment"
+      "description": "Minimalist living room with designer furniture.",
+      "imageUrl": "https://picsum.photos/seed/minimalist-living/600/400",
+      "imageHint": "minimalist interior"
     },
     {
       "id": "project-office-1",
-      "description": "Glass facade of a modern office building",
-      "imageUrl": "https://picsum.photos/seed/glass-facade/600/400",
-      "imageHint": "office building"
+      "description": "A modern corporate building with a glass facade reflecting the sky.",
+      "imageUrl": "https://picsum.photos/seed/corporate-building/600/400",
+      "imageHint": "corporate building"
     },
     {
       "id": "project-office-2",
-      "description": "Bright and open modern office interior",
-      "imageUrl": "https://picsum.photos/seed/office-interior/600/400",
-      "imageHint": "office interior"
+      "description": "An open-plan office with contemporary design and natural light.",
+      "imageUrl": "https://picsum.photos/seed/modern-office/600/400",
+      "imageHint": "modern office"
     },
     {
       "id": "project-industrial-1",
-      "description": "Large construction site with cranes",
-      "imageUrl": "https://picsum.photos/seed/construction-site/600/400",
-      "imageHint": "construction site"
+      "description": "A large, clean, and modern industrial warehouse interior.",
+      "imageUrl": "https://picsum.photos/seed/modern-warehouse/600/400",
+      "imageHint": "modern warehouse"
     },
     {
       "id": "project-industrial-2",
-      "description": "Interior of a modern factory warehouse",
-      "imageUrl": "https://picsum.photos/seed/factory-interior/600/400",
-      "imageHint": "factory interior"
+      "description": "Automated production line in a high-tech factory.",
+      "imageUrl": "https://picsum.photos/seed/hitech-factory/600/400",
+      "imageHint": "hightech factory"
     },
     {
       "id": "project-infra-1",
-      "description": "Newly constructed highway overpass",
-      "imageUrl": "https://picsum.photos/seed/highway-overpass/600/400",
-      "imageHint": "highway overpass"
+      "description": "An elegantly designed modern bridge at twilight.",
+      "imageUrl": "https://picsum.photos/seed/modern-bridge/600/400",
+      "imageHint": "modern bridge"
     },
-     {
+    {
       "id": "project-infra-2",
-      "description": "Workers constructing a bridge",
-      "imageUrl": "https://picsum.photos/seed/bridge-construction/600/400",
-      "imageHint": "bridge construction"
+      "description": "A clean and well-lit modern subway station.",
+      "imageUrl": "https://picsum.photos/seed/subway-station/600/400",
+      "imageHint": "subway station"
     },
     {
       "id": "testimonial-1",
-      "description": "Portrait of a male client",
-      "imageUrl": "https://picsum.photos/seed/male-client/100/100",
-      "imageHint": "man portrait"
+      "description": "A professionally dressed man smiling.",
+      "imageUrl": "https://picsum.photos/seed/client-man/100/100",
+      "imageHint": "professional man"
     },
     {
       "id": "testimonial-2",
-      "description": "Portrait of a female property developer",
-      "imageUrl": "https://picsum.photos/seed/female-developer/100/100",
-      "imageHint": "woman portrait"
+      "description": "A confident businesswoman in a modern office.",
+      "imageUrl": "https://picsum.photos/seed/business-woman/100/100",
+      "imageHint": "business woman"
     },
     {
       "id": "testimonial-3",
-      "description": "Portrait of a male CEO in a suit",
-      "imageUrl": "https://picsum.photos/seed/male-ceo/100/100",
-      "imageHint": "ceo portrait"
+      "description": "A smiling senior executive.",
+      "imageUrl": "https://picsum.photos/seed/senior-executive/100/100",
+      "imageHint": "senior executive"
     },
     {
       "id": "partner-vingroup",
-      "description": "Vingroup logo",
-      "imageUrl": "https://picsum.photos/seed/vingroup-logo/140/60",
-      "imageHint": "vingroup logo"
+      "description": "Placeholder for a corporate partner logo.",
+      "imageUrl": "https://picsum.photos/seed/logo1/140/60",
+      "imageHint": "company logo"
     },
     {
       "id": "partner-novaland",
-      "description": "Novaland logo",
-      "imageUrl": "https://picsum.photos/seed/novaland-logo/140/60",
-      "imageHint": "novaland logo"
+      "description": "Placeholder for a corporate partner logo.",
+      "imageUrl": "https://picsum.photos/seed/logo2/140/60",
+      "imageHint": "brand logo"
     },
     {
       "id": "partner-sungroup",
-      "description": "SunGroup logo",
-      "imageUrl": "https://picsum.photos/seed/sungroup-logo/140/60",
-      "imageHint": "sungroup logo"
+      "description": "Placeholder for a corporate partner logo.",
+      "imageUrl": "https://picsum.photos/seed/logo3/140/60",
+      "imageHint": "tech logo"
     },
     {
       "id": "partner-other1",
-      "description": "Hoa Phat Group logo",
-      "imageUrl": "https://picsum.photos/seed/hoaphat-logo/140/60",
-      "imageHint": "steel company"
+      "description": "Placeholder for a corporate partner logo.",
+      "imageUrl": "https://picsum.photos/seed/logo4/140/60",
+      "imageHint": "finance logo"
     },
     {
       "id": "partner-other2",
-      "description": "Coteccons logo",
-      "imageUrl": "https://picsum.photos/seed/coteccons-logo/140/60",
-      "imageHint": "construction company"
+      "description": "Placeholder for a corporate partner logo.",
+      "imageUrl": "https://picsum.photos/seed/logo5/140/60",
+      "imageHint": "global logo"
     },
     {
       "id": "team-1",
-      "description": "Portrait of a senior male architect",
-      "imageUrl": "https://picsum.photos/seed/male-architect/400/400",
-      "imageHint": "male architect"
+      "description": "A handsome, experienced male leader in his office.",
+      "imageUrl": "https://picsum.photos/seed/male-leader/400/400",
+      "imageHint": "male leader"
     },
     {
       "id": "team-2",
-      "description": "Portrait of a female civil engineer",
-      "imageUrl": "https://picsum.photos/seed/female-engineer/400/400",
-      "imageHint": "female engineer"
+      "description": "A creative female architect with a warm smile.",
+      "imageUrl": "https://picsum.photos/seed/female-architect/400/400",
+      "imageHint": "female architect"
     },
     {
       "id": "team-3",
-      "description": "Portrait of a construction project manager",
-      "imageUrl": "https://picsum.photos/seed/project-manager/400/400",
+      "description": "A focused male project manager at a construction site.",
+      "imageUrl": "https://picsum.photos/seed/male-manager/400/400",
       "imageHint": "project manager"
     },
     {
       "id": "team-4",
-      "description": "Portrait of a female interior designer",
-      "imageUrl": "https://picsum.photos/seed/interior-designer/400/400",
-      "imageHint": "interior designer"
+      "description": "A stylish female head of engineering.",
+      "imageUrl": "https://picsum.photos/seed/female-head/400/400",
+      "imageHint": "professional woman"
     },
     {
       "id": "service-design",
-      "description": "Architects reviewing blueprints in an office",
-      "imageUrl": "https://picsum.photos/seed/architect-blueprints/600/400",
-      "imageHint": "architects blueprints"
+      "description": "A detailed architectural model on a desk.",
+      "imageUrl": "https://picsum.photos/seed/arch-model/600/400",
+      "imageHint": "architectural model"
     },
     {
       "id": "service-construction",
-      "description": "Crane on a high-rise building construction site",
-      "imageUrl": "https://picsum.photos/seed/highrise-construction/600/400",
+      "description": "A high-rise building under construction against a blue sky.",
+      "imageUrl": "https://picsum.photos/seed/building-construction/600/400",
       "imageHint": "building construction"
     },
     {
       "id": "service-interior",
-      "description": "Workers installing fixtures in a modern kitchen",
-      "imageUrl": "https://picsum.photos/seed/interior-fitting/600/400",
-      "imageHint": "interior fitting"
+      "description": "A beautifully designed modern living room interior.",
+      "imageUrl": "https://picsum.photos/seed/modern-interior/600/400",
+      "imageHint": "modern interior"
     },
     {
       "id": "service-consulting",
-      "description": "Engineer in a hard hat inspecting a construction site",
-      "imageUrl": "https://picsum.photos/seed/site-inspection/600/400",
-      "imageHint": "site inspection"
+      "description": "Two engineers in hard hats reviewing blueprints on-site.",
+      "imageUrl": "https://picsum.photos/seed/engineers-reviewing/600/400",
+      "imageHint": "engineers blueprints"
     },
-     {
+    {
       "id": "service-management",
-      "description": "Team of engineers discussing project plans on a tablet",
-      "imageUrl": "https://picsum.photos/seed/project-management/600/400",
-      "imageHint": "project management"
+      "description": "A group of professionals in a bright, modern meeting room.",
+      "imageUrl": "https://picsum.photos/seed/pro-meeting/600/400",
+      "imageHint": "business meeting"
     },
     {
       "id": "service-renovation",
-      "description": "A living room before and after renovation",
-      "imageUrl": "https://picsum.photos/seed/home-renovation/600/400",
-      "imageHint": "home renovation"
+      "description": "A stylishly renovated kitchen with new appliances.",
+      "imageUrl": "https://picsum.photos/seed/kitchen-reno/600/400",
+      "imageHint": "kitchen renovation"
     },
     {
       "id": "news-1",
-      "description": "Eco-friendly building with green walls",
-      "imageUrl": "https://picsum.photos/seed/green-building/400/250",
-      "imageHint": "green building"
+      "description": "An innovative building with a sustainable green roof.",
+      "imageUrl": "https://picsum.photos/seed/sustainable-roof/400/250",
+      "imageHint": "green architecture"
     },
     {
       "id": "news-2",
-      "description": "Robotic arm in a modern factory",
-      "imageUrl": "https://picsum.photos/seed/construction-tech/400/250",
-      "imageHint": "construction technology"
+      "description": "A close-up of a 3D printer creating an architectural model.",
+      "imageUrl": "https://picsum.photos/seed/3d-printing-arch/400/250",
+      "imageHint": "3d printing"
     },
     {
       "id": "news-3",
-      "description": "Two construction workers shaking hands on site",
-      "imageUrl": "https://picsum.photos/seed/construction-deal/400/250",
-      "imageHint": "construction workers"
+      "description": "A firm handshake in front of construction blueprints.",
+      "imageUrl": "https://picsum.photos/seed/construction-handshake/400/250",
+      "imageHint": "business handshake"
     },
     {
       "id": "about-story",
-      "description": "A team of architects and engineers in a meeting",
-      "imageUrl": "https://picsum.photos/seed/arch-team-meeting/600/800",
-      "imageHint": "team meeting"
+      "description": "A diverse team of professionals collaborating around a table with blueprints.",
+      "imageUrl": "https://picsum.photos/seed/team-collaboration/600/800",
+      "imageHint": "team collaboration"
     }
   ]
 }

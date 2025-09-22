@@ -25,7 +25,7 @@ export default function ContactPage() {
                 <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl mt-2 mb-6">
                     Mọi thắc mắc hoặc khen ngợi, vui lòng gọi: 0934.038.567 hoặc điền vào biểu mẫu sau
                 </h2>
-                <Card className="bg-card">
+                <Card className="bg-card border">
                     <CardContent className="p-6">
                         <ContactForm />
                     </CardContent>

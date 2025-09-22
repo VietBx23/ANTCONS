@@ -8,12 +8,12 @@ import { Input } from "@/components/ui/input";
 export function Footer() {
   return (
     <footer className="bg-secondary text-secondary-foreground">
-      <div className="bg-background">
+      <div className="bg-background border-t">
          <div className="container px-4 md:px-6 py-8">
             <div className="grid md:grid-cols-2 gap-8 items-center">
                 <h3 className="text-2xl font-bold text-center md:text-left">Đăng ký nhận bản tin để không bỏ lỡ thông tin mới nhất!</h3>
                 <form className="flex w-full max-w-md mx-auto md:mx-0">
-                    <Input type="email" placeholder="Nhập email của bạn" className="bg-muted border-muted-foreground/40 text-foreground placeholder:text-muted-foreground rounded-r-none focus:bg-secondary" />
+                    <Input type="email" placeholder="Nhập email của bạn" className="bg-background border-muted-foreground/40 text-foreground placeholder:text-muted-foreground rounded-r-none focus:bg-secondary" />
                     <Button type="submit" className="bg-accent text-accent-foreground rounded-l-none hover:bg-accent/90">Đăng ký</Button>
                 </form>
             </div>

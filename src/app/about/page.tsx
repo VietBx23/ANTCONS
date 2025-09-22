@@ -120,7 +120,7 @@ export default function AboutPage() {
             className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {coreValues.map((value) => (
               <MotionDiv variants={variants} key={value.title}>
-                <Card className="text-center py-6 h-full hover:-translate-y-2 transition-transform duration-300 bg-card">
+                <Card className="text-center py-6 h-full hover:-translate-y-2 transition-transform duration-300 bg-card border">
                   <CardHeader>
                     <CheckCircle2 className="mx-auto h-10 w-10 text-accent" />
                     <CardTitle>{value.title}</CardTitle>
@@ -170,7 +170,7 @@ export default function AboutPage() {
               );
               return (
                 <MotionDiv variants={variants} key={member.name}>
-                  <Card className="overflow-hidden text-center group h-full bg-card">
+                  <Card className="overflow-hidden text-center group h-full bg-card border">
                     <div className="relative h-64 w-full">
                       <Image
                         src={memberImage?.imageUrl || "https://picsum.photos/seed/team/400/400"}
