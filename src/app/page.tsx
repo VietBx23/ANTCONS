@@ -35,12 +35,24 @@ import {
 } from "@/lib/data";
 import placeholderImagesData from "@/lib/placeholder-images.json";
 import { MotionDiv } from "@/components/motion-div";
-import { variants, staggeredFadeIn, fadeIn } from "@/lib/animations";
+import { staggeredFadeIn, fadeIn } from "@/lib/animations";
 import { AnimatedNumber } from "@/components/animated-number";
 import { ParallaxBackground } from "@/components/parallax-background";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
 const heroSlides = placeholderImages.filter(img => img.id.startsWith("hero-slide"));
+
+const heroVariants = {
+  hidden: { opacity: 0, y: 40 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.8,
+      ease: "easeInOut",
+    },
+  },
+};
 
 export default function HomePage() {
    const autoplayPlugin = useRef(Autoplay({ delay: 5000, stopOnInteraction: true }));
@@ -71,23 +83,23 @@ export default function HomePage() {
                     <MotionDiv
                       initial="hidden"
                       animate="visible"
-                      transition={{ staggerChildren: 0.3 }}
+                      transition={{ staggerChildren: 0.4 }}
                       className="max-w-4xl mx-auto space-y-6"
                     >
-                      <MotionDiv variants={variants}>
+                      <MotionDiv variants={heroVariants}>
                         <h1 className="font-headline tracking-tight text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
                           Kiến Tạo Tương Lai,
                           <br />
                           <span className="text-primary">Xây Dựng Đẳng Cấp</span>
                         </h1>
                       </MotionDiv>
-                      <MotionDiv variants={variants}>
+                      <MotionDiv variants={heroVariants}>
                         <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto">
                           Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự
                           án, từ thiết kế đến thi công hoàn thiện.
                         </p>
                       </MotionDiv>
-                      <MotionDiv variants={variants}>
+                      <MotionDiv variants={heroVariants}>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                           <Button
                             asChild
@@ -146,7 +158,7 @@ export default function HomePage() {
         src="https://picsum.photos/seed/blueprint-bg/1920/1080"
         alt="background texture"
         data-ai-hint="blueprint drawing"
-        className="opacity-5"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -213,7 +225,7 @@ export default function HomePage() {
         src="https://picsum.photos/seed/metal-bg/1920/1080"
         alt="background texture"
         data-ai-hint="metal texture"
-        className="opacity-5"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -323,7 +335,7 @@ export default function HomePage() {
         src="https://picsum.photos/seed/concrete-bg/1920/1080"
         alt="background texture"
         data-ai-hint="concrete texture"
-        className="opacity-5"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -384,7 +396,7 @@ export default function HomePage() {
         src="https://picsum.photos/seed/wood-bg/1920/1080"
         alt="background texture"
         data-ai-hint="wood texture"
-        className="opacity-5"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -509,5 +521,6 @@ export default function HomePage() {
     </div>
   );
 }
+    
 
     

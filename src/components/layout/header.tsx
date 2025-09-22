@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -10,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { navLinks } from "@/lib/data";
 import { cn } from "@/lib/utils";
+import { ZaloIcon, FacebookIcon } from "@/components/icons";
 
 export function Header() {
   const pathname = usePathname();
@@ -41,10 +43,24 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <div className="flex items-center gap-4">
-           <Button asChild className="hidden sm:flex" variant="outline">
-             <Link href="/contact" className="gap-2"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
-           </Button>
+        <div className="flex items-center gap-2">
+           <div className="hidden sm:flex items-center gap-2">
+              <Button asChild variant="outline" size="icon">
+                <a href="tel:0934038567" aria-label="Call Antcons">
+                  <Phone className="h-4 w-4"/>
+                </a>
+              </Button>
+               <Button asChild variant="outline" size="icon">
+                <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer" aria-label="Chat on Zalo">
+                  <ZaloIcon className="h-5 w-5"/>
+                </a>
+              </Button>
+               <Button asChild variant="outline" size="icon">
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                  <FacebookIcon className="h-5 w-5"/>
+                </a>
+              </Button>
+           </div>
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">
@@ -94,3 +110,5 @@ export function Header() {
     </header>
   );
 }
+
+    
