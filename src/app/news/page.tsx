@@ -52,7 +52,7 @@ export default function NewsPage() {
                     </div>
                     <div className="md:w-2/3 flex flex-col p-6">
                         <Badge variant="outline" className="w-fit">{article.category}</Badge>
-                        <h3 className="font-headline text-xl font-bold mt-2 mb-2 group-hover:text-primary transition-colors">
+                        <h3 className="text-xl font-bold mt-2 mb-2 group-hover:text-primary transition-colors">
                             <Link href="#">{article.title}</Link>
                         </h3>
                         <div className="text-sm text-muted-foreground flex items-center gap-2 mb-3">

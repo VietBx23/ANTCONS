@@ -47,28 +47,6 @@ const variants = {
 };
 
 export default function HomePage() {
-  const whyChooseUs = [
-    {
-      title: "Chất lượng hàng đầu",
-      description: "Cam kết vật liệu tốt nhất, tiêu chuẩn kỹ thuật cao nhất cho mọi công trình.",
-      icon: Award
-    },
-    {
-      title: "Đội ngũ chuyên nghiệp",
-      description: "Kiến trúc sư, kỹ sư giàu kinh nghiệm, nhiệt huyết và không ngừng sáng tạo.",
-      icon: Users
-    },
-    {
-      title: "Tiến độ đảm bảo",
-      description: "Quy trình quản lý chặt chẽ, đảm bảo hoàn thành đúng tiến độ đã cam kết.",
-      icon: ClipboardList
-    },
-    {
-      title: "Chi phí hợp lý",
-      description: "Giải pháp tối ưu giúp khách hàng tiết kiệm chi phí mà vẫn đảm bảo chất lượng.",
-      icon: Check
-    }
-  ]
 
   return (
     <div className="flex flex-col min-h-[100dvh]">
