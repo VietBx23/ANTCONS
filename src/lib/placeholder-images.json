@@ -1,10 +1,10 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-1",
-      "description": "Architectural sketch of a modern building",
-      "imageUrl": "https://picsum.photos/seed/arch-sketch/1920/1080",
-      "imageHint": "architectural sketch"
+      "id": "hero-main",
+      "description": "Wide-angle shot of a modern building under construction at sunset",
+      "imageUrl": "https://picsum.photos/seed/hero-main/1920/1080",
+      "imageHint": "building construction"
     },
     {
       "id": "project-residential-1",
