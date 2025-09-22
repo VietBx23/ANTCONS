@@ -191,66 +191,6 @@ export default function HomePage() {
 
       <section className="relative">
         <ParallaxBackground
-            src="https://picsum.photos/seed/concrete-bg/1920/1080"
-            alt="background texture"
-            data-ai-hint="concrete texture"
-            className="opacity-5"
-        />
-        <div className="container px-4 md:px-6 relative z-10">
-          <MotionDiv
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            variants={staggeredFadeIn}
-            className="text-center space-y-4 mb-16"
-          >
-            <MotionDiv variants={fadeIn}>
-              <Badge variant="outline">Quy trình làm việc</Badge>
-            </MotionDiv>
-            <MotionDiv variants={fadeIn}>
-              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-                Minh Bạch & Rõ Ràng
-              </h2>
-            </MotionDiv>
-            <MotionDiv variants={fadeIn}>
-              <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
-                Khách hàng dễ dàng hình dung cách Antcons triển khai một dự án
-                qua 6 bước chuyên nghiệp.
-              </p>
-            </MotionDiv>
-          </MotionDiv>
-          <MotionDiv
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.1 }}
-            variants={staggeredFadeIn}
-            className="grid gap-10 md:grid-cols-2 lg:grid-cols-3"
-          >
-            {workflowSteps.map((step, index) => {
-              const Icon = step.icon;
-              return (
-                <MotionDiv variants={fadeIn} key={step.title}>
-                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border bg-card hover:shadow-xl transition-all duration-300">
-                    <div className="text-3xl font-bold text-primary/20">
-                      0{index + 1}
-                    </div>
-                    <div className="flex-1">
-                      <Icon className="h-10 w-10 text-primary mb-3" />
-                      <h3 className="font-bold text-lg mb-2">{step.title}</h3>
-                      <p className="text-muted-foreground text-sm">
-                        {step.description}
-                      </p>
-                    </div>
-                  </Card>
-                </MotionDiv>
-              );
-            })}
-          </MotionDiv>
-        </div>
-      </section>
-
-      <section className="relative">
-        <ParallaxBackground
             src="https://picsum.photos/seed/metal-bg/1920/1080"
             alt="background texture"
             data-ai-hint="metal texture"
@@ -354,6 +294,66 @@ export default function HomePage() {
                 Xem tất cả dự án <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
+          </MotionDiv>
+        </div>
+      </section>
+
+      <section className="relative">
+        <ParallaxBackground
+            src="https://picsum.photos/seed/concrete-bg/1920/1080"
+            alt="background texture"
+            data-ai-hint="concrete texture"
+            className="opacity-5"
+        />
+        <div className="container px-4 md:px-6 relative z-10">
+          <MotionDiv
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={staggeredFadeIn}
+            className="text-center space-y-4 mb-16"
+          >
+            <MotionDiv variants={fadeIn}>
+              <Badge variant="outline">Quy trình làm việc</Badge>
+            </MotionDiv>
+            <MotionDiv variants={fadeIn}>
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+                Minh Bạch & Rõ Ràng
+              </h2>
+            </MotionDiv>
+            <MotionDiv variants={fadeIn}>
+              <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
+                Khách hàng dễ dàng hình dung cách Antcons triển khai một dự án
+                qua 6 bước chuyên nghiệp.
+              </p>
+            </MotionDiv>
+          </MotionDiv>
+          <MotionDiv
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.1 }}
+            variants={staggeredFadeIn}
+            className="grid gap-10 md:grid-cols-2 lg:grid-cols-3"
+          >
+            {workflowSteps.map((step, index) => {
+              const Icon = step.icon;
+              return (
+                <MotionDiv variants={fadeIn} key={step.title}>
+                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border bg-card hover:shadow-xl transition-all duration-300">
+                    <div className="text-3xl font-bold text-primary/20">
+                      0{index + 1}
+                    </div>
+                    <div className="flex-1">
+                      <Icon className="h-10 w-10 text-primary mb-3" />
+                      <h3 className="font-bold text-lg mb-2">{step.title}</h3>
+                      <p className="text-muted-foreground text-sm">
+                        {step.description}
+                      </p>
+                    </div>
+                  </Card>
+                </MotionDiv>
+              );
+            })}
           </MotionDiv>
         </div>
       </section>
@@ -486,5 +486,6 @@ export default function HomePage() {
     </div>
   );
 }
+
 
     
