@@ -62,7 +62,7 @@ export default function HomePage() {
               </Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h1 className="font-bold tracking-tighter text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
+              <h1 className="font-headline tracking-tighter text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
                 Antcons – <span className="text-accent">Đồng Hành</span> Cùng Mọi Công Trình
               </h1>
             </MotionDiv>
@@ -126,7 +126,7 @@ export default function HomePage() {
             </MotionDiv>
             <MotionDiv variants={variants} className="space-y-6">
               <Badge variant="outline">Về chúng tôi</Badge>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Chất lượng – Uy tín – Bền vững</h2>
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">Chất lượng – Uy tín – Bền vững</h2>
               <p className="text-muted-foreground text-lg">
                 Với hơn 10 năm kinh nghiệm, Antcons tự hào là đơn vị tổng thầu uy tín, mang đến các giải pháp xây dựng toàn diện, áp dụng công nghệ tiên tiến và quy trình quản lý chuyên nghiệp, kiến tạo nên những công trình vượt thời gian.
               </p>
@@ -150,7 +150,7 @@ export default function HomePage() {
               <Badge variant="outline">Dịch vụ chính</Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Giải pháp toàn diện
               </h2>
             </MotionDiv>
@@ -200,7 +200,7 @@ export default function HomePage() {
               <Badge variant="outline">Quy trình làm việc</Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Minh Bạch & Rõ Ràng
               </h2>
             </MotionDiv>
@@ -244,7 +244,7 @@ export default function HomePage() {
               <Badge variant="outline">Dự án</Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Dự Án Tiêu Biểu
               </h2>
             </MotionDiv>
@@ -327,7 +327,7 @@ export default function HomePage() {
               <Badge variant="outline">Đội ngũ chuyên gia</Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
                 Con Người Là Yếu Tố Then Chốt
               </h2>
             </MotionDiv>
@@ -388,7 +388,7 @@ export default function HomePage() {
               <Badge variant="outline">Cam kết</Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Sự An Tâm Của Khách Hàng Là Ưu Tiên
               </h2>
             </MotionDiv>
@@ -428,7 +428,7 @@ export default function HomePage() {
               <Badge variant="outline">Tin tức & kiến thức</Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Cập nhật cùng Antcons
               </h2>
             </MotionDiv>
@@ -506,7 +506,7 @@ export default function HomePage() {
               <Badge variant="outline">Khách hàng nói gì</Badge>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Chuyên nghiệp, tận tâm và chất lượng vượt trội
               </h2>
             </MotionDiv>
@@ -584,7 +584,7 @@ export default function HomePage() {
               viewport={{ once: true, amount: 0.5 }}
               variants={variants}
             >
-              <h2 className="text-2xl font-bold tracking-tighter sm:text-3xl mb-8">
+              <h2 className="font-headline text-2xl font-bold tracking-tighter sm:text-3xl mb-8">
                 Đối Tác Tin Cậy Của Các Thương Hiệu Hàng Đầu
               </h2>
             </MotionDiv>
@@ -621,7 +621,7 @@ export default function HomePage() {
             variants={variants}
             className="bg-primary text-primary-foreground rounded-2xl p-8 md:p-16">
             <div className="max-w-3xl mx-auto text-center space-y-6">
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
                 Sẵn sàng để bắt đầu dự án của bạn?
               </h2>
               <p className="text-primary-foreground/80 md:text-lg">
