@@ -1,3 +1,160 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Modern building exterior at dusk",
+      "imageUrl": "https://picsum.photos/seed/hero1/1920/1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "project-residential-1",
+      "description": "Modern villa with pool",
+      "imageUrl": "https://picsum.photos/seed/res1/600/400",
+      "imageHint": "modern villa"
+    },
+    {
+      "id": "project-residential-2",
+      "description": "Suburban family house",
+      "imageUrl": "https://picsum.photos/seed/res2/600/400",
+      "imageHint": "family house"
+    },
+    {
+      "id": "project-office-1",
+      "description": "Glass skyscraper office building",
+      "imageUrl": "https://picsum.photos/seed/office1/600/400",
+      "imageHint": "office building"
+    },
+    {
+      "id": "project-office-2",
+      "description": "Modern low-rise office campus",
+      "imageUrl": "https://picsum.photos/seed/office2/600/400",
+      "imageHint": "office campus"
+    },
+    {
+      "id": "project-industrial-1",
+      "description": "Large industrial warehouse",
+      "imageUrl": "https://picsum.photos/seed/ind1/600/400",
+      "imageHint": "industrial warehouse"
+    },
+    {
+      "id": "project-industrial-2",
+      "description": "Factory building with smokestacks",
+      "imageUrl": "https://picsum.photos/seed/ind2/600/400",
+      "imageHint": "factory building"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a smiling man",
+      "imageUrl": "https://picsum.photos/seed/person1/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Portrait of a smiling woman",
+      "imageUrl": "https://picsum.photos/seed/person2/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Portrait of a person in business attire",
+      "imageUrl": "https://picsum.photos/seed/person3/100/100",
+      "imageHint": "business person"
+    },
+    {
+      "id": "partner-vingroup",
+      "description": "Vingroup logo",
+      "imageUrl": "https://picsum.photos/seed/vingroup/140/60",
+      "imageHint": "vingroup logo"
+    },
+    {
+      "id": "partner-novaland",
+      "description": "Novaland logo",
+      "imageUrl": "https://picsum.photos/seed/novaland/140/60",
+      "imageHint": "novaland logo"
+    },
+    {
+      "id": "partner-sungroup",
+      "description": "SunGroup logo",
+      "imageUrl": "https://picsum.photos/seed/sungroup/140/60",
+      "imageHint": "sungroup logo"
+    },
+    {
+      "id": "partner-other1",
+      "description": "Generic partner logo 1",
+      "imageUrl": "https://picsum.photos/seed/partner1/140/60",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "partner-other2",
+      "description": "Generic partner logo 2",
+      "imageUrl": "https://picsum.photos/seed/partner2/140/60",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "team-1",
+      "description": "Portrait of a male architect",
+      "imageUrl": "https://picsum.photos/seed/team1/400/400",
+      "imageHint": "male architect"
+    },
+    {
+      "id": "team-2",
+      "description": "Portrait of a female engineer",
+      "imageUrl": "https://picsum.photos/seed/team2/400/400",
+      "imageHint": "female engineer"
+    },
+    {
+      "id": "team-3",
+      "description": "Portrait of a project manager",
+      "imageUrl": "https://picsum.photos/seed/team3/400/400",
+      "imageHint": "project manager"
+    },
+    {
+      "id": "team-4",
+      "description": "Portrait of a construction worker",
+      "imageUrl": "https://picsum.photos/seed/team4/400/400",
+      "imageHint": "construction worker"
+    },
+    {
+      "id": "service-design",
+      "description": "3D architectural rendering",
+      "imageUrl": "https://picsum.photos/seed/servicedesign/600/400",
+      "imageHint": "architectural rendering"
+    },
+    {
+      "id": "service-construction",
+      "description": "Building under construction",
+      "imageUrl": "https://picsum.photos/seed/servicecon/600/400",
+      "imageHint": "building construction"
+    },
+    {
+      "id": "service-interior",
+      "description": "Modern living room interior",
+      "imageUrl": "https://picsum.photos/seed/serviceint/600/400",
+      "imageHint": "modern interior"
+    },
+    {
+      "id": "service-consulting",
+      "description": "Engineers reviewing blueprints",
+      "imageUrl": "https://picsum.photos/seed/serviceconsult/600/400",
+      "imageHint": "engineers blueprints"
+    },
+    {
+      "id": "news-1",
+      "description": "Sustainable building materials",
+      "imageUrl": "https://picsum.photos/seed/news1/400/250",
+      "imageHint": "sustainable materials"
+    },
+    {
+      "id": "news-2",
+      "description": "Smart home technology",
+      "imageUrl": "https://picsum.photos/seed/news2/400/250",
+      "imageHint": "smart home"
+    },
+    {
+      "id": "news-3",
+      "description": "Construction worker with hard hat",
+      "imageUrl": "https://picsum.photos/seed/news3/400/250",
+      "imageHint": "construction worker"
+    }
+  ]
 }
