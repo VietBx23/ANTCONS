@@ -52,8 +52,8 @@ const heroVariants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 1,
-      ease: "easeInOut",
+      duration: 1.2,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };
@@ -145,7 +145,7 @@ export default function HomePage() {
               <MotionDiv
                 variants={fadeIn}
                 key={achievement.label}
-                className="text-center p-6 rounded-lg bg-card shadow-sm border"
+                className="text-center p-6 rounded-lg bg-card shadow-sm border transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
               >
                 <Icon className="h-12 w-12 text-primary mx-auto mb-4" />
                 <div className="text-4xl lg:text-5xl font-bold text-primary">
@@ -162,6 +162,7 @@ export default function HomePage() {
         src="https://wallpapers.com/images/hd/construction-background-03659pnre0vs29gf.jpg"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -228,6 +229,7 @@ export default function HomePage() {
         src="https://png.pngtree.com/thumb_back/fh260/background/20240726/pngtree-the-hoisting-crane-working-begins-building-construction-site-image_15927094.jpg"
         alt="background with metal structure"
         data-ai-hint="metal structure"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -279,7 +281,7 @@ export default function HomePage() {
                     >
                       <div className="p-1">
                         <Link href={`/projects/${project.slug}`} className="block group">
-                          <Card className="overflow-hidden shadow-lg bg-card border">
+                          <Card className="overflow-hidden shadow-lg bg-card border transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                             <CardContent className="p-0">
                               <div className="relative aspect-[4/3]">
                                 <Image
@@ -337,6 +339,7 @@ export default function HomePage() {
         src="https://images.wallpaperscraft.com/image/single/building_construction_city_849772_3840x2160.jpg"
         alt="background with concrete texture"
         data-ai-hint="concrete texture"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -374,8 +377,8 @@ export default function HomePage() {
               const Icon = step.icon;
               return (
                 <MotionDiv variants={fadeIn} key={step.title}>
-                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border bg-card hover:shadow-xl transition-all duration-300">
-                    <div className="text-3xl font-bold text-primary/20">
+                  <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border bg-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                    <div className="text-4xl font-bold text-primary/20">
                       0{index + 1}
                     </div>
                     <div className="flex-1">
@@ -397,6 +400,7 @@ export default function HomePage() {
         src="https://t4.ftcdn.net/jpg/03/00/13/51/360_F_300135186_OLvr4cgD5uiiidmPKXh5dtn2we2oWDbl.jpg"
         alt="background with wood texture"
         data-ai-hint="wood texture"
+        className="opacity-[0.08]"
       />
 
       <section>
@@ -496,24 +500,27 @@ export default function HomePage() {
             whileInView="visible"
             viewport={{ once: true, amount: 0.5 }}
             variants={fadeIn}
-            className="bg-primary text-primary-foreground rounded-2xl p-8 md:p-16 shadow-2xl"
+            className="bg-primary text-primary-foreground rounded-2xl p-8 md:p-12 lg:p-16 shadow-2xl"
           >
-            <div className="max-w-3xl mx-auto text-center space-y-6">
-              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
-                Sẵn sàng để bắt đầu dự án của bạn?
-              </h2>
-              <p className="text-primary-foreground/80 md:text-lg">
-                Hãy để Antcons đồng hành cùng bạn kiến tạo nên những công trình
-                mơ ước. Liên hệ ngay với chúng tôi để nhận được sự tư vấn chuyên
-                nghiệp và báo giá chi tiết nhất.
-              </p>
-              <Button
-                asChild
-                size="lg"
-                className="bg-accent text-accent-foreground hover:bg-accent/90 font-bold shadow-lg transition-transform hover:scale-105"
-              >
-                <Link href="/contact">Liên hệ ngay</Link>
-              </Button>
+            <div className="grid md:grid-cols-2 gap-8 items-center">
+              <div className="text-center md:text-left space-y-4">
+                <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+                  Sẵn sàng để bắt đầu dự án của bạn?
+                </h2>
+                <p className="text-primary-foreground/80 md:text-lg">
+                  Hãy để Antcons đồng hành cùng bạn kiến tạo nên những công trình
+                  mơ ước. Liên hệ ngay để nhận tư vấn chuyên nghiệp.
+                </p>
+              </div>
+              <div className="flex justify-center md:justify-end">
+                <Button
+                  asChild
+                  size="lg"
+                  className="bg-accent text-accent-foreground hover:bg-accent/90 font-bold shadow-lg transition-transform hover:scale-105 w-full sm:w-auto px-10 py-6 text-lg"
+                >
+                  <Link href="/contact">Liên hệ ngay</Link>
+                </Button>
+              </div>
             </div>
           </MotionDiv>
         </div>

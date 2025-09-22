@@ -25,7 +25,9 @@ export function ParallaxBackground({ src, alt, className, 'data-ai-hint': dataAi
       aria-label={alt}
       data-ai-hint={dataAiHint}
       {...props}
-    />
+    >
+       <div className="absolute inset-0 bg-background/50" />
+    </div>
   );
 }
 

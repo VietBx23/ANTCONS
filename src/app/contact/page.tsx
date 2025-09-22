@@ -43,9 +43,9 @@ export default function ContactPage() {
               className="lg:col-span-3">
                 <Badge variant="outline">Gửi yêu cầu</Badge>
                 <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl mt-2 mb-6">
-                    Mọi thắc mắc hoặc khen ngợi, vui lòng gọi: 0934.038.567 hoặc điền vào biểu mẫu sau
+                    Form liên hệ
                 </h2>
-                <Card className="bg-card border">
+                <Card className="bg-card border shadow-sm">
                     <CardContent className="p-6">
                         <ContactForm />
                     </CardContent>
@@ -91,7 +91,7 @@ export default function ContactPage() {
                      <h3 className="font-headline text-2xl font-bold tracking-tighter mb-4">
                         Tìm chúng tôi trên bản đồ
                     </h3>
-                    <div className="overflow-hidden rounded-lg border">
+                    <div className="overflow-hidden rounded-lg border shadow-sm">
                     <iframe
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.124578132926!2d106.6006248153342!3d10.80164899230438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752be358a69d67%3A0x889355a605897e68!2zNDkgxJAuIFPhu5EgOCwgQsOsbmggSMawbmcgSMOyYSwgQsOsbmggVMOibiwgVGjDoG5oIHBo4buRIEjhu5MgQ2jDrSBNaW5oLCBWaeG7h3QgTmFt!5e0!3m2!1sen!2s!4v1689843657321!5m2!1sen!2s"
                         width="100%"
@@ -111,3 +111,4 @@ export default function ContactPage() {
     </div>
   );
 }
+
