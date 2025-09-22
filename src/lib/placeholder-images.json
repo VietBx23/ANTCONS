@@ -214,26 +214,26 @@
     {
       "id": "blueprint-bg",
       "description": "An impressive shot of an architectural framework of a building.",
-      "imageUrl": "https://picsum.photos/seed/blueprint-bg/1920/1080",
-      "imageHint": "architectural blueprints"
+      "imageUrl": "https://picsum.photos/seed/architecture-plan/1920/1080",
+      "imageHint": "architecture plan"
     },
     {
       "id": "concrete-bg",
       "description": "A modern building with a mix of concrete and glass facade.",
-      "imageUrl": "https://picsum.photos/seed/concrete-bg/1920/1080",
-      "imageHint": "concrete texture"
+      "imageUrl": "https://picsum.photos/seed/site-worker/1920/1080",
+      "imageHint": "site worker"
     },
     {
       "id": "metal-bg",
       "description": "Engineers and workers on a large construction site.",
-      "imageUrl": "https://picsum.photos/seed/metal-bg/1920/1080",
-      "imageHint": "metal structure"
+      "imageUrl": "https://picsum.photos/seed/steel-frame/1920/1080",
+      "imageHint": "steel frame"
     },
     {
       "id": "wood-bg",
       "description": "A beautifully finished modern interior with wood elements.",
-      "imageUrl": "https://picsum.photos/seed/wood-bg/1920/1080",
-      "imageHint": "wood texture"
+      "imageUrl": "https://picsum.photos/seed/excavator-site/1920/1080",
+      "imageHint": "excavator site"
     }
   ]
 }

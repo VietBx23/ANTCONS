@@ -126,7 +126,7 @@ export default function HomePage() {
         </Carousel>
       </section>
 
-      <section className="pt-16">
+      <section className="pt-32">
         <div className="container px-4 md:px-6">
           <MotionDiv
             initial="hidden"
@@ -514,6 +514,8 @@ export default function HomePage() {
     </div>
   );
 }
+    
+
     
 
     
