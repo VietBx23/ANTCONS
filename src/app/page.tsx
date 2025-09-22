@@ -123,13 +123,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="relative">
-        <ParallaxBackground 
-            src="https://picsum.photos/seed/blueprint-bg/1920/1080"
-            alt="background texture"
-            data-ai-hint="blueprint drawing"
-            className="opacity-5"
-        />
+      <ParallaxBackground
+        src="https://picsum.photos/seed/blueprint-bg/1920/1080"
+        alt="background texture"
+        data-ai-hint="blueprint drawing"
+        className="opacity-5"
+      />
+
+      <section>
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
             initial="hidden"
@@ -189,13 +190,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="relative">
-        <ParallaxBackground
-            src="https://picsum.photos/seed/metal-bg/1920/1080"
-            alt="background texture"
-            data-ai-hint="metal texture"
-            className="opacity-5"
-        />
+      <ParallaxBackground
+        src="https://picsum.photos/seed/metal-bg/1920/1080"
+        alt="background texture"
+        data-ai-hint="metal texture"
+        className="opacity-5"
+      />
+
+      <section>
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
             initial="hidden"
@@ -298,13 +300,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="relative">
-        <ParallaxBackground
-            src="https://picsum.photos/seed/concrete-bg/1920/1080"
-            alt="background texture"
-            data-ai-hint="concrete texture"
-            className="opacity-5"
-        />
+      <ParallaxBackground
+        src="https://picsum.photos/seed/concrete-bg/1920/1080"
+        alt="background texture"
+        data-ai-hint="concrete texture"
+        className="opacity-5"
+      />
+
+      <section>
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
             initial="hidden"
@@ -358,13 +361,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="relative">
-         <ParallaxBackground
-            src="https://picsum.photos/seed/wood-bg/1920/1080"
-            alt="background texture"
-            data-ai-hint="wood texture"
-            className="opacity-5"
-        />
+      <ParallaxBackground
+        src="https://picsum.photos/seed/wood-bg/1920/1080"
+        alt="background texture"
+        data-ai-hint="wood texture"
+        className="opacity-5"
+      />
+
+      <section>
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
             initial="hidden"
@@ -486,6 +490,3 @@ export default function HomePage() {
     </div>
   );
 }
-
-
-    

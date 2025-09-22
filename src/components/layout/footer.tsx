@@ -8,13 +8,13 @@ import { Input } from "@/components/ui/input";
 export function Footer() {
   const logoUrl = "https://static.wixstatic.com/media/9671d8_32bf14cba5e846c587e51a4df4e9e0c6~mv2.png";
   return (
-    <footer className="bg-secondary text-secondary-foreground">
-      <div className="bg-background border-t">
+    <footer className="bg-background text-secondary-foreground border-t">
+      <div className="bg-background border-y">
          <div className="container px-4 md:px-6 py-8">
             <div className="grid md:grid-cols-2 gap-8 items-center">
                 <h3 className="text-2xl font-bold text-center md:text-left">Đăng ký nhận bản tin để không bỏ lỡ thông tin mới nhất!</h3>
                 <form className="flex w-full max-w-md mx-auto md:mx-0">
-                    <Input type="email" placeholder="Nhập email của bạn" className="bg-background border-muted-foreground/40 text-foreground placeholder:text-muted-foreground rounded-r-none focus:bg-secondary" />
+                    <Input type="email" placeholder="Nhập email của bạn" className="bg-secondary border-muted-foreground/40 text-foreground placeholder:text-muted-foreground rounded-r-none focus:bg-background" />
                     <Button type="submit" className="rounded-l-none">Đăng ký</Button>
                 </form>
             </div>
