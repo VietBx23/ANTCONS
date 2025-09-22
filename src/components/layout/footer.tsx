@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { AntconsLogo } from "@/components/icons";
+import Image from "next/image";
 import { navLinks } from "@/lib/data";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 export function Footer() {
+  const logoUrl = "https://static.wixstatic.com/media/9671d8_32bf14cba5e846c587e51a4df4e9e0c6~mv2.png";
   return (
     <footer className="bg-secondary text-secondary-foreground">
       <div className="bg-background border-t">
@@ -23,7 +24,7 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-4">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-3">
-              <AntconsLogo className="h-10 w-10 text-primary" />
+              <Image src={logoUrl} alt="Antcons Logo" width={40} height={40} className="h-10 w-10" />
               <span className="font-bold text-2xl text-foreground">
                 ANTCONS
               </span>
