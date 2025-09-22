@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-main",
-      "description": "Wide-angle shot of a modern building under construction at sunset",
-      "imageUrl": "https://picsum.photos/seed/hero-main/1920/1080",
-      "imageHint": "building construction"
+      "description": "Cranes on a high-rise building construction site at sunset",
+      "imageUrl": "https://picsum.photos/seed/construction-banner/1920/1080",
+      "imageHint": "construction cranes"
     },
     {
       "id": "project-residential-1",
@@ -149,6 +149,18 @@
       "description": "Engineer in a hard hat inspecting a construction site",
       "imageUrl": "https://picsum.photos/seed/site-inspection/600/400",
       "imageHint": "site inspection"
+    },
+     {
+      "id": "service-management",
+      "description": "Team of engineers discussing project plans on a tablet",
+      "imageUrl": "https://picsum.photos/seed/project-management/600/400",
+      "imageHint": "project management"
+    },
+    {
+      "id": "service-renovation",
+      "description": "A living room before and after renovation",
+      "imageUrl": "https://picsum.photos/seed/home-renovation/600/400",
+      "imageHint": "home renovation"
     },
     {
       "id": "news-1",

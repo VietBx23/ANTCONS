@@ -190,8 +190,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section>
-        <div className="container px-4 md:px-6">
+      <section className="relative">
+          <Image
+            src="https://picsum.photos/seed/bg-texture-2/1920/1080"
+            alt="background texture"
+            data-ai-hint="concrete texture"
+            fill
+            className="object-cover opacity-5 z-0"
+        />
+        <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
             initial="hidden"
             whileInView="visible"
@@ -244,8 +251,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-background">
-        <div className="container px-4 md:px-6">
+      <section className="bg-background relative">
+        <Image
+            src="https://picsum.photos/seed/bg-texture-3/1920/1080"
+            alt="background texture"
+            data-ai-hint="blueprint drawing"
+            fill
+            className="object-cover opacity-5 z-0"
+        />
+        <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
             initial="hidden"
             whileInView="visible"
@@ -347,8 +361,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section>
-        <div className="container px-4 md:px-6">
+      <section className="relative">
+         <Image
+            src="https://picsum.photos/seed/bg-texture-4/1920/1080"
+            alt="background texture"
+            data-ai-hint="brushed metal"
+            fill
+            className="object-cover opacity-5 z-0"
+        />
+        <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
             initial="hidden"
             whileInView="visible"

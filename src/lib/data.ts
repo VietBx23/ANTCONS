@@ -20,7 +20,8 @@ import {
   Award,
   Gem,
   LifeBuoy,
-  CircleCheckBig
+  CircleCheckBig,
+  Wrench
 } from "lucide-react";
 import { CraneIcon } from "@/components/icons";
 
@@ -70,6 +71,20 @@ export const services: Service[] = [
     icon: ClipboardList,
     imageId: "service-consulting",
     details: "Đội ngũ kỹ sư giám sát chuyên nghiệp của Antcons sẽ thay mặt chủ đầu tư theo dõi, kiểm tra và đảm bảo mọi hạng mục thi công đều tuân thủ nghiêm ngặt thiết kế, tiêu chuẩn kỹ thuật và hợp đồng đã ký kết.",
+  },
+  {
+    title: "Quản lý dự án",
+    description: "Tối ưu hóa nguồn lực, đảm bảo dự án thành công.",
+    icon: Users,
+    imageId: "service-management",
+    details: "Cung cấp dịch vụ quản lý dự án chuyên nghiệp, giúp chủ đầu tư kiểm soát tiến độ, chi phí và chất lượng công trình một cách hiệu quả, từ khi khởi công đến lúc bàn giao.",
+  },
+  {
+    title: "Sửa chữa & Cải tạo",
+    description: "Mang lại diện mạo mới cho công trình hiện hữu.",
+    icon: Wrench,
+    imageId: "service-renovation",
+    details: "Dịch vụ sửa chữa và cải tạo của chúng tôi giúp nâng cấp và làm mới các công trình cũ, từ nhà ở, văn phòng đến các cơ sở sản xuất, mang lại giá trị và công năng sử dụng mới.",
   },
 ];
 
