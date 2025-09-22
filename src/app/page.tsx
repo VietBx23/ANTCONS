@@ -58,7 +58,7 @@ export default function HomePage() {
             {heroSlides.map((slide, index) => (
               <CarouselItem key={slide.id}>
                 <div className="w-full h-[90vh] md:h-screen relative">
-                  <div className="absolute inset-0 bg-slate-900/60 z-10" />
+                  <div className="absolute inset-0 bg-black/60 z-10" />
                   <Image
                     src={slide.imageUrl}
                     alt={slide.description}
@@ -509,3 +509,5 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
