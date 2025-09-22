@@ -19,7 +19,8 @@ import {
   ShieldCheck,
   Award,
   Gem,
-  LifeBuoy
+  LifeBuoy,
+  CircleCheckBig
 } from "lucide-react";
 import { CraneIcon } from "@/components/icons";
 
@@ -120,13 +121,13 @@ export const projects = [
     {
     title: "Cầu vượt bộ hành An Sương",
     category: "Hạ tầng & công cộng",
-    imageId: "https://picsum.photos/seed/infra1/600/400",
+    imageId: "project-infra-1",
     info: {
       area: "Dài 250m",
       duration: "6 tháng",
       location: "Quận 12, TP.HCM",
     },
-    images: ["https://picsum.photos/seed/infra1/600/400", "https://picsum.photos/seed/infra2/600/400"]
+    images: ["project-infra-1", "project-infra-2"]
   },
 ];
 
@@ -192,7 +193,7 @@ export const teamMembers = [
         name: "Phạm Thị D",
         role: "Trưởng phòng Kỹ thuật",
         imageId: "team-4",
-        bio: "Am hiểu sâu sắc về các giải pháp kỹ thuật và công nghệ xây dựng mới, tối ưu hóa chi phí và hiệu quả cho mọi công trình."
+        bio: "Am hiểu sâu sắc về các giải pháp kỹ thuật và công nghệ mới, tối ưu hóa chi phí và hiệu quả cho mọi công trình."
     }
 ]
 
@@ -241,10 +242,15 @@ export const workflowSteps = [
     title: "Triển khai Thi công",
     description: "Tổ chức thi công chuyên nghiệp, giám sát chặt chẽ, đảm bảo an toàn và tiến độ.",
   },
+    {
+    icon: CircleCheckBig,
+    title: "Nghiệm thu & Hoàn thiện",
+    description: "Kiểm tra chất lượng công trình, hoàn thiện các chi tiết cuối cùng trước khi bàn giao.",
+  },
   {
     icon: Key,
-    title: "Nghiệm thu & Bàn giao",
-    description: "Nghiệm thu, kiểm tra chất lượng công trình, hoàn thiện các chi tiết cuối cùng và bàn giao.",
+    title: "Bàn giao & Bảo hành",
+    description: "Bàn giao công trình đúng hẹn và kích hoạt chính sách bảo hành, bảo trì dài hạn.",
   },
 ];
 

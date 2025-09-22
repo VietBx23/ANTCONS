@@ -43,6 +43,18 @@
       "imageHint": "factory building"
     },
     {
+      "id": "project-infra-1",
+      "description": "Pedestrian bridge",
+      "imageUrl": "https://picsum.photos/seed/infra1/600/400",
+      "imageHint": "pedestrian bridge"
+    },
+     {
+      "id": "project-infra-2",
+      "description": "Bridge construction",
+      "imageUrl": "https://picsum.photos/seed/infra2/600/400",
+      "imageHint": "bridge construction"
+    },
+    {
       "id": "testimonial-1",
       "description": "Portrait of a smiling man",
       "imageUrl": "https://picsum.photos/seed/person1/100/100",
