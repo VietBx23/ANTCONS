@@ -350,5 +350,3 @@ export const commitments = [
     description: "Sẵn sàng hỗ trợ, tư vấn mọi vấn đề liên quan đến công trình ngay cả sau khi đã hết thời gian bảo hành.",
   },
 ];
-
-    

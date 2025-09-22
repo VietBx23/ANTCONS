@@ -33,7 +33,7 @@ export function Header() {
   return (
     <header className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        isScrolled ? "bg-background/80 backdrop-blur-lg border-b shadow-sm" : "bg-transparent border-b-transparent"
+        isScrolled ? "bg-background/80 backdrop-blur-lg border-b shadow-sm" : "bg-transparent"
     )}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
@@ -45,16 +45,16 @@ export function Header() {
             ANTCONS
           </span>
         </Link>
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-1 md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm font-medium transition-colors hover:text-primary relative after:absolute after:bottom-[-4px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out hover:after:scale-x-100",
+                "rounded-full px-4 py-2 text-sm font-medium transition-all duration-300",
                 pathname === link.href
-                  ? "text-primary after:scale-x-100"
-                  : isScrolled ? "text-muted-foreground" : "text-gray-200 hover:text-white"
+                  ? "bg-primary text-primary-foreground shadow-md"
+                  : isScrolled ? "text-muted-foreground hover:bg-secondary" : "text-gray-200 hover:bg-white/10"
               )}
             >
               {link.label}
@@ -130,5 +130,3 @@ export function Header() {
     </header>
   );
 }
-
-    

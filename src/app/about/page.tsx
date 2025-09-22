@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { teamMembers } from "@/lib/data";
+import { teamMembers, commitments } from "@/lib/data";
 import placeholderImagesData from "@/lib/placeholder-images.json";
 import { CheckCircle2 } from "lucide-react";
 import { MotionDiv } from "@/components/motion-div";
@@ -134,8 +134,47 @@ export default function AboutPage() {
           </MotionDiv>
         </div>
       </section>
-
+      
       <section>
+        <div className="container px-4 md:px-6">
+           <MotionDiv 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ staggerChildren: 0.2 }} 
+            className="mx-auto max-w-3xl text-center space-y-4 mb-12">
+            <MotionDiv variants={variants}>
+              <Badge variant="outline">Cam kết của chúng tôi</Badge>
+            </MotionDiv>
+            <MotionDiv variants={variants}>
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+                Xây Dựng Niềm Tin Bền Vững
+              </h2>
+            </MotionDiv>
+          </MotionDiv>
+           <MotionDiv 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ staggerChildren: 0.2 }}
+              className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+             {commitments.map((commitment) => {
+                const Icon = commitment.icon;
+                return (
+                 <MotionDiv variants={variants} key={commitment.title}>
+                   <Card className="p-6 text-center h-full bg-card border hover:shadow-xl transition-shadow">
+                      <Icon className="w-12 h-12 text-accent mx-auto mb-4" />
+                        <h3 className="font-headline text-xl font-semibold">{commitment.title}</h3>
+                        <p className="text-muted-foreground mt-2 text-sm">{commitment.description}</p>
+                   </Card>
+                 </MotionDiv>
+                )
+             })}
+           </MotionDiv>
+        </div>
+      </section>
+
+      <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <MotionDiv 
             initial="hidden"

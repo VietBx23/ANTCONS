@@ -1,26 +1,50 @@
 
 "use client";
 
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Pagination, PaginationContent, PaginationItem, PaginationPrevious, PaginationNext, PaginationLink } from "@/components/ui/pagination";
 import { projects, projectCategories } from "@/lib/data";
 import { motion, AnimatePresence } from "framer-motion";
 import placeholderImagesData from "@/lib/placeholder-images.json";
-import { Calendar, Maximize, MapPin } from "lucide-react";
+import { Calendar, Maximize, MapPin, Search } from "lucide-react";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
+const PROJECTS_PER_PAGE = 6;
 
 export default function ProjectsPage() {
   const [activeCategory, setActiveCategory] = useState("Tất cả");
+  const [searchTerm, setSearchTerm] = useState("");
+  const [currentPage, setCurrentPage] = useState(1);
 
-  const filteredProjects =
-    activeCategory === "Tất cả"
-      ? projects
-      : projects.filter((p) => p.category === activeCategory);
+  const filteredProjects = useMemo(() => {
+    let allProjects = projects;
+    if (activeCategory !== "Tất cả") {
+      allProjects = allProjects.filter((p) => p.category === activeCategory);
+    }
+    if (searchTerm) {
+      allProjects = allProjects.filter((p) =>
+        p.title.toLowerCase().includes(searchTerm.toLowerCase())
+      );
+    }
+    return allProjects;
+  }, [activeCategory, searchTerm]);
+
+  const totalPages = Math.ceil(filteredProjects.length / PROJECTS_PER_PAGE);
+  const paginatedProjects = filteredProjects.slice(
+    (currentPage - 1) * PROJECTS_PER_PAGE,
+    currentPage * PROJECTS_PER_PAGE
+  );
+
+  const handlePageChange = (page: number) => {
+    setCurrentPage(page);
+    window.scrollTo(0, 0);
+  };
 
   return (
     <div className="bg-background pt-16">
@@ -48,36 +72,48 @@ export default function ProjectsPage() {
 
       <section>
         <div className="container px-4 md:px-6">
-          <div className="flex justify-center flex-wrap gap-2 mb-12">
-            {projectCategories.map((category, index) => (
-              <motion.div
-                key={category.name}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.1 + index * 0.05 }}
-              >
-                <Button
-                  variant={activeCategory === category.name ? "default" : "outline"}
-                  onClick={() => setActiveCategory(category.name)}
-                  className="gap-2"
-                >
-                  {category.icon && <category.icon className="h-4 w-4" />}
-                  {category.name}
-                </Button>
-              </motion.div>
-            ))}
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 mb-12">
+            <div className="flex justify-center flex-wrap gap-2">
+              {projectCategories.map((category) => (
+                  <Button
+                    key={category.name}
+                    variant={activeCategory === category.name ? "default" : "outline"}
+                    onClick={() => {
+                      setActiveCategory(category.name);
+                      setCurrentPage(1);
+                    }}
+                    className="gap-2"
+                  >
+                    {category.icon && <category.icon className="h-4 w-4" />}
+                    {category.name}
+                  </Button>
+              ))}
+            </div>
+            <div className="relative w-full md:max-w-xs">
+              <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+              <Input 
+                type="text"
+                placeholder="Tìm kiếm dự án..."
+                value={searchTerm}
+                onChange={(e) => {
+                  setSearchTerm(e.target.value);
+                  setCurrentPage(1);
+                }}
+                className="pl-10"
+              />
+            </div>
           </div>
 
           <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <AnimatePresence>
-              {filteredProjects.map((project, index) => {
+              {paginatedProjects.map((project) => {
                  const projectImage = placeholderImages.find(
                     (img) => img.id === project.imageId
                   ) || { imageUrl: project.imageId };
 
                  return (
                 <motion.div
-                  key={`${activeCategory}-${project.title}`}
+                  key={`${activeCategory}-${project.slug}`}
                   layout
                   initial={{ opacity: 0, scale: 0.8 }}
                   animate={{ opacity: 1, scale: 1 }}
@@ -124,9 +160,43 @@ export default function ProjectsPage() {
               )})}
             </AnimatePresence>
           </motion.div>
-           {filteredProjects.length === 0 && (
-            <div className="text-center py-16 text-muted-foreground">
-              <p>Không có dự án nào trong danh mục này.</p>
+           {paginatedProjects.length === 0 && (
+            <div className="text-center py-16 text-muted-foreground col-span-full">
+              <p>Không có dự án nào phù hợp với tìm kiếm của bạn.</p>
+            </div>
+          )}
+
+          {totalPages > 1 && (
+            <div className="mt-16">
+              <Pagination>
+                <PaginationContent>
+                  <PaginationItem>
+                    <PaginationPrevious 
+                      href="#"
+                      onClick={(e) => { e.preventDefault(); handlePageChange(Math.max(1, currentPage - 1)); }}
+                      className={currentPage === 1 ? "pointer-events-none opacity-50" : ""}
+                    />
+                  </PaginationItem>
+                  {[...Array(totalPages)].map((_, i) => (
+                    <PaginationItem key={i}>
+                      <PaginationLink 
+                        href="#"
+                        onClick={(e) => { e.preventDefault(); handlePageChange(i + 1); }}
+                        isActive={currentPage === i + 1}
+                      >
+                        {i + 1}
+                      </PaginationLink>
+                    </PaginationItem>
+                  ))}
+                  <PaginationItem>
+                    <PaginationNext 
+                      href="#"
+                      onClick={(e) => { e.preventDefault(); handlePageChange(Math.min(totalPages, currentPage + 1)); }}
+                       className={currentPage === totalPages ? "pointer-events-none opacity-50" : ""}
+                    />
+                  </PaginationItem>
+                </PaginationContent>
+              </Pagination>
             </div>
           )}
         </div>
@@ -134,5 +204,3 @@ export default function ProjectsPage() {
     </div>
   );
 }
-
-    
