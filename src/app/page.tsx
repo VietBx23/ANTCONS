@@ -125,9 +125,9 @@ export default function HomePage() {
 
       <section className="bg-background relative">
         <Image
-            src="https://picsum.photos/seed/bg-texture-1/1920/1080"
+            src="https://picsum.photos/seed/blueprint-bg/1920/1080"
             alt="background texture"
-            data-ai-hint="abstract texture"
+            data-ai-hint="blueprint drawing"
             fill
             className="object-cover opacity-5 z-0"
         />
@@ -192,7 +192,7 @@ export default function HomePage() {
 
       <section className="relative">
           <Image
-            src="https://picsum.photos/seed/bg-texture-2/1920/1080"
+            src="https://picsum.photos/seed/concrete-bg/1920/1080"
             alt="background texture"
             data-ai-hint="concrete texture"
             fill
@@ -253,9 +253,9 @@ export default function HomePage() {
 
       <section className="bg-background relative">
         <Image
-            src="https://picsum.photos/seed/bg-texture-3/1920/1080"
+            src="https://picsum.photos/seed/metal-bg/1920/1080"
             alt="background texture"
-            data-ai-hint="blueprint drawing"
+            data-ai-hint="metal texture"
             fill
             className="object-cover opacity-5 z-0"
         />
@@ -363,9 +363,9 @@ export default function HomePage() {
 
       <section className="relative">
          <Image
-            src="https://picsum.photos/seed/bg-texture-4/1920/1080"
+            src="https://picsum.photos/seed/wood-bg/1920/1080"
             alt="background texture"
-            data-ai-hint="brushed metal"
+            data-ai-hint="wood texture"
             fill
             className="object-cover opacity-5 z-0"
         />

@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-main",
-      "description": "Cranes on a high-rise building construction site at sunset",
-      "imageUrl": "https://picsum.photos/seed/construction-banner/1920/1080",
-      "imageHint": "construction cranes"
+      "description": "A stunning view of a modern building with a unique facade against a clear sky.",
+      "imageUrl": "https://picsum.photos/seed/new-banner/1920/1080",
+      "imageHint": "modern architecture"
     },
     {
       "id": "project-residential-1",
