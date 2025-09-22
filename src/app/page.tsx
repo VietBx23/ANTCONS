@@ -8,6 +8,8 @@ import {
   ChevronRight,
   Star,
 } from "lucide-react";
+import Autoplay from "embla-carousel-autoplay";
+import { useRef } from "react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -38,64 +40,81 @@ import { AnimatedNumber } from "@/components/animated-number";
 import { ParallaxBackground } from "@/components/parallax-background";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
-const heroImage = placeholderImages.find((img) => img.id === "hero-main");
+const heroSlides = placeholderImages.filter(img => img.id.startsWith("hero-slide"));
 
 export default function HomePage() {
+   const autoplayPlugin = useRef(Autoplay({ delay: 5000, stopOnInteraction: true }));
   return (
     <div className="flex flex-col min-h-[100dvh] bg-background overflow-x-hidden">
-      <section className="relative w-full h-[90vh] md:h-screen flex items-center justify-center text-center">
-        <div className="absolute inset-0 bg-slate-900/60 z-10" />
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            data-ai-hint={heroImage.imageHint}
-            fill
-            className="object-cover"
-            priority
-          />
-        )}
-        <div className="container relative z-20 px-4 md:px-6">
-          <MotionDiv
-            initial="hidden"
-            animate="visible"
-            transition={{ staggerChildren: 0.3 }}
-            className="max-w-4xl mx-auto space-y-6"
-          >
-            <MotionDiv variants={variants}>
-              <h1 className="font-headline tracking-tight text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
-                Kiến Tạo Tương Lai,
-                <br />
-                <span className="text-primary">Xây Dựng Đẳng Cấp</span>
-              </h1>
-            </MotionDiv>
-            <MotionDiv variants={variants}>
-              <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto">
-                Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự
-                án, từ thiết kế đến thi công hoàn thiện.
-              </p>
-            </MotionDiv>
-            <MotionDiv variants={variants}>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button
-                  asChild
-                  size="lg"
-                  className="font-bold shadow-lg transition-transform hover:scale-105"
-                >
-                  <Link href="/contact">Yêu cầu báo giá</Link>
-                </Button>
-                <Button
-                  asChild
-                  size="lg"
-                  variant="outline"
-                  className="bg-transparent text-white border-white/50 hover:bg-white hover:text-primary font-medium shadow-lg transition-transform hover:scale-105"
-                >
-                  <Link href="/services">Khám phá dịch vụ</Link>
-                </Button>
-              </div>
-            </MotionDiv>
-          </MotionDiv>
-        </div>
+      <section className="relative w-full h-[90vh] md:h-screen text-center">
+        <Carousel 
+          plugins={[autoplayPlugin.current]}
+          className="w-full h-full"
+          onMouseEnter={autoplayPlugin.current.stop}
+          onMouseLeave={autoplayPlugin.current.reset}
+          opts={{ loop: true }}
+        >
+          <CarouselContent>
+            {heroSlides.map((slide) => (
+              <CarouselItem key={slide.id}>
+                <div className="w-full h-[90vh] md:h-screen relative">
+                  <div className="absolute inset-0 bg-slate-900/60 z-10" />
+                  <Image
+                    src={slide.imageUrl}
+                    alt={slide.description}
+                    data-ai-hint={slide.imageHint}
+                    fill
+                    className="object-cover"
+                    priority={heroSlides.indexOf(slide) === 0}
+                  />
+                  <div className="container relative z-20 flex items-center justify-center h-full px-4 md:px-6">
+                    <MotionDiv
+                      initial="hidden"
+                      animate="visible"
+                      transition={{ staggerChildren: 0.3 }}
+                      className="max-w-4xl mx-auto space-y-6"
+                    >
+                      <MotionDiv variants={variants}>
+                        <h1 className="font-headline tracking-tight text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight">
+                          Kiến Tạo Tương Lai,
+                          <br />
+                          <span className="text-primary">Xây Dựng Đẳng Cấp</span>
+                        </h1>
+                      </MotionDiv>
+                      <MotionDiv variants={variants}>
+                        <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto">
+                          Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự
+                          án, từ thiết kế đến thi công hoàn thiện.
+                        </p>
+                      </MotionDiv>
+                      <MotionDiv variants={variants}>
+                        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                          <Button
+                            asChild
+                            size="lg"
+                            className="font-bold shadow-lg transition-transform hover:scale-105"
+                          >
+                            <Link href="/contact">Yêu cầu báo giá</Link>
+                          </Button>
+                          <Button
+                            asChild
+                            size="lg"
+                            variant="outline"
+                            className="bg-transparent text-white border-white/50 hover:bg-white hover:text-primary font-medium shadow-lg transition-transform hover:scale-105"
+                          >
+                            <Link href="/services">Khám phá dịch vụ</Link>
+                          </Button>
+                        </div>
+                      </MotionDiv>
+                    </MotionDiv>
+                  </div>
+                </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+           <CarouselPrevious className="absolute left-4 top-1/2 -translate-y-1/2 z-20 text-white bg-white/20 hover:bg-white/40 border-white/40 hidden md:flex" />
+           <CarouselNext className="absolute right-4 top-1/2 -translate-y-1/2 z-20 text-white bg-white/20 hover:bg-white/40 border-white/40 hidden md:flex" />
+        </Carousel>
       </section>
 
       <section>
@@ -458,7 +477,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-background">
+      <section>
         <div className="container px-4 md:px-6">
           <MotionDiv
             initial="hidden"

@@ -2,10 +2,22 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-main",
+      "id": "hero-slide-1",
       "description": "A wide shot of a modern building under construction against a clear sky, showcasing architectural progress.",
       "imageUrl": "https://picsum.photos/seed/construction-site/1920/1080",
       "imageHint": "building construction"
+    },
+    {
+      "id": "hero-slide-2",
+      "description": "High-angle view of a team of architects and engineers working on a construction site.",
+      "imageUrl": "https://picsum.photos/seed/architect-team/1920/1080",
+      "imageHint": "architects site"
+    },
+    {
+      "id": "hero-slide-3",
+      "description": "A dramatic shot of a crane lifting materials on a skyscraper construction project at sunset.",
+      "imageUrl": "https://picsum.photos/seed/crane-sunset/1920/1080",
+      "imageHint": "crane sunset"
     },
     {
       "id": "project-residential-1",
@@ -196,25 +208,25 @@
     {
       "id": "blueprint-bg",
       "description": "A faint blueprint background image.",
-      "imageUrl": "https://picsum.photos/seed/blueprint-bg/1920/1080",
+      "imageUrl": "https://picsum.photos/seed/blueprint-drawing/1920/1080",
       "imageHint": "blueprint drawing"
     },
     {
       "id": "concrete-bg",
       "description": "A faint concrete texture background image.",
-      "imageUrl": "https://picsum.photos/seed/concrete-bg/1920/1080",
+      "imageUrl": "https://picsum.photos/seed/concrete-texture/1920/1080",
       "imageHint": "concrete texture"
     },
     {
       "id": "metal-bg",
       "description": "A faint brushed metal texture background image.",
-      "imageUrl": "https://picsum.photos/seed/metal-bg/1920/1080",
+      "imageUrl": "https://picsum.photos/seed/metal-texture/1920/1080",
       "imageHint": "metal texture"
     },
     {
       "id": "wood-bg",
       "description": "A faint wood grain texture background image.",
-      "imageUrl": "https://picsum.photos/seed/wood-bg/1920/1080",
+      "imageUrl": "https://picsum.photos/seed/wood-texture/1920/1080",
       "imageHint": "wood texture"
     }
   ]
