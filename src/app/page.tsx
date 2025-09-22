@@ -20,7 +20,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { Badge } from "@/components/ui/badge";
-import { featuredProjects, services, partners } from "@/lib/data";
+import { featuredProjects, services, partners, testimonials } from "@/lib/data";
 import placeholderImages from "@/lib/placeholder-images.json";
 import { MotionDiv } from "@/components/motion-div";
 
@@ -253,46 +253,70 @@ export default function HomePage() {
 
       <section>
         <div className="container px-4 md:px-6">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div className="space-y-6">
-              <Badge variant="outline">Đánh giá từ khách hàng</Badge>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
-                "Chuyên nghiệp, tận tâm và chất lượng vượt trội."
-              </h2>
-              <div className="flex text-accent">
-                  <Star className="w-6 h-6 fill-current" />
-                  <Star className="w-6 h-6 fill-current" />
-                  <Star className="w-6 h-6 fill-current" />
-                  <Star className="w-6 h-6 fill-current" />
-                  <Star className="w-6 h-6 fill-current" />
-              </div>
-              <p className="text-lg text-muted-foreground italic">
-                "Đội ngũ Antcons đã biến ngôi nhà mơ ước của chúng tôi thành hiện thực. Chúng tôi hoàn toàn hài lòng với chất lượng công trình và thái độ làm việc chuyên nghiệp của họ."
-              </p>
-              <div className="flex items-center gap-4">
-                 <Avatar className="w-14 h-14">
-                    <AvatarImage src="https://picsum.photos/seed/person1/100/100" alt="Anh Trần Văn An" />
-                    <AvatarFallback>A</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-bold">Anh Trần Văn An</p>
-                    <p className="text-muted-foreground">Giám đốc, Công ty ABC</p>
-                  </div>
-              </div>
-              <Button asChild variant="link" className="p-0 h-auto text-base">
-                <Link href="/clients">Xem thêm đánh giá <ArrowRight className="ml-2 h-4 w-4" /></Link>
-              </Button>
-            </div>
-             <div className="relative h-[450px] rounded-xl overflow-hidden shadow-lg">
-               <Image
-                src="https://picsum.photos/seed/testimonial-bg/600/800"
-                alt="Happy client"
-                data-ai-hint="happy client modern home"
-                fill
-                className="object-cover"
-              />
-            </div>
+           <div className="text-center space-y-4 mb-12">
+            <Badge variant="outline">Khách hàng nói gì</Badge>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+              Chuyên nghiệp, tận tâm và chất lượng vượt trội
+            </h2>
           </div>
+           <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full max-w-5xl mx-auto"
+          >
+            <CarouselContent>
+              {testimonials.map((testimonial) => {
+                const testimonialImage = placeholderImages.placeholderImages.find(
+                  (img) => img.id === testimonial.imageId
+                );
+                return (
+                  <CarouselItem key={testimonial.name} className="md:basis-1/2 lg:basis-1/3">
+                    <div className="p-4 h-full">
+                      <Card className="flex flex-col h-full text-center shadow-lg">
+                        <CardContent className="p-8 flex-grow flex flex-col items-center justify-center">
+                          <Avatar className="h-20 w-20 mb-4 border-4 border-accent">
+                            <AvatarImage
+                              src={testimonialImage?.imageUrl}
+                              alt={testimonial.name}
+                              data-ai-hint={testimonialImage?.imageHint}
+                            />
+                            <AvatarFallback>
+                              {testimonial.name.charAt(0)}
+                            </AvatarFallback>
+                          </Avatar>
+                           <div className="flex text-accent mb-2">
+                              <Star className="w-5 h-5 fill-current" />
+                              <Star className="w-5 h-5 fill-current" />
+                              <Star className="w-5 h-5 fill-current" />
+                              <Star className="w-5 h-5 fill-current" />
+                              <Star className="w-5 h-5 fill-current" />
+                          </div>
+                          <q className="italic text-muted-foreground flex-grow">
+                            {testimonial.quote}
+                          </q>
+                        </CardContent>
+                         <CardHeader className="bg-secondary/50 p-4 border-t">
+                          <CardTitle className="text-base">{testimonial.name}</CardTitle>
+                          <p className="text-sm text-muted-foreground">
+                            {testimonial.company}
+                          </p>
+                        </CardHeader>
+                      </Card>
+                    </div>
+                  </CarouselItem>
+                );
+              })}
+            </CarouselContent>
+            <CarouselPrevious className="hidden md:flex -left-4" />
+            <CarouselNext className="hidden md:flex -right-4" />
+          </Carousel>
+           <div className="text-center mt-8">
+             <Button asChild variant="link" className="text-base">
+                <Link href="/clients">Xem tất cả đánh giá <ArrowRight className="ml-2 h-4 w-4" /></Link>
+              </Button>
+           </div>
         </div>
       </section>
 

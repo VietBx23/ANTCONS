@@ -2,6 +2,13 @@ import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 import { testimonials, partners } from "@/lib/data";
 import placeholderImages from "@/lib/placeholder-images.json";
 import { Award, ShieldCheck, Star } from "lucide-react";
@@ -28,47 +35,61 @@ export default function ClientsPage() {
               Khách Hàng Tiêu Biểu Nói Gì?
             </h2>
           </div>
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {testimonials.map((testimonial) => {
-              const testimonialImage = placeholderImages.placeholderImages.find(
-                (img) => img.id === testimonial.imageId
-              );
-              return (
-                <Card key={testimonial.name} className="flex flex-col h-full">
-                  <CardContent className="p-6 flex-grow space-y-4">
-                     <div className="flex text-accent">
-                        <Star className="fill-current" />
-                        <Star className="fill-current" />
-                        <Star className="fill-current" />
-                        <Star className="fill-current" />
-                        <Star className="fill-current" />
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full max-w-5xl mx-auto"
+          >
+            <CarouselContent>
+              {testimonials.map((testimonial) => {
+                const testimonialImage = placeholderImages.placeholderImages.find(
+                  (img) => img.id === testimonial.imageId
+                );
+                return (
+                  <CarouselItem key={testimonial.name} className="md:basis-1/2">
+                    <div className="p-4 h-full">
+                      <Card className="flex flex-col h-full shadow-sm">
+                        <CardContent className="p-6 flex-grow space-y-4">
+                          <div className="flex text-accent">
+                            <Star className="fill-current" />
+                            <Star className="fill-current" />
+                            <Star className="fill-current" />
+                            <Star className="fill-current" />
+                            <Star className="fill-current" />
+                          </div>
+                          <q className="italic text-muted-foreground text-base">
+                            {testimonial.quote}
+                          </q>
+                        </CardContent>
+                        <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-secondary/50">
+                          <Avatar className="h-12 w-12">
+                            <AvatarImage
+                              src={testimonialImage?.imageUrl}
+                              alt={testimonial.name}
+                              data-ai-hint={testimonialImage?.imageHint}
+                            />
+                            <AvatarFallback>
+                              {testimonial.name.charAt(0)}
+                            </AvatarFallback>
+                          </Avatar>
+                          <div>
+                            <CardTitle className="text-base">{testimonial.name}</CardTitle>
+                            <p className="text-sm text-muted-foreground">
+                              {testimonial.company}
+                            </p>
+                          </div>
+                        </CardHeader>
+                      </Card>
                     </div>
-                    <q className="italic text-muted-foreground text-base">
-                      {testimonial.quote}
-                    </q>
-                  </CardContent>
-                  <CardHeader className="flex flex-row items-center gap-4 pt-0 p-6 bg-secondary">
-                    <Avatar className="h-12 w-12">
-                      <AvatarImage
-                        src={testimonialImage?.imageUrl}
-                        alt={testimonial.name}
-                        data-ai-hint={testimonialImage?.imageHint}
-                      />
-                      <AvatarFallback>
-                        {testimonial.name.charAt(0)}
-                      </AvatarFallback>
-                    </Avatar>
-                    <div>
-                      <CardTitle className="text-base">{testimonial.name}</CardTitle>
-                      <p className="text-sm text-muted-foreground">
-                        {testimonial.company}
-                      </p>
-                    </div>
-                  </CardHeader>
-                </Card>
-              );
-            })}
-          </div>
+                  </CarouselItem>
+                );
+              })}
+            </CarouselContent>
+            <CarouselPrevious className="hidden sm:flex -left-4" />
+            <CarouselNext className="hidden sm:flex -right-4" />
+          </Carousel>
         </div>
       </section>
 
