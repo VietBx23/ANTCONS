@@ -35,6 +35,7 @@ import placeholderImagesData from "@/lib/placeholder-images.json";
 import { MotionDiv } from "@/components/motion-div";
 import { variants, staggeredFadeIn, fadeIn } from "@/lib/animations";
 import { AnimatedNumber } from "@/components/animated-number";
+import { ParallaxBackground } from "@/components/parallax-background";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
 const heroImage = placeholderImages.find((img) => img.id === "hero-main");
@@ -123,12 +124,11 @@ export default function HomePage() {
       </section>
 
       <section className="bg-secondary relative">
-        <Image
+        <ParallaxBackground 
             src="https://picsum.photos/seed/blueprint-bg/1920/1080"
             alt="background texture"
             data-ai-hint="blueprint drawing"
-            fill
-            className="object-cover opacity-5 z-0"
+            className="opacity-5"
         />
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
@@ -190,12 +190,11 @@ export default function HomePage() {
       </section>
 
       <section className="relative">
-          <Image
+        <ParallaxBackground
             src="https://picsum.photos/seed/concrete-bg/1920/1080"
             alt="background texture"
             data-ai-hint="concrete texture"
-            fill
-            className="object-cover opacity-5 z-0"
+            className="opacity-5"
         />
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
@@ -251,12 +250,11 @@ export default function HomePage() {
       </section>
 
       <section className="bg-secondary relative">
-        <Image
+        <ParallaxBackground
             src="https://picsum.photos/seed/metal-bg/1920/1080"
             alt="background texture"
             data-ai-hint="metal texture"
-            fill
-            className="object-cover opacity-5 z-0"
+            className="opacity-5"
         />
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
@@ -361,12 +359,11 @@ export default function HomePage() {
       </section>
 
       <section className="relative">
-         <Image
+         <ParallaxBackground
             src="https://picsum.photos/seed/wood-bg/1920/1080"
             alt="background texture"
             data-ai-hint="wood texture"
-            fill
-            className="object-cover opacity-5 z-0"
+            className="opacity-5"
         />
         <div className="container px-4 md:px-6 relative z-10">
           <MotionDiv
@@ -489,3 +486,5 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
