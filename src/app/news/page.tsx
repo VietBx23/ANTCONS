@@ -28,7 +28,7 @@ export default function NewsPage() {
           >
             <MotionDiv variants={variants}>
               <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-                Tin Tức &amp; Kiến Thức
+                Tin Tức & Kiến Thức
               </h1>
             </MotionDiv>
             <MotionDiv variants={variants}>
@@ -90,19 +90,30 @@ export default function NewsPage() {
 
             <aside className="space-y-8">
                <div className="sticky top-24">
-                <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl border-b pb-4 mb-8">
-                    Danh mục
-                </h2>
-                <ul className="space-y-3">
-                  {["Xu hướng kiến trúc", "Mẹo & kinh nghiệm xây dựng", "Tin ngành xây dựng", "Phân tích dự án"].map(category => (
-                    <li key={category}>
-                      <Link href="#" className="flex justify-between items-center text-muted-foreground hover:text-primary group">
-                        <span>{category}</span>
-                        <ArrowRight className="h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity" />
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+                <MotionDiv
+                    initial="hidden"
+                    whileInView="visible"
+                    viewport={{ once: true, amount: 0.2 }}
+                    transition={{ staggerChildren: 0.2 }}
+                >
+                    <MotionDiv variants={variants}>
+                        <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl border-b pb-4 mb-8">
+                            Danh mục
+                        </h2>
+                    </MotionDiv>
+                    <ul className="space-y-3">
+                    {["Xu hướng kiến trúc", "Mẹo & kinh nghiệm xây dựng", "Tin ngành xây dựng", "Phân tích dự án"].map((category, i) => (
+                        <MotionDiv variants={variants} custom={i} key={category}>
+                        <li>
+                        <Link href="#" className="flex justify-between items-center text-muted-foreground hover:text-primary group">
+                            <span>{category}</span>
+                            <ArrowRight className="h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+                        </Link>
+                        </li>
+                        </MotionDiv>
+                    ))}
+                    </ul>
+                </MotionDiv>
                </div>
             </aside>
           </MotionDiv>

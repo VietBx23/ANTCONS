@@ -25,29 +25,45 @@ export default function ProjectsPage() {
     <div className="bg-background pt-16">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
-          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl"
+          >
             Dự Án Của Chúng Tôi
-          </h1>
-          <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
+          </motion.h1>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4"
+          >
             Khám phá những công trình chất lượng, đa dạng mà Antcons đã kiến
             tạo.
-          </p>
+          </motion.p>
         </div>
       </section>
 
       <section>
         <div className="container px-4 md:px-6">
           <div className="flex justify-center flex-wrap gap-2 mb-12">
-            {projectCategories.map((category) => (
-              <Button
+            {projectCategories.map((category, index) => (
+              <motion.div
                 key={category.name}
-                variant={activeCategory === category.name ? "default" : "outline"}
-                onClick={() => setActiveCategory(category.name)}
-                className="gap-2"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.1 + index * 0.05 }}
               >
-                {category.icon && <category.icon className="h-4 w-4" />}
-                {category.name}
-              </Button>
+                <Button
+                  variant={activeCategory === category.name ? "default" : "outline"}
+                  onClick={() => setActiveCategory(category.name)}
+                  className="gap-2"
+                >
+                  {category.icon && <category.icon className="h-4 w-4" />}
+                  {category.name}
+                </Button>
+              </motion.div>
             ))}
           </div>
 

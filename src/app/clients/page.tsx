@@ -31,7 +31,7 @@ export default function ClientsPage() {
           >
             <MotionDiv variants={variants}>
               <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-                Khách Hàng &amp; Đối Tác
+                Khách Hàng & Đối Tác
               </h1>
             </MotionDiv>
             <MotionDiv variants={variants}>
@@ -211,8 +211,7 @@ export default function ClientsPage() {
                   <Award className="w-16 h-16 text-accent flex-shrink-0" />
                   <div>
                     <h3 className="font-headline text-xl font-semibold">Năng Lực Xây Dựng Hạng I</h3>
-                    <p className="text-muted-foreground mt-1">Minh chứng năng lực và kinh nghiệm thực hiện các dự án quy mô lớn, phức tạp.</p>
-                  </div>
+                    <p className="text-muted-foreground mt-1">Minh chứng năng lực và kinh nghiệm thực hiện các dự án quy mô lớn, phức tạp.</p>                  </div>
                </Card>
              </MotionDiv>
            </MotionDiv>
