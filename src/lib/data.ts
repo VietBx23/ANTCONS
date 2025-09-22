@@ -50,42 +50,42 @@ export const services: Service[] = [
     description: "Giải pháp sáng tạo, tối ưu công năng và thẩm mỹ cho từng không gian sống.",
     icon: HardHat,
     imageId: "service-design",
-    details: "Chúng tôi cung cấp các giải pháp thiết kế kiến trúc sáng tạo và bền vững, từ khâu lên ý tưởng sơ bộ đến hoàn thiện bản vẽ thi công chi tiết. Đội ngũ kiến trúc sư tài năng của chúng tôi luôn lắng nghe và biến tầm nhìn của bạn thành hiện thực, đảm bảo sự hài hòa giữa công năng và thẩm mỹ.",
+    details: "Chúng tôi cung cấp các giải pháp thiết kế kiến trúc sáng tạo và bền vững, từ khâu lên ý tưởng sơ bộ đến hoàn thiện bản vẽ thi công chi tiết. Đội ngũ kiến trúc sư tài năng của chúng tôi luôn lắng nghe và biến tầm nhìn của bạn thành hiện thực, đảm bảo sự hài hòa giữa công năng, thẩm mỹ và ngân sách.",
   },
   {
     title: "Thi công xây dựng",
     description: "Tổng thầu uy tín, cam kết tiến độ, chất lượng và an toàn tuyệt đối.",
     icon: CraneIcon,
     imageId: "service-construction",
-    details: "Với năng lực và kinh nghiệm dày dặn, Antcons nhận tổng thầu thi công các loại hình công trình: nhà ở, biệt thự, cao ốc văn phòng, nhà xưởng công nghiệp. Chúng tôi áp dụng quy trình quản lý chuyên nghiệp, cam kết chất lượng, tiến độ và an toàn lao động tuyệt đối.",
+    details: "Với năng lực tổng thầu, Antcons nhận thi công các loại hình công trình: nhà ở, biệt thự, cao ốc văn phòng, nhà xưởng công nghiệp. Chúng tôi áp dụng quy trình quản lý xây dựng tiên tiến, công nghệ hiện đại và đội ngũ kỹ sư, công nhân lành nghề để đảm bảo chất lượng, tiến độ và an toàn lao động tuyệt đối.",
   },
   {
     title: "Nội thất & Hoàn thiện",
     description: "Giải pháp trọn gói, kiến tạo không gian sống và làm việc đẳng cấp.",
     icon: Paintbrush,
     imageId: "service-interior",
-    details: "Dịch vụ hoàn thiện nội thất trọn gói của chúng tôi bao gồm từ thiết kế 3D đến thi công lắp đặt, mang đến cho bạn một không gian sống và làm việc hoàn hảo, đồng bộ và thể hiện đúng phong cách cá nhân.",
+    details: "Dịch vụ hoàn thiện nội thất trọn gói của chúng tôi bao gồm từ thiết kế 3D đến thi công lắp đặt. Chúng tôi hợp tác với các xưởng sản xuất uy tín và các thương hiệu nội thất hàng đầu để mang đến cho bạn một không gian sống và làm việc hoàn hảo, đồng bộ và thể hiện đúng phong cách cá nhân.",
   },
   {
     title: "Tư vấn & Giám sát",
     description: "Đảm bảo chất lượng công trình theo đúng tiêu chuẩn kỹ thuật quốc tế.",
     icon: ClipboardList,
     imageId: "service-consulting",
-    details: "Đội ngũ kỹ sư giám sát chuyên nghiệp của Antcons sẽ thay mặt chủ đầu tư theo dõi, kiểm tra và đảm bảo mọi hạng mục thi công đều tuân thủ nghiêm ngặt thiết kế, tiêu chuẩn kỹ thuật và hợp đồng đã ký kết, mang lại sự yên tâm tuyệt đối.",
+    details: "Đội ngũ kỹ sư giám sát chuyên nghiệp của Antcons sẽ thay mặt chủ đầu tư theo dõi, kiểm tra và đảm bảo mọi hạng mục thi công đều tuân thủ nghiêm ngặt thiết kế, tiêu chuẩn kỹ thuật và hợp đồng đã ký kết. Dịch vụ này giúp đảm bảo chất lượng, ngăn chặn sai sót và mang lại sự yên tâm tuyệt đối.",
   },
   {
     title: "Quản lý dự án",
     description: "Tối ưu hóa nguồn lực, kiểm soát tiến độ và chi phí, đảm bảo dự án thành công.",
     icon: Users,
     imageId: "service-management",
-    details: "Cung cấp dịch vụ quản lý dự án chuyên nghiệp, giúp chủ đầu tư kiểm soát chặt chẽ tiến độ, chi phí và chất lượng công trình một cách hiệu quả, từ khi khởi công đến lúc bàn giao và đưa vào sử dụng.",
+    details: "Chúng tôi cung cấp dịch vụ quản lý dự án chuyên nghiệp, giúp chủ đầu tư kiểm soát chặt chẽ tiến độ, chi phí và chất lượng công trình một cách hiệu quả. Từ việc lập kế hoạch, điều phối các nhà thầu phụ đến quản lý rủi ro, chúng tôi đảm bảo dự án của bạn đi đúng hướng và thành công.",
   },
   {
     title: "Sửa chữa & Cải tạo",
     description: "Mang lại diện mạo mới và giá trị bền vững cho công trình hiện hữu.",
     icon: Wrench,
     imageId: "service-renovation",
-    details: "Dịch vụ sửa chữa và cải tạo của chúng tôi giúp nâng cấp và làm mới các công trình cũ, từ nhà ở, văn phòng đến các cơ sở sản xuất, mang lại giá trị và công năng sử dụng mới, phù hợp với nhu cầu phát triển.",
+    details: "Dịch vụ sửa chữa và cải tạo của chúng tôi giúp nâng cấp và làm mới các công trình cũ, từ nhà ở, văn phòng đến các cơ sở sản xuất. Chúng tôi đưa ra các giải pháp tối ưu để cải thiện công năng, nâng cao thẩm mỹ và gia tăng giá trị cho bất động sản của bạn.",
   },
 ];
 
@@ -134,18 +134,30 @@ export const projects = [
     },
     images: ["project-residential-2", "service-design", "hero-1"]
   },
-    {
-    title: "Cầu vượt bộ hành An Sương",
+  {
+    title: "Cải tạo Khách sạn Majestic",
     category: "Hạ tầng & công cộng",
     imageId: "project-infra-1",
     info: {
-      area: "Dài 250m",
-      duration: "6 tháng",
-      location: "Quận 12, TP.HCM",
+        area: "5,000 m²",
+        duration: "10 tháng",
+        location: "Quận 1, TP.HCM",
     },
     images: ["project-infra-1", "project-infra-2"]
   },
+  {
+      title: "Khu phức hợp The Sun",
+      category: "Cao ốc văn phòng",
+      imageId: "project-office-2",
+      info: {
+          area: "25,000 m²",
+          duration: "36 tháng",
+          location: "Đà Nẵng",
+      },
+      images: ["project-office-2", "project-office-1"]
+  }
 ];
+
 
 export const projectCategories = [
     { name: "Tất cả", icon: null },

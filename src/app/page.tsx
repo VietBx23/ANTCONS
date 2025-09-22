@@ -92,7 +92,7 @@ export default function HomePage() {
                         </h1>
                       </MotionDiv>
                       <MotionDiv variants={heroVariants}>
-                        <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto">
+                        <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto">
                           {slide.description}
                         </p>
                       </MotionDiv>
