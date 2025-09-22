@@ -74,13 +74,13 @@ export default function ClientsPage() {
               className="w-full max-w-5xl mx-auto"
             >
               <CarouselContent>
-                {testimonials.map((testimonial) => {
+                {testimonials.map((testimonial, i) => {
                   const testimonialImage = placeholderImages.find(
                     (img) => img.id === testimonial.imageId
                   );
                   return (
                     <CarouselItem key={testimonial.name} className="md:basis-1/2">
-                      <div className="p-4 h-full">
+                      <MotionDiv variants={variants} custom={i} className="p-4 h-full">
                         <Card className="flex flex-col h-full shadow-sm bg-card border">
                           <CardContent className="p-6 flex-grow space-y-4">
                             <div className="flex text-accent">
@@ -113,7 +113,7 @@ export default function ClientsPage() {
                             </div>
                           </CardHeader>
                         </Card>
-                      </div>
+                      </MotionDiv>
                     </CarouselItem>
                   );
                 })}
@@ -153,12 +153,12 @@ export default function ClientsPage() {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ staggerChildren: 0.1 }}
             className="flex flex-wrap justify-center items-center gap-8 md:gap-12 lg:gap-16">
-            {partners.map((partner) => {
+            {partners.map((partner, i) => {
               const partnerImage = placeholderImages.find(
                 (img) => img.id === partner.imageId
               );
               return (
-                <MotionDiv variants={variants} key={partner.name} title={partner.name} className="grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                <MotionDiv variants={variants} custom={i} key={partner.name} title={partner.name} className="grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
                   <Image
                     src={partnerImage?.imageUrl || "https://picsum.photos/seed/partner/150/70"}
                     alt={partner.name}

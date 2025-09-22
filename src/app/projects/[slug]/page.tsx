@@ -63,7 +63,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
             <MotionDiv 
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true, amount: 0.2 }}
+                viewport={{ once: true, amount: 0.1 }}
                 transition={{ staggerChildren: 0.2 }}
                 className="grid lg:grid-cols-3 gap-12"
             >
@@ -91,7 +91,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
                          <CarouselNext className="hidden sm:flex right-4" />
                     </Carousel>
                     <div className="prose prose-lg max-w-none text-muted-foreground">
-                        <h2 className="text-2xl font-bold text-foreground mb-4">Mô tả dự án</h2>
+                        <h2 className="text-2xl font-bold text-foreground mb-4 border-b pb-2">Mô tả dự án</h2>
                         <p>{project.description}</p>
                     </div>
                 </MotionDiv>
@@ -140,45 +140,57 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
 
       <section className="bg-secondary">
           <div className="container px-4 md:px-6">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl text-center mb-12">Các dự án khác</h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {otherProjects.map(p => {
+            <MotionDiv
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={variants}
+            >
+                <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl text-center mb-12">Các dự án khác</h2>
+            </MotionDiv>
+            <MotionDiv 
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ staggerChildren: 0.1 }}
+                className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {otherProjects.map((p, i) => {
                     const projectImage = placeholderImages.find(img => img.id === p.imageId);
                     return (
-                        <Link key={p.slug} href={`/projects/${p.slug}`} className="block group">
-                          <Card className="overflow-hidden shadow-lg bg-card border h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-                            <CardContent className="p-0">
-                              <div className="relative aspect-[4/3]">
-                                <Image
-                                  src={projectImage?.imageUrl || "https://picsum.photos/seed/project/400/300"}
-                                  alt={p.title}
-                                  data-ai-hint={projectImage?.imageHint}
-                                  fill
-                                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                                />
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
-                              </div>
-                              <div className="p-6">
-                                <Badge variant="secondary" className="mb-2">
-                                  {p.category}
-                                </Badge>
-                                <h3 className="font-bold text-lg group-hover:text-primary transition-colors">
-                                  {p.title}
-                                </h3>
-                                <p className="text-sm text-muted-foreground">
-                                  {p.info.location}
-                                </p>
-                              </div>
-                            </CardContent>
-                          </Card>
-                        </Link>
+                        <MotionDiv variants={variants} custom={i} key={p.slug}>
+                            <Link href={`/projects/${p.slug}`} className="block group">
+                            <Card className="overflow-hidden shadow-lg bg-card border h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                                <CardContent className="p-0">
+                                <div className="relative aspect-[4/3]">
+                                    <Image
+                                    src={projectImage?.imageUrl || "https://picsum.photos/seed/project/400/300"}
+                                    alt={p.title}
+                                    data-ai-hint={projectImage?.imageHint}
+                                    fill
+                                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                                    />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+                                </div>
+                                <div className="p-6">
+                                    <Badge variant="secondary" className="mb-2">
+                                    {p.category}
+                                    </Badge>
+                                    <h3 className="font-bold text-lg group-hover:text-primary transition-colors">
+                                    {p.title}
+                                    </h3>
+                                    <p className="text-sm text-muted-foreground">
+                                    {p.info.location}
+                                    </p>
+                                </div>
+                                </CardContent>
+                            </Card>
+                            </Link>
+                        </MotionDiv>
                     )
                 })}
-            </div>
+            </MotionDiv>
           </div>
       </section>
     </div>
   );
 }
-
-    

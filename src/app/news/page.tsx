@@ -52,12 +52,12 @@ export default function NewsPage() {
                <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl border-b pb-4">
                 Bài viết mới nhất
               </h2>
-              {newsArticles.map((article) => {
+              {newsArticles.map((article, i) => {
                  const articleImage = placeholderImages.find(
                   (img) => img.id === article.imageId
                 );
                 return (
-                  <MotionDiv variants={variants} key={article.title}>
+                  <MotionDiv variants={variants} custom={i} key={article.title}>
                     <Card className="flex flex-col md:flex-row overflow-hidden group transition-shadow hover:shadow-lg bg-card border">
                       <div className="md:w-2/5 relative aspect-video md:aspect-auto">
                         <Image

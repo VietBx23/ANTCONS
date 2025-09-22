@@ -39,24 +39,12 @@ import {
 } from "@/lib/data";
 import placeholderImagesData from "@/lib/placeholder-images.json";
 import { MotionDiv } from "@/components/motion-div";
-import { staggeredFadeIn, fadeIn } from "@/lib/animations";
+import { staggeredFadeIn, fadeIn, variants } from "@/lib/animations";
 import { AnimatedNumber } from "@/components/animated-number";
 import { ParallaxBackground } from "@/components/parallax-background";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
 const heroSlides = placeholderImages.filter(img => img.id.startsWith("hero-slide"));
-
-const heroVariants = {
-  hidden: { opacity: 0, y: 40 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 1.2,
-      ease: [0.22, 1, 0.36, 1],
-    },
-  },
-};
 
 export default function HomePage() {
    const autoplayPlugin = useRef(Autoplay({ delay: 5000, stopOnInteraction: true }));
@@ -90,17 +78,17 @@ export default function HomePage() {
                       transition={{ staggerChildren: 0.4, delayChildren: 0.2 }}
                       className="max-w-4xl mx-auto space-y-6"
                     >
-                      <MotionDiv variants={heroVariants}>
+                      <MotionDiv variants={variants}>
                         <h1 className="font-headline tracking-tight text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight"
                          dangerouslySetInnerHTML={{ __html: slide.title || "" }}>
                         </h1>
                       </MotionDiv>
-                      <MotionDiv variants={heroVariants}>
+                      <MotionDiv variants={variants}>
                         <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto">
                           {slide.description}
                         </p>
                       </MotionDiv>
-                      <MotionDiv variants={heroVariants}>
+                      <MotionDiv variants={variants}>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                           <Button
                             asChild
@@ -136,14 +124,15 @@ export default function HomePage() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.3 }}
-            variants={staggeredFadeIn}
+            transition={{ staggerChildren: 0.15 }}
             className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4"
           >
-            {achievements.map((achievement) => {
+            {achievements.map((achievement, i) => {
               const Icon = achievement.icon;
               return (
               <MotionDiv
-                variants={fadeIn}
+                variants={variants}
+                custom={i}
                 key={achievement.label}
                 className="text-center p-6 rounded-lg bg-card shadow-sm border transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
               >
@@ -171,18 +160,18 @@ export default function HomePage() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            variants={staggeredFadeIn}
+            transition={{ staggerChildren: 0.2 }}
             className="text-center space-y-4 mb-12"
           >
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <Badge variant="outline">Dịch vụ chính</Badge>
             </MotionDiv>
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Giải pháp toàn diện
               </h2>
             </MotionDiv>
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
                 Chúng tôi cung cấp các giải pháp chuyên nghiệp, đáp ứng mọi nhu
                 cầu xây dựng của bạn.
@@ -193,13 +182,13 @@ export default function HomePage() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            variants={staggeredFadeIn}
+            transition={{ staggerChildren: 0.1 }}
             className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3"
           >
-            {services.map((service) => {
+            {services.map((service, i) => {
               const Icon = service.icon;
               return (
-                <MotionDiv variants={fadeIn} key={service.title}>
+                <MotionDiv variants={variants} custom={i} key={service.title}>
                   <Card className="text-left group transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border shadow-lg bg-card h-full overflow-hidden">
                     <CardHeader className="flex-row items-center gap-5 space-y-0">
                       <div className="bg-primary/10 text-primary rounded-full p-3 w-fit">
@@ -238,18 +227,18 @@ export default function HomePage() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            variants={staggeredFadeIn}
+            transition={{ staggerChildren: 0.2 }}
             className="text-center space-y-4 mb-12"
           >
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <Badge variant="outline">Dự án</Badge>
             </MotionDiv>
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Dự Án Tiêu Biểu
               </h2>
             </MotionDiv>
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
                 Khám phá các công trình chất lượng cao mà chúng tôi đã thực
                 hiện.
@@ -348,18 +337,18 @@ export default function HomePage() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            variants={staggeredFadeIn}
+            transition={{ staggerChildren: 0.2 }}
             className="text-center space-y-4 mb-16"
           >
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <Badge variant="outline">Quy trình làm việc</Badge>
             </MotionDiv>
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Minh Bạch & Rõ Ràng
               </h2>
             </MotionDiv>
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
                 Khách hàng dễ dàng hình dung cách Antcons triển khai một dự án
                 qua 6 bước chuyên nghiệp.
@@ -370,13 +359,13 @@ export default function HomePage() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.1 }}
-            variants={staggeredFadeIn}
+            transition={{ staggerChildren: 0.1 }}
             className="grid gap-10 md:grid-cols-2 lg:grid-cols-3"
           >
             {workflowSteps.map((step, index) => {
               const Icon = step.icon;
               return (
-                <MotionDiv variants={fadeIn} key={step.title}>
+                <MotionDiv variants={variants} custom={index} key={step.title}>
                   <Card className="p-6 text-left h-full flex items-start gap-5 shadow-sm border bg-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                     <div className="text-4xl font-bold text-primary/20">
                       0{index + 1}
@@ -409,13 +398,13 @@ export default function HomePage() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            variants={staggeredFadeIn}
+            transition={{ staggerChildren: 0.2 }}
             className="text-center space-y-4 mb-12"
           >
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <Badge variant="outline">Khách hàng nói gì</Badge>
             </MotionDiv>
-            <MotionDiv variants={fadeIn}>
+            <MotionDiv variants={variants}>
               <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Chuyên nghiệp, tận tâm và chất lượng vượt trội
               </h2>

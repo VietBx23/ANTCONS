@@ -38,7 +38,7 @@ export default function ContactPage() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
-              transition={{ staggerChildren: 0.2, duration: 0.5 }} 
+              transition={{ duration: 0.6 }} 
               variants={variants}
               className="lg:col-span-3">
                 <Badge variant="outline">Gửi yêu cầu</Badge>
@@ -111,4 +111,3 @@ export default function ContactPage() {
     </div>
   );
 }
-
