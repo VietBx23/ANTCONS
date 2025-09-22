@@ -225,12 +225,12 @@ export const workflowSteps = [
   {
     icon: MessageCircle,
     title: "Tư vấn & Tiếp nhận",
-    description: "Lắng nghe nhu cầu, tư vấn giải pháp sơ bộ và tiếp nhận thông tin dự án từ khách hàng.",
+    description: "Lắng nghe nhu cầu, tư vấn giải pháp sơ bộ và tiếp nhận thông tin dự án.",
   },
   {
     icon: PenTool,
     title: "Thiết kế & Báo giá",
-    description: "Phát triển phương án thiết kế chi tiết và lập dự toán, báo giá minh bạch, rõ ràng.",
+    description: "Phát triển phương án thiết kế chi tiết và lập dự toán, báo giá minh bạch.",
   },
   {
     icon: FileText,
@@ -245,7 +245,7 @@ export const workflowSteps = [
     {
     icon: CircleCheckBig,
     title: "Nghiệm thu & Hoàn thiện",
-    description: "Kiểm tra chất lượng công trình, hoàn thiện các chi tiết cuối cùng trước khi bàn giao.",
+    description: "Kiểm tra chất lượng, hoàn thiện các chi tiết cuối cùng trước khi bàn giao.",
   },
   {
     icon: Key,

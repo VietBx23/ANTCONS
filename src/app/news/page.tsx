@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { newsArticles } from "@/lib/data";
 import placeholderImages from "@/lib/placeholder-images.json";
 import { ArrowRight, CalendarDays } from "lucide-react";
@@ -10,7 +10,9 @@ import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
 
 export default function NewsPage() {
-  
+  const featuredArticle = newsArticles[0];
+  const otherArticles = newsArticles.slice(1);
+
   return (
     <div className="bg-background pt-16">
       <section className="bg-secondary">
@@ -44,7 +46,7 @@ export default function NewsPage() {
             transition={{ staggerChildren: 0.15 }}
             className="grid lg:grid-cols-3 gap-12">
             <div className="lg:col-span-2 space-y-8">
-              <h2 className="font-headline text-2xl font-bold tracking-tighter sm:text-3xl border-b pb-4">
+               <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl border-b pb-4">
                 Bài viết mới nhất
               </h2>
               {newsArticles.map((article) => {
@@ -53,8 +55,8 @@ export default function NewsPage() {
                 );
                 return (
                   <MotionDiv variants={variants} key={article.title}>
-                    <Card className="flex flex-col md:flex-row overflow-hidden group">
-                      <div className="md:w-1/3 relative aspect-video md:aspect-auto">
+                    <Card className="flex flex-col md:flex-row overflow-hidden group transition-shadow hover:shadow-lg">
+                      <div className="md:w-2/5 relative aspect-video md:aspect-auto">
                         <Image
                           src={articleImage?.imageUrl || "https://picsum.photos/seed/news/400/250"}
                           alt={article.title}
@@ -63,7 +65,7 @@ export default function NewsPage() {
                           className="object-cover group-hover:scale-105 transition-transform duration-300"
                         />
                       </div>
-                      <div className="md:w-2/3 flex flex-col p-6">
+                      <div className="md:w-3/5 flex flex-col p-6">
                           <Badge variant="outline" className="w-fit">{article.category}</Badge>
                           <h3 className="text-xl font-bold mt-2 mb-2 group-hover:text-primary transition-colors">
                               <Link href="#">{article.title}</Link>
@@ -72,7 +74,7 @@ export default function NewsPage() {
                               <CalendarDays className="h-4 w-4" />
                               <span>{article.date}</span>
                           </div>
-                          <p className="text-muted-foreground text-base flex-grow">{article.excerpt}</p>
+                          <p className="text-muted-foreground text-base flex-grow line-clamp-3">{article.excerpt}</p>
                           <Button variant="link" asChild className="p-0 h-auto self-start mt-4">
                              <Link href="#">Đọc thêm <ArrowRight className="h-4 w-4 ml-1" /></Link>
                           </Button>
@@ -85,32 +87,19 @@ export default function NewsPage() {
 
             <aside className="space-y-8">
                <div className="sticky top-24">
-                <h2 className="font-headline text-2xl font-bold tracking-tighter sm:text-3xl border-b pb-4 mb-8">
-                    Bài viết nổi bật
+                <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl border-b pb-4 mb-8">
+                    Danh mục
                 </h2>
-                <div className="space-y-6">
-                    {newsArticles.slice(0, 3).map(article => {
-                         const articleImage = placeholderImages.placeholderImages.find(
-                            (img) => img.id === article.imageId
-                          );
-                        return (
-                        <Link href="#" key={article.title} className="flex items-center gap-4 group">
-                             <div className="w-24 h-16 relative flex-shrink-0 rounded-md overflow-hidden">
-                                <Image
-                                src={articleImage?.imageUrl || "https://picsum.photos/seed/news/100/100"}
-                                alt={article.title}
-                                data-ai-hint={articleImage?.imageHint}
-                                fill
-                                className="object-cover"
-                                />
-                            </div>
-                            <div className="flex-grow">
-                                <p className="font-semibold text-sm leading-snug group-hover:text-primary transition-colors">{article.title}</p>
-                                <p className="text-xs text-muted-foreground mt-1">{article.date}</p>
-                            </div>
-                        </Link>
-                    )})}
-                </div>
+                <ul className="space-y-3">
+                  {["Xu hướng kiến trúc", "Mẹo & kinh nghiệm xây dựng", "Tin ngành xây dựng", "Phân tích dự án"].map(category => (
+                    <li key={category}>
+                      <Link href="#" className="flex justify-between items-center text-muted-foreground hover:text-primary group">
+                        <span>{category}</span>
+                        <ArrowRight className="h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
                </div>
             </aside>
           </MotionDiv>

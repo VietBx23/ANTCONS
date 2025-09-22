@@ -8,6 +8,9 @@ import {
   Building,
   ThumbsUp,
   CalendarDays,
+  ShieldCheck,
+  Gem,
+  LifeBuoy
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -83,6 +86,28 @@ export default function HomePage() {
       </section>
 
       <section>
+         <div className="container px-4 md:px-6">
+          <MotionDiv 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ staggerChildren: 0.2 }}
+            className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {achievements.map((achievement) => {
+              const Icon = achievement.icon;
+              return (
+                <MotionDiv variants={variants} key={achievement.label} className="text-center">
+                  <Icon className="h-12 w-12 text-accent mx-auto mb-4" />
+                  <p className="text-4xl font-bold">{achievement.value}</p>
+                  <p className="text-muted-foreground mt-1">{achievement.label}</p>
+                </MotionDiv>
+              );
+            })}
+          </MotionDiv>
+        </div>
+      </section>
+
+      <section className="bg-secondary">
         <div className="container px-4 md:px-6">
            <MotionDiv
             initial="hidden"
@@ -113,83 +138,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-secondary">
-        <div className="container px-4 md:px-6">
-          <MotionDiv 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ staggerChildren: 0.2 }}
-            className="text-center space-y-4 mb-12">
-            <MotionDiv variants={variants}>
-              <Badge variant="outline">Quy trình làm việc</Badge>
-            </MotionDiv>
-            <MotionDiv variants={variants}>
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-                Minh Bạch & Rõ Ràng
-              </h2>
-            </MotionDiv>
-            <MotionDiv variants={variants}>
-              <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
-                Khách hàng dễ dàng hình dung cách Antcons triển khai một dự án.
-              </p>
-            </MotionDiv>
-          </MotionDiv>
-          <div className="relative">
-            <div className="absolute left-1/2 top-8 bottom-8 w-0.5 bg-border -translate-x-1/2 hidden md:block"></div>
-            <MotionDiv 
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ staggerChildren: 0.15 }}
-              className="grid md:grid-cols-2 gap-x-16 gap-y-12">
-              {workflowSteps.map((step, index) => {
-                const Icon = step.icon;
-                return (
-                  <MotionDiv
-                    key={step.title}
-                    variants={variants}
-                    className={`flex gap-6 items-start ${index % 2 === 1 ? "md:flex-row-reverse" : ""}`}
-                  >
-                    <div className="bg-background border-4 border-secondary p-4 rounded-full relative">
-                      <Icon className="h-8 w-8 text-primary" />
-                      <div className="absolute top-1/2 -translate-y-1/2 w-4 h-0.5 bg-border hidden md:block" style={index % 2 === 1 ? {left: "100%"} : {right: "100%"}}></div>
-                    </div>
-                    <div className={index % 2 === 1 ? "text-left md:text-right" : "text-left"}>
-                      <h3 className="font-bold text-lg">{step.title}</h3>
-                      <p className="text-muted-foreground mt-1">{step.description}</p>
-                    </div>
-                  </MotionDiv>
-                );
-              })}
-            </MotionDiv>
-          </div>
-        </div>
-      </section>
-
       <section>
-         <div className="container px-4 md:px-6">
-          <MotionDiv 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.5 }}
-            transition={{ staggerChildren: 0.2 }}
-            className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {achievements.map((achievement) => {
-              const Icon = achievement.icon;
-              return (
-                <MotionDiv variants={variants} key={achievement.label} className="text-center">
-                  <Icon className="h-12 w-12 text-accent mx-auto mb-4" />
-                  <p className="text-4xl font-bold">{achievement.value}</p>
-                  <p className="text-muted-foreground mt-1">{achievement.label}</p>
-                </MotionDiv>
-              );
-            })}
-          </MotionDiv>
-        </div>
-      </section>
-
-      <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <MotionDiv 
              initial="hidden"
@@ -234,6 +183,50 @@ export default function HomePage() {
                   </Card>
                 </MotionDiv>
               );
+            })}
+          </MotionDiv>
+        </div>
+      </section>
+
+       <section className="bg-secondary">
+        <div className="container px-4 md:px-6">
+          <MotionDiv 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ staggerChildren: 0.2 }}
+            className="text-center space-y-4 mb-12">
+            <MotionDiv variants={variants}>
+              <Badge variant="outline">Quy trình làm việc</Badge>
+            </MotionDiv>
+            <MotionDiv variants={variants}>
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
+                Minh Bạch & Rõ Ràng
+              </h2>
+            </MotionDiv>
+            <MotionDiv variants={variants}>
+              <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed">
+                Khách hàng dễ dàng hình dung cách Antcons triển khai một dự án.
+              </p>
+            </MotionDiv>
+          </MotionDiv>
+          <MotionDiv
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ staggerChildren: 0.1 }}
+            className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {workflowSteps.map((step) => {
+                const Icon = step.icon;
+                return (
+                  <MotionDiv variants={variants} key={step.title}>
+                    <Card className="p-6 text-center h-full">
+                      <Icon className="h-10 w-10 text-primary mx-auto mb-4" />
+                      <h3 className="font-bold text-lg mb-2">{step.title}</h3>
+                      <p className="text-muted-foreground text-sm">{step.description}</p>
+                    </Card>
+                  </MotionDiv>
+                );
             })}
           </MotionDiv>
         </div>

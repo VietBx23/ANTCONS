@@ -10,10 +10,10 @@ import { variants } from "@/lib/animations";
 
 export default function AboutPage() {
   const coreValues = [
-    "Uy tín",
-    "Chuyên nghiệp",
-    "Sáng tạo",
-    "Hợp tác lâu dài",
+    { title: "Uy tín", description: "Luôn đặt chữ tín lên hàng đầu trong mọi hoạt động." },
+    { title: "Chuyên nghiệp", description: "Quy trình làm việc rõ ràng, đội ngũ chuyên môn cao." },
+    { title: "Sáng tạo", description: "Không ngừng đổi mới để tạo ra các giải pháp tối ưu." },
+    { title: "Hợp tác lâu dài", description: "Xây dựng mối quan hệ bền vững với khách hàng và đối tác." },
   ];
 
   return (
@@ -117,11 +117,14 @@ export default function AboutPage() {
             transition={{ staggerChildren: 0.1 }} 
             className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {coreValues.map((value) => (
-              <MotionDiv variants={variants} key={value}>
+              <MotionDiv variants={variants} key={value.title}>
                 <Card className="text-center py-6 h-full hover:-translate-y-2 transition-transform duration-300">
-                  <CardContent className="p-4">
-                    <CheckCircle2 className="mx-auto h-12 w-12 text-accent mb-4" />
-                    <p className="text-lg font-semibold">{value}</p>
+                  <CardHeader>
+                    <CheckCircle2 className="mx-auto h-10 w-10 text-accent" />
+                    <CardTitle>{value.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground text-sm">{value.description}</p>
                   </CardContent>
                 </Card>
               </MotionDiv>
