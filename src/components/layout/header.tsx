@@ -3,8 +3,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState, useEffect } from "react";
-import { Menu, X, Phone } from "lucide-react";
+import { useState } from "react";
+import { Menu, Phone, Home, Info, Briefcase, Newspaper, Users, Mail, PhoneCall } from "lucide-react";
 import Image from "next/image";
 
 import { Button } from "@/components/ui/button";
@@ -17,9 +17,19 @@ export function Header() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const logoUrl = "https://static.wixstatic.com/media/9671d8_32bf14cba5e846c587e51a4df4e9e0c6~mv2.png";
+  
+  const mobileNavLinks = [
+    { href: "/", label: "Trang chủ", icon: Home },
+    { href: "/about", label: "Giới thiệu", icon: Info },
+    { href: "/services", label: "Dịch vụ", icon: Briefcase },
+    { href: "/projects", label: "Dự án", icon: Newspaper },
+    { href: "/news", label: "Tin tức", icon: Newspaper },
+    { href: "/clients", label: "Khách hàng", icon: Users },
+    { href: "/contact", label: "Liên hệ", icon: Mail },
+  ];
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background shadow-sm">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 shadow-sm backdrop-blur-sm">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
           <Image src={logoUrl} alt="Antcons Logo" width={40} height={40} className="h-10 w-10" />
@@ -27,34 +37,31 @@ export function Header() {
             ANT<span className="text-primary">CONS</span>
           </span>
         </Link>
-        <nav className="hidden items-center gap-1 md:flex">
+        
+        <nav className="hidden items-center gap-1 lg:gap-2 md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300",
+                "rounded-md px-3 py-2 text-sm font-medium transition-colors duration-200",
                 pathname === link.href
-                  ? "text-primary"
-                  : "text-foreground hover:text-primary"
+                  ? "bg-secondary text-primary"
+                  : "text-foreground/70 hover:text-foreground"
               )}
             >
               {link.label}
             </Link>
           ))}
         </nav>
-        <div className="flex items-center gap-1">
-           <div className="hidden sm:flex items-center gap-2">
-                <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer" className="block w-7 h-7 hover:opacity-80 transition-opacity">
-                    <FacebookIcon />
-                    <span className="sr-only">Facebook</span>
-                </a>
-                <Button asChild variant="ghost" size="icon" className="text-foreground group">
-                  <a href="tel:0934038567" aria-label="Call Antcons">
-                    <Phone className="h-5 w-5 transition-colors group-hover:text-primary"/>
-                  </a>
-              </Button>
+
+        <div className="flex items-center gap-2">
+           <div className="hidden md:flex items-center gap-2">
+                <Button asChild>
+                  <Link href="/contact">Liên hệ ngay</Link>
+                </Button>
            </div>
+
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">
@@ -64,7 +71,7 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="left" className="w-[300px] bg-background p-0">
               <div className="flex h-full flex-col">
-                <div className="flex items-center justify-between border-b p-4">
+                <div className="flex items-center justify-between border-b p-4 h-20">
                    <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
                     <Image src={logoUrl} alt="Antcons Logo" width={32} height={32} className="h-8 w-8" />
                     <span className="font-bold text-xl text-foreground font-headline">
@@ -73,26 +80,41 @@ export function Header() {
                   </Link>
                 </div>
                 <nav className="flex-1 space-y-2 p-4">
-                  {navLinks.map((link) => (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      onClick={() => setIsOpen(false)}
-                      className={cn(
-                        "block rounded-md px-3 py-2 text-base font-medium transition-colors hover:bg-secondary",
-                        pathname === link.href
-                          ? "text-primary bg-secondary"
-                          : "text-muted-foreground hover:text-primary"
-                      )}
-                    >
-                      {link.label}
-                    </Link>
-                  ))}
+                  {mobileNavLinks.map((link) => {
+                    const Icon = link.icon;
+                    return (
+                      <Link
+                        key={link.href}
+                        href={link.href}
+                        onClick={() => setIsOpen(false)}
+                        className={cn(
+                          "flex items-center gap-3 rounded-lg px-3 py-2.5 text-base font-medium transition-colors",
+                          pathname === link.href
+                            ? "text-primary bg-secondary"
+                            : "text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
+                        )}
+                      >
+                        <Icon className="h-5 w-5" />
+                        <span>{link.label}</span>
+                      </Link>
+                    );
+                  })}
                 </nav>
-                 <div className="border-t p-4">
-                    <Button asChild className="w-full gap-2 mt-4">
-                        <Link href="/contact"><Phone className="h-4 w-4" /> Liên hệ ngay</Link>
-                    </Button>
+                 <div className="border-t p-4 space-y-3">
+                    <p className="text-sm text-center text-muted-foreground">Kết nối với chúng tôi</p>
+                    <div className="flex items-center justify-center gap-3">
+                       <Button asChild variant="outline" size="icon" className="rounded-full h-12 w-12">
+                          <a href="tel:0934038567" aria-label="Call Antcons">
+                            <PhoneCall className="h-6 w-6 text-primary"/>
+                          </a>
+                      </Button>
+                       <Button asChild variant="outline" size="icon" className="rounded-full h-12 w-12">
+                          <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
+                              <FacebookIcon className="h-6 w-6" />
+                              <span className="sr-only">Facebook</span>
+                          </a>
+                      </Button>
+                    </div>
                  </div>
               </div>
             </SheetContent>
