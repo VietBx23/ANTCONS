@@ -39,43 +39,43 @@
     {
       "id": "project-office-1",
       "alt": "A modern corporate building with a glass facade reflecting the sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1623051786552-e46ef84e6c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29ycG9yYXRlJTIwYnVpbGRpbmd8ZW58MHx8fHwxNzU4NTkxMjM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1623051786552-e46ef84e6c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29ycG9yYXRlJTIwYnVpbGRpbmd8ZW58MHx8fHwxNzU4NTkxMjM1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "corporate building"
     },
     {
       "id": "project-office-2",
       "alt": "An open-plan office with contemporary design and natural light.",
-      "imageUrl": "https://images.unsplash.com/photo-1657978837950-03646a7c7b9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzU4NTg4NTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1657978837950-03646a7c7b9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzU4NTg4NTUxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "modern office"
     },
     {
       "id": "project-industrial-1",
       "alt": "A large, clean, and modern industrial warehouse exterior.",
-      "imageUrl": "https://images.unsplash.com/photo-1638135724311-ffe2560001dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB3YXJlaG91c2V8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1638135724311-ffe2560001dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB3YXJlaG91c2V8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "modern warehouse"
     },
     {
       "id": "project-industrial-2",
       "alt": "Automated production line in a high-tech factory.",
-      "imageUrl": "https://images.unsplash.com/photo-1685458454487-5aa86f8dc064?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGlnaHRlY2glMjBmYWN0b3J5fGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1685458454487-5aa86f8dc064?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGlnaHRlY2glMjBmYWN0b3J5fGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "hightech factory"
     },
     {
       "id": "project-infra-1",
       "alt": "Interior of a grand, classic hotel lobby.",
-      "imageUrl": "https://images.unsplash.com/photo-1650366902765-3db859c11791?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjbGFzc2ljJTIwaG90ZWx8ZW58MHx8fHwxNzU4NjEyMDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1650366902765-3db859c11791?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjbGFzc2ljJTIwaG90ZWx8ZW58MHx8fHwxNzU4NjEyMDg5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "classic hotel"
     },
     {
       "id": "project-infra-2",
       "alt": "A luxury hotel room with classic Indochine-style decor.",
-      "imageUrl": "https://images.unsplash.com/photo-1551918120-9739cb430c6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjBob3RlbHxlbnwwfHx8fDE3NTg2MDUwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1551918120-9739cb430c6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjBob3RlbHxlbnwwfHx8fDE3NTg2MDUwODl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury hotel"
     },
     {
       "id": "testimonial-1",
       "alt": "A professionally dressed man smiling.",
-      "imageUrl": "https://images.unsplash.com/photo-1568316674077-d72ee56de61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzU4NTg3ODgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1568316674077-d72ee56de61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzU4NTg3ODgxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "professional man"
     },
     {
@@ -87,7 +87,7 @@
     {
       "id": "testimonial-3",
       "alt": "A smiling senior executive.",
-      "imageUrl": "https://images.unsplash.com/photo-1584554376766-ac0f2c65e949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZW5pb3IlMjBleGVjdXRpdmV8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1584554376766-ac0f2c65e949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZW5pb3IlMjBleGVjdXRpdmV8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "senior executive"
     },
     {
@@ -243,8 +243,62 @@
     {
       "id": "faq-hero",
       "alt": "A wall covered in various question marks.",
-      "imageUrl": "https://images.unsplash.com/photo-1588666307612-4ce8a4de3541?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxxdWVzdGlvbiUyMG1hcmtzfGVufDB8fHx8MTc1ODYxMzU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1588666307612-4ce8a4de3541?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxxdWVzdGlvbiUyMG1hcmtzfGVufDB8fHx8MTc1ODYxMzU0Nnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "question marks"
+    },
+    {
+      "id": "project-new-1",
+      "alt": "Tropical villa with a lush garden and swimming pool.",
+      "imageUrl": "https://images.unsplash.com/photo-1580226639233-35a39a48e7a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMHZpbGxhfGVufDB8fHx8MTc1OTU4MDUyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tropical villa"
+    },
+    {
+      "id": "project-new-2",
+      "alt": "Interior of a tropical villa with open space and natural materials.",
+      "imageUrl": "https://images.unsplash.com/photo-1543653342-d6a066497d39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0cm9waWNhbCUyMGludGVyaW9yfGVufDB8fHx8MTc1OTU4MDUyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tropical interior"
+    },
+    {
+      "id": "project-new-3",
+      "alt": "Exterior of a modern industrial factory building.",
+      "imageUrl": "https://images.unsplash.com/photo-1558489583-4054051532e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwZmFjdG9yeXxlbnwwfHx8fDE3NTk1ODA1MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial factory"
+    },
+    {
+      "id": "project-new-4",
+      "alt": "A minimalist living room with clean lines and neutral colors.",
+      "imageUrl": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwbGl2aW5nJTIwcm9vbXxlbnwwfHx8fDE3NTk1ODA1MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist living room"
+    },
+    {
+      "id": "project-new-5",
+      "alt": "A bright and airy renovated room with a skylight.",
+      "imageUrl": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxicmlnaHQlMjByb29tfGVufDB8fHx8MTc1OTU4MDUyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bright room"
+    },
+    {
+      "id": "project-new-6",
+      "alt": "Exterior of a modern mixed-use commercial building.",
+      "imageUrl": "https://images.unsplash.com/photo-1596700329388-1f4a8e7a02c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwYnVpbGRpbmd8ZW58MHx8fHwxNzU5NTgwNTI0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "commercial building"
+    },
+    {
+      "id": "project-new-7",
+      "alt": "Aerial view of a luxury beach resort with bungalows and pools.",
+      "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMHJlc29ydHxlbnwwfHx8fDE3NTk1ODA1MjR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach resort"
+    },
+    {
+      "id": "project-new-8",
+      "alt": "A peaceful spa interior with a focus on natural materials.",
+      "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcGF8ZW58MHx8fHwxNzU5NTgwNTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spa"
+    },
+    {
+      "id": "project-new-9",
+      "alt": "A cleanroom in a pharmaceutical factory with advanced equipment.",
+      "imageUrl": "https://images.unsplash.com/photo-1662446933526-88031a04d55c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaGFybWFjZXV0aWNhbCUyMGZhY3Rvcnl8ZW58MHx8fHwxNzU5NTgwNTI0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmaceutical factory"
     }
   ]
 }
