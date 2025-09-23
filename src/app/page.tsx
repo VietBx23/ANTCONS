@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-1/1920/1080"
+        src="https://images.unsplash.com/photo-1495333554443-cce428a7b01b?q=80&w=1920"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-2/1920/1080"
+        src="https://images.unsplash.com/photo-1504917595217-d4dc5b4720ae?q=80&w=1920"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -369,7 +369,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-3/1920/1080"
+        src="https://images.unsplash.com/photo-1519995451813-39e21b0ba48a?q=80&w=1920"
         alt="background with construction site top view"
         data-ai-hint="construction site top view"
       />
@@ -429,7 +429,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-4/1920/1080"
+        src="https://images.unsplash.com/photo-1590423409627-c1d5b35319da?q=80&w=1920"
         alt="background with construction worker"
         data-ai-hint="construction worker"
       />
