@@ -14,12 +14,11 @@ export function ParallaxBackground({ src, alt, className, 'data-ai-hint': dataAi
     backgroundImage: `url(${src})`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
-    backgroundAttachment: 'fixed',
   };
 
   return (
     <div
-      className={cn('relative h-96 w-full', className)}
+      className={cn('relative h-96 w-full md:bg-fixed', className)}
       style={style}
       role="img"
       aria-label={alt}
