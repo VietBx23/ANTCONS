@@ -25,11 +25,11 @@ export function CraneIcon(props: SVGProps<SVGSVGElement>) {
 }
 
 export function ZaloIcon(props: SVGProps<SVGSVGElement>) {
-    return (
-        <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-             <path d="M16.5 4.8c-2.7 0-5 1.5-5.3 3.4h-3v3.3h3v9.3h3.8V11.5h2.5L18 8.1h-2.5c.2-1 1-1.8 2.2-1.8 0.1 0 0.3 0 0.4 0V2.9c-0.2 0-0.5-0.1-0.8-0.1-1.8 0-3.2 0.8-3.9 2.1V4.8zM8.3 6.3H4.7v5.2h3.5v-5.2z M6.5 2.5C2.9 2.5 0 5.4 0 9v6c0 3.6 2.9 6.5 6.5 6.5h11c3.6 0 6.5-2.9 6.5-6.5V9c0-3.6-2.9-6.5-6.5-6.5h-11zM8.3 15.3H4.7V10h3.5v5.3z m7.8-1.5c-0.6 0-1.1-0.5-1.1-1.1 0-0.6 0.5-1.1 1.1-1.1 0.6 0 1.1 0.5 1.1 1.1 0 0.6-0.5 1.1-1.1 1.1z"/>
-        </svg>
-    )
+  return (
+    <svg fill="currentColor" viewBox="0 0 48 48" {...props}>
+      <path d="M27.5 31.3v-5.6h5.6a2 2 0 0 0 2-2V20a2 2 0 0 0-2-2h-5.6v-5.6a2 2 0 0 0-2-2H22a2 2 0 0 0-2 2v5.6h-5.6a2 2 0 0 0-2 2v3.7a2 2 0 0 0 2 2h5.6v5.6a2 2 0 0 0 2 2h3.5a2 2 0 0 0 2-2ZM24 4C12.95 4 4 12.95 4 24s8.95 20 20 20 20-8.95 20-20S35.05 4 24 4Zm12.5 23.3c0 2.8-2.2 5-5 5h-15c-2.8 0-5-2.2-5-5v-6.6c0-2.8 2.2-5 5-5h15c2.8 0 5 2.2 5 5v6.6Z" />
+    </svg>
+  );
 }
 
 export function FacebookIcon(props: SVGProps<SVGSVGElement>) {
@@ -39,6 +39,3 @@ export function FacebookIcon(props: SVGProps<SVGSVGElement>) {
         </svg>
     )
 }
-
-
-    

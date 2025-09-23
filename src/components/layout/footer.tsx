@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import Image from "next/image";
 import { navLinks } from "@/lib/data";
@@ -73,17 +72,17 @@ export function Footer() {
           <div className="space-y-4">
             <h4 className="font-semibold text-lg text-foreground">Kết nối với chúng tôi</h4>
              <div className="flex gap-4">
-                <Button asChild variant="outline" size="icon" className="hover:bg-accent hover:text-accent-foreground hover:border-accent">
-                    <Link href="#">
-                        <FacebookIcon className="w-5 h-5" />
+                <Button asChild variant="outline" size="icon" className="group">
+                    <a href="#">
+                        <FacebookIcon className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
                         <span className="sr-only">Facebook</span>
-                    </Link>
+                    </a>
                 </Button>
-                 <Button asChild variant="outline" size="icon" className="hover:bg-accent hover:text-accent-foreground hover:border-accent">
-                    <Link href="#">
-                        <ZaloIcon className="w-6 h-6" />
+                 <Button asChild variant="outline" size="icon" className="group">
+                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
+                        <ZaloIcon className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
                         <span className="sr-only">Zalo</span>
-                    </Link>
+                    </a>
                 </Button>
              </div>
           </div>
@@ -95,4 +94,3 @@ export function Footer() {
     </footer>
   );
 }
-
