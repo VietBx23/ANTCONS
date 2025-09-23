@@ -32,6 +32,12 @@ export function Footer() {
                         <span className="sr-only">Facebook</span>
                     </a>
                 </Button>
+                 <Button asChild variant="outline" size="icon" className="group rounded-full bg-background/10 border-muted-foreground/30 hover:bg-[#0068FF] hover:border-[#0068FF]">
+                    <a href="#">
+                        <ZaloIcon className="w-5 h-5 text-muted-foreground group-hover:text-white transition-colors" />
+                        <span className="sr-only">Zalo</span>
+                    </a>
+                </Button>
              </div>
           </div>
           <div className="space-y-4">

@@ -37,11 +37,21 @@ export function FloatingButtons() {
          <Button
             asChild
             size="icon"
-            className="rounded-full w-12 h-12 bg-[#0068FF] hover:bg-[#005ae0] shadow-lg transition-transform hover:scale-110"
+            className="rounded-full w-12 h-12 bg-blue-600 hover:bg-blue-700 shadow-lg transition-transform hover:scale-110"
             aria-label="Facebook"
         >
             <a href="#" target="_blank" rel="noopener noreferrer">
                 <FacebookIcon className="w-6 h-6 text-white"/>
+            </a>
+        </Button>
+        <Button
+            asChild
+            size="icon"
+            className="rounded-full w-12 h-12 bg-blue-500 hover:bg-blue-600 shadow-lg transition-transform hover:scale-110"
+            aria-label="Zalo"
+        >
+            <a href="#" target="_blank" rel="noopener noreferrer">
+                <ZaloIcon className="w-8 h-8 text-white p-0.5"/>
             </a>
         </Button>
          <Button
