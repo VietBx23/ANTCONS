@@ -81,7 +81,7 @@ export default function HomePage() {
                       className="max-w-4xl mx-auto space-y-6"
                     >
                       <MotionDiv variants={variants}>
-                        <h1 className="font-headline tracking-tight text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl !leading-tight"
+                        <h1 className="font-headline tracking-tight text-white text-3xl sm:text-5xl md:text-4xl lg:text-5xl !leading-tight"
                          dangerouslySetInnerHTML={{ __html: slide.title || "" }}>
                         </h1>
                       </MotionDiv>
@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y29udHJ1Y3Rpb258ZW58MHx8MHx8fDA%3D"
+        src="https://www.nmtcranes.co.uk/wp-content/uploads/2022/05/sunset-219354_1280.jpeg"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://plus.unsplash.com/premium_photo-1681691912442-68c4179c530c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29udHJ1Y3Rpb258ZW58MHx8MHx8fDA%3D"
+        src="https://bondadaecobuild.com/wp-content/uploads/2025/05/Buildiing-Material.jpeg"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -369,7 +369,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGNvbnRydWN0aW9ufGVufDB8fDB8fHww"
+        src="https://cdn.cpdonline.co.uk/wp-content/uploads/2023/03/04151341/Everything-you-need-to-know-about-Construction-Site-Safety.jpg"
         alt="background with construction site top view"
         data-ai-hint="construction site top view"
       />
@@ -429,7 +429,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y29udHJ1Y3Rpb258ZW58MHx8MHx8fDA%3D"
+        src="https://nsgsecurity.ca/wp-content/uploads/2025/05/construction-security.jpeg"
         alt="background with construction worker"
         data-ai-hint="construction worker"
       />
