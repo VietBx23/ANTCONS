@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 import { ArrowUp, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { FacebookIcon } from "../icons";
+import { FacebookIcon, ZaloIcon } from "../icons";
 
 export function FloatingButtons() {
   const [isVisible, setIsVisible] = useState(false);
@@ -37,7 +37,7 @@ export function FloatingButtons() {
          <Button
             asChild
             size="icon"
-            className="rounded-full w-12 h-12 bg-blue-600 hover:bg-blue-700 shadow-lg transition-transform hover:scale-110"
+            className="rounded-full w-12 h-12 bg-[#0068FF] hover:bg-[#005ae0] shadow-lg transition-transform hover:scale-110"
             aria-label="Facebook"
         >
             <a href="#" target="_blank" rel="noopener noreferrer">

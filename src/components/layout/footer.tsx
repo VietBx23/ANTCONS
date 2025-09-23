@@ -4,7 +4,7 @@ import { navLinks } from "@/lib/data";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { FacebookIcon } from "@/components/icons";
+import { FacebookIcon, ZaloIcon } from "@/components/icons";
 
 export function Footer() {
   const logoUrl = "https://static.wixstatic.com/media/9671d8_32bf14cba5e846c587e51a4df4e9e0c6~mv2.png";

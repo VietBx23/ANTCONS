@@ -87,7 +87,7 @@ export function Header() {
                       className={cn(
                         "block rounded-md px-3 py-2 text-base font-medium transition-colors hover:bg-secondary",
                         pathname === link.href
-                          ? "text-primary"
+                          ? "text-primary bg-secondary"
                           : "text-muted-foreground hover:text-primary"
                       )}
                     >
