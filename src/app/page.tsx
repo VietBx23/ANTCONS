@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/blueprint-1/1920/1080"
+        src="https://images.unsplash.com/photo-1621997994806-33a393c84a51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcmNoaXRlY3R1cmUlMjBibHVlcHJpbnR8ZW58MHx8fHwxNzU4NjE4NDAyfDA&ixlib=rb-4.1.0&q=80&w=1920"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/metal-structure/1920/1080"
+        src="https://images.unsplash.com/photo-1542856391-d1a58a4907a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8bWV0YWwlMjBzdHJ1Y3R1cmUlMjBjb25zdHJ1Y3Rpb258ZW58MHx8fHwxNzU4NjE4NDAyfDA&ixlib=rb-4.1.0&q=80&w=1920"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -369,9 +369,9 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/concrete-texture/1920/1080"
-        alt="background with concrete texture"
-        data-ai-hint="concrete texture"
+        src="https://images.unsplash.com/photo-1497215842964-222b430dc094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb25zdHJ1Y3Rpb24lMjBzaXRlJTIwdG9wJTIwdmlld3xlbnwwfHx8fDE3NTg2MTg0MDJ8MA&ixlib=rb-4.1.0&q=80&w=1920"
+        alt="background with construction site top view"
+        data-ai-hint="construction site top view"
       />
 
       <section>
@@ -429,9 +429,9 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/wood-texture/1920/1080"
-        alt="background with wood texture"
-        data-ai-hint="wood texture"
+        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXJ8ZW58MHx8fHwxNzU4NTk4MjA3fDA&ixlib=rb-4.1.0&q=80&w=1920"
+        alt="background with construction worker"
+        data-ai-hint="construction worker"
       />
 
       <section>
@@ -562,6 +562,7 @@ export default function HomePage() {
     
 
     
+
 
 
 
