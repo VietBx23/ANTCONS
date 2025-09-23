@@ -150,10 +150,9 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-1/1920/1080"
+        src="https://picsum.photos/seed/blueprint-1/1920/1080"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
-        className="opacity-[0.08]"
       />
       
       <section>
@@ -261,10 +260,9 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-2/1920/1080"
+        src="https://picsum.photos/seed/metal-structure/1920/1080"
         alt="background with metal structure"
         data-ai-hint="metal structure"
-        className="opacity-[0.08]"
       />
 
       <section>
@@ -371,10 +369,9 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-3/1920/1080"
+        src="https://picsum.photos/seed/concrete-texture/1920/1080"
         alt="background with concrete texture"
         data-ai-hint="concrete texture"
-        className="opacity-[0.08]"
       />
 
       <section>
@@ -432,10 +429,9 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax-4/1920/1080"
+        src="https://picsum.photos/seed/wood-texture/1920/1080"
         alt="background with wood texture"
         data-ai-hint="wood texture"
-        className="opacity-[0.08]"
       />
 
       <section>
@@ -566,6 +562,7 @@ export default function HomePage() {
     
 
     
+
 
 
 
