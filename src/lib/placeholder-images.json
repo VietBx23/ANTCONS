@@ -5,7 +5,7 @@
       "title": "Kiến Tạo Tương Lai,<br /><span class=\"text-primary\">Xây Dựng Đẳng Cấp</span>",
       "description": "Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự án, từ thiết kế đến thi công hoàn thiện.",
       "alt": "A wide shot of a modern building under construction against a clear sky, showcasing architectural progress.",
-      "imageUrl": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/222/FFF/png?text=CONG_TRINH_XAY_DUNG",
       "imageHint": "building construction"
     },
     {
@@ -13,7 +13,7 @@
       "title": "Uy Tín Làm Nên Thương Hiệu,<br /><span class=\"text-primary\">Chất Lượng Tạo Dựng Niềm Tin</span>",
       "description": "Chúng tôi cam kết mang đến những công trình vượt trội, bền vững với thời gian và đáp ứng mọi kỳ vọng của khách hàng.",
       "alt": "High-angle view of a team of architects and engineers working on a construction site.",
-      "imageUrl": "https://images.unsplash.com/photo-1511072042247-60c5e035a2ed?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/333/FFF/png?text=DOI_NGU_KIEN_TRUC_SU",
       "imageHint": "architects site"
     },
     {
@@ -21,218 +21,224 @@
       "title": "Biến Tầm Nhìn Thành Hiện Thực,<br /><span class=\"text-primary\">Kiến Tạo Không Gian Sống Mơ Ước</span>",
       "description": "Từ bản vẽ đến thực tế, Antcons đồng hành cùng bạn để tạo nên những không gian sống và làm việc đẳng cấp, tinh tế.",
       "alt": "A dramatic shot of a crane lifting materials on a skyscraper construction project at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1528642474498-1af0c17fd8c3?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/444/FFF/png?text=CAN_CAU_HOANG_HON",
       "imageHint": "crane sunset"
     },
     {
       "id": "project-residential-1",
       "alt": "Exterior of a luxurious modern house with a swimming pool.",
-      "imageUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=BIET_THU_HIEN_DAI",
       "imageHint": "luxury house"
     },
     {
       "id": "project-residential-2",
       "alt": "Minimalist living room with designer furniture in a neoclassical house.",
-      "imageUrl": "https://images.unsplash.com/photo-1604014237800-1c9102c219da?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=NOI_THAT_TAN_CO_DIEN",
       "imageHint": "neoclassical interior"
     },
     {
       "id": "project-office-1",
       "alt": "A modern corporate building with a glass facade reflecting the sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1516937998147-a2f616e1e87d?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=VAN_PHONG_HIEN_DAI",
       "imageHint": "corporate building"
     },
     {
       "id": "project-office-2",
       "alt": "An open-plan office with contemporary design and natural light.",
-      "imageUrl": "https://images.unsplash.com/photo-1573496773905-f5b17e76b254?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=VAN_PHONG_MO",
       "imageHint": "modern office"
     },
     {
       "id": "project-industrial-1",
       "alt": "A large, clean, and modern industrial warehouse exterior.",
-      "imageUrl": "https://images.unsplash.com/photo-1587145820137-a9dbc8c5b94f?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=NHA_XUONG_CONG_NGHIEP",
       "imageHint": "modern warehouse"
     },
     {
       "id": "project-industrial-2",
       "alt": "Automated production line in a high-tech factory.",
-      "imageUrl": "https://images.unsplash.com/photo-1664683372183-505d9c0490b2?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=DAY_CHUYEN_SAN_XUAT",
       "imageHint": "hightech factory"
     },
     {
       "id": "project-infra-1",
       "alt": "Interior of a grand, classic hotel lobby.",
-      "imageUrl": "https://images.unsplash.com/photo-1542314831-068cd1dbb5b9?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=KHACH_SAN_CO_DIEN",
       "imageHint": "classic hotel"
     },
     {
       "id": "project-infra-2",
       "alt": "A luxury hotel room with classic Indochine-style decor.",
-      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=PHONG_KHACH_SAN",
       "imageHint": "luxury hotel"
     },
     {
       "id": "testimonial-1",
       "alt": "A professionally dressed man smiling.",
-      "imageUrl": "https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=100",
+      "imageUrl": "https://placehold.co/100x100/ddd/000/png?text=Client_1",
       "imageHint": "professional man"
     },
     {
       "id": "testimonial-2",
       "alt": "A confident businesswoman in a modern office.",
-      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=100",
+      "imageUrl": "https://placehold.co/100x100/ddd/000/png?text=Client_2",
       "imageHint": "business woman"
     },
     {
       "id": "testimonial-3",
       "alt": "A smiling senior executive.",
-      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=100",
+      "imageUrl": "https://placehold.co/100x100/ddd/000/png?text=Client_3",
       "imageHint": "senior executive"
     },
     {
       "id": "partner-vingroup",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1529612700005-e35377bf1415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTg1ODMxOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://placehold.co/150x70/eee/000/png?text=VINGROUP",
       "imageHint": "company logo"
     },
     {
       "id": "partner-novaland",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxicmFuZCUyMGxvZ298ZW58MHx8fHwxNzU4NTg5ODM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://placehold.co/150x70/eee/000/png?text=NOVALAND",
       "imageHint": "brand logo"
     },
     {
       "id": "partner-sungroup",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1661348027215-08382c6628ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NTg1ODQ2OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://placehold.co/150x70/eee/000/png?text=SUNGROUP",
       "imageHint": "tech logo"
     },
     {
       "id": "partner-other1",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1693801873650-b1091c25abbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTg1OTMyNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://placehold.co/150x70/eee/000/png?text=PARTNER_A",
       "imageHint": "finance logo"
     },
     {
       "id": "partner-other2",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1707074968118-6b373c919038?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnbG9iYWwlMjBsb2dvfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://placehold.co/150x70/eee/000/png?text=PARTNER_B",
       "imageHint": "global logo"
     },
     {
       "id": "team-1",
       "alt": "Portrait of a confident male leader in a modern office.",
-      "imageUrl": "https://images.unsplash.com/photo-1627161683077-e3478248b193?q=80&w=400",
+      "imageUrl": "https://placehold.co/400x400/ddd/000/png?text=TONG_GIAM_DOC",
       "imageHint": "professional man"
     },
     {
       "id": "team-2",
       "alt": "Portrait of a creative female architect smiling warmly.",
-      "imageUrl": "https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?q=80&w=400",
+      "imageUrl": "https://placehold.co/400x400/ddd/000/png?text=KTS_TRUONG",
       "imageHint": "female architect"
     },
     {
       "id": "team-3",
       "alt": "Portrait of a male project manager wearing a hard hat on a construction site.",
-      "imageUrl": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=400",
+      "imageUrl": "https://placehold.co/400x400/ddd/000/png?text=GIAM_DOC_DU_AN",
       "imageHint": "engineer portrait"
     },
     {
       "id": "team-4",
       "alt": "Portrait of a professional female engineer in an office setting.",
-      "imageUrl": "https://images.unsplash.com/photo-1645830182434-319131349f5c?q=80&w=400",
+      "imageUrl": "https://placehold.co/400x400/ddd/000/png?text=TRUONG_PHONG_KT",
       "imageHint": "professional woman"
     },
     {
       "id": "service-design",
       "alt": "A detailed architectural model on a desk.",
-      "imageUrl": "https://images.unsplash.com/photo-1542221834-4286263082f4?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/666/FFF/png?text=THIET_KE_KIEN_TRUC",
       "imageHint": "architectural model"
     },
     {
       "id": "service-construction",
       "alt": "A high-rise building under construction against a blue sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1534398079543-a5a6b8504f44?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/666/FFF/png?text=THI_CONG_XAY_DUNG",
       "imageHint": "building construction"
     },
     {
       "id": "service-interior",
       "alt": "A beautifully designed modern living room interior.",
-      "imageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/666/FFF/png?text=NOI_THAT_HOAN_THIEN",
       "imageHint": "modern interior"
     },
     {
       "id": "service-consulting",
       "alt": "Two engineers in hard hats reviewing blueprints on-site.",
-      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/666/FFF/png?text=TU_VAN_GIAM_SAT",
       "imageHint": "engineers blueprints"
     },
     {
       "id": "service-management",
       "alt": "A group of professionals in a bright, modern meeting room discussing over blueprints.",
-      "imageUrl": "https://images.unsplash.com/photo-1600880292210-44e26a7cf75b?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/666/FFF/png?text=QUAN_LY_DU_AN",
       "imageHint": "business meeting"
     },
     {
       "id": "service-renovation",
       "alt": "A stylishly renovated kitchen with new appliances.",
-      "imageUrl": "https://images.unsplash.com/photo-1556912173-3e42dd3b9e4a?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/666/FFF/png?text=SUA_CHUA_CAI_TAO",
       "imageHint": "kitchen renovation"
     },
     {
       "id": "news-1",
       "alt": "An innovative building with a sustainable green roof.",
-      "imageUrl": "https://images.unsplash.com/photo-1594744801642-4a62a637a731?q=80&w=400",
+      "imageUrl": "https://placehold.co/400x250/777/FFF/png?text=XAY_DUNG_BEN_VUNG",
       "imageHint": "green architecture"
     },
     {
       "id": "news-2",
       "alt": "A close-up of a 3D printer creating an architectural model.",
-      "imageUrl": "https://images.unsplash.com/photo-1629904324838-6f68c35b3f7f?q=80&w=400",
+      "imageUrl": "https://placehold.co/400x250/777/FFF/png?text=IN_3D_XAY_DUNG",
       "imageHint": "3d printing"
     },
     {
       "id": "news-3",
       "alt": "A firm handshake in front of construction blueprints.",
-      "imageUrl": "https://images.unsplash.com/photo-1520607162513-77705cde5e0f?q=80&w=400",
+      "imageUrl": "https://placehold.co/400x250/777/FFF/png?text=CHON_NHA_THAU",
       "imageHint": "business handshake"
     },
     {
       "id": "about-story",
       "alt": "A diverse team of professionals collaborating around a table with blueprints.",
-      "imageUrl": "https://images.unsplash.com/photo-1531973576160-7125cd663d86?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/222/FFF/png?text=GIOI_THIEU",
       "imageHint": "team collaboration"
     },
     {
       "id": "about-main",
       "alt": "A group of architects and engineers discussing blueprints in a modern office.",
-      "imageUrl": "https://images.unsplash.com/photo-1516556814674-0e084a834d84?q=80&w=800",
+      "imageUrl": "https://placehold.co/800x600/555/FFF/png?text=HOP_KIEN_TRUC_SU",
       "imageHint": "architect meeting"
     },
     {
       "id": "blueprint-bg",
       "alt": "Construction background with tools and helmet.",
-      "imageUrl": "https://images.unsplash.com/photo-1581092916376-2200373c2617?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/222/FFF/png?text=TIN_TUC",
       "imageHint": "construction tools"
     },
     {
       "id": "concrete-bg",
       "alt": "High-rise building construction in a city.",
-      "imageUrl": "https://images.unsplash.com/photo-1490191834227-c2fab21044e1?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/222/FFF/png?text=DICH_VU",
       "imageHint": "city construction"
     },
     {
       "id": "metal-bg",
       "alt": "A hoisting crane working at a construction site.",
-      "imageUrl": "https://images.unsplash.com/photo-1574364889633-a3b30c5a2788?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/222/FFF/png?text=DU_AN",
       "imageHint": "crane construction"
     },
     {
       "id": "wood-bg",
       "alt": "Construction worker on a building site.",
-      "imageUrl": "https://images.unsplash.com/photo-1583342393459-241f8257c2c3?q=80&w=1920",
+      "imageUrl": "https://placehold.co/1920x1080/222/FFF/png?text=LIEN_HE",
       "imageHint": "construction worker"
+    },
+    {
+      "id": "clients-hero",
+      "alt": "Business handshake.",
+      "imageUrl": "https://placehold.co/1920x1080/222/FFF/png?text=KHACH_HANG_DOI_TAC",
+      "imageHint": "business handshake"
     }
   ]
 }
