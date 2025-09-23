@@ -163,78 +163,78 @@ export const projects = [
     slug: "biet-thu-hien-dai-quan-2",
     category: "Nhà ở & biệt thự",
     imageId: "project-residential-1",
-    description: "Một kiệt tác kiến trúc tọa lạc tại khu vực Thảo Điền, dự án này là sự kết hợp hoàn hảo giữa phong cách hiện đại và không gian sống gần gũi thiên nhiên. Antcons đã đảm nhận vai trò tổng thầu trọn gói, từ thiết kế kiến trúc, thi công xây dựng đến hoàn thiện nội thất. Thách thức lớn nhất là tạo ra một không gian mở, sang trọng nhưng vẫn đảm bảo sự riêng tư và ấm cúng. Chúng tôi đã sử dụng các vật liệu cao cấp như đá marble Ý, gỗ óc chó và kính Low-E khổ lớn. Điểm nhấn của công trình là hồ bơi vô cực trên tầng thượng với tầm nhìn panorama và hệ thống nhà thông minh (smarthome) điều khiển toàn bộ các tiện ích, mang lại một trải nghiệm sống tiện nghi và đẳng cấp vượt trội.",
+    description: "Dự án là một biệt thự sang trọng tọa lạc tại khu vực Thảo Điền, Quận 2, được thiết kế theo phong cách hiện đại với không gian mở, tối đa hóa ánh sáng tự nhiên và tầm nhìn ra khu vườn xanh mát. Yêu cầu của chủ đầu tư là một không gian sống vừa đẳng cấp, tinh tế, vừa ấm cúng và gần gũi với thiên nhiên. Antcons đã đảm nhận vai trò tổng thầu từ khâu thiết kế kiến trúc, thi công xây dựng đến hoàn thiện nội thất. Giải pháp của chúng tôi tập trung vào việc sử dụng vật liệu cao cấp như đá marble, gỗ tự nhiên và kính khổ lớn. Điểm nhấn của công trình là hồ bơi vô cực trên tầng thượng và hệ thống smart home điều khiển toàn bộ ngôi nhà, mang lại một trải nghiệm sống tiện nghi và thời thượng. Thách thức lớn nhất của dự án là việc xử lý kết cấu để tạo ra các không gian lớn không cột, và tích hợp hệ thống M&E phức tạp vào trong một kiến trúc tối giản. Chúng tôi đã sử dụng công nghệ BIM để mô phỏng và giải quyết các xung đột ngay từ giai đoạn thiết kế, đảm bảo quá trình thi công diễn ra suôn sẻ, chính xác. Kết quả là một công trình kiến trúc không chỉ đẹp về mặt thẩm mỹ mà còn hoàn hảo về công năng, phản ánh đúng phong cách sống của gia chủ và khẳng định năng lực của Antcons.",
     info: {
       area: "450 m²",
       duration: "12 tháng",
       location: "Quận 2, TP.HCM",
     },
-    images: ["project-residential-1", "service-interior", "hero-slide-3", "service-design"]
+    images: ["project-residential-1", "service-interior", "hero-slide-3", "service-design", "project-residential-2"]
   },
   {
     title: "Tòa nhà Văn phòng The Peak",
     slug: "toa-nha-van-phong-the-peak",
     category: "Cao ốc văn phòng",
     imageId: "project-office-1",
-    description: "The Peak là một tòa nhà văn phòng hạng A, một biểu tượng kiến trúc mới tại trung tâm tài chính Quận 1. Yêu cầu của chủ đầu tư là một công trình bền vững, tiết kiệm năng lượng và tối ưu hóa không gian làm việc. Antcons đã áp dụng các giải pháp kỹ thuật tiên tiến nhất như mặt dựng kính Double Glazing cản nhiệt, hệ thống điều hòa trung tâm VRV hiệu suất cao và hệ thống quản lý tòa nhà thông minh (BMS) toàn diện. Kiến trúc của The Peak gây ấn tượng mạnh với các đường nét mạnh mẽ, dứt khoát và không gian sảnh lobby thông tầng sang trọng. Dự án này không chỉ là một nơi làm việc lý tưởng mà còn là minh chứng cho năng lực của Antcons trong việc triển khai các công trình quy mô lớn, đòi hỏi kỹ thuật phức tạp và tiêu chuẩn chất lượng quốc tế.",
+    description: "Tọa lạc tại vị trí đắc địa ở trung tâm tài chính Quận 1, The Peak là một tòa nhà văn phòng hạng A được thiết kế để trở thành biểu tượng kiến trúc mới của thành phố. Chủ đầu tư đặt ra yêu cầu cao về một công trình không chỉ sang trọng mà còn phải đạt các tiêu chuẩn về xây dựng xanh, bền vững và tiết kiệm năng lượng. Antcons đã tiếp cận dự án với vai trò tổng thầu, áp dụng các giải pháp kỹ thuật tiên tiến nhất. Hệ thống mặt dựng kính Double Glazing cản nhiệt, chống ồn được lựa chọn để tối ưu hóa việc sử dụng năng lượng cho điều hòa không khí. Bên trong, hệ thống điều hòa trung tâm VRV hiệu suất cao và hệ thống quản lý tòa nhà thông minh (BMS) toàn diện được tích hợp, cho phép kiểm soát và tối ưu hóa mọi hoạt động của tòa nhà từ ánh sáng, an ninh đến tiêu thụ điện năng. Kiến trúc của The Peak gây ấn tượng mạnh với các đường nét mạnh mẽ, dứt khoát và không gian sảnh lobby thông tầng hoành tráng, tạo cảm giác choáng ngợp và đẳng cấp. Dự án này không chỉ là một nơi làm việc lý tưởng mà còn là minh chứng cho năng lực của Antcons trong việc triển khai các công trình quy mô lớn, đòi hỏi kỹ thuật phức tạp và tiêu chuẩn chất lượng quốc tế.",
     info: {
       area: "12,000 m²",
       duration: "24 tháng",
       location: "Quận 1, TP.HCM",
     },
-    images: ["project-office-1", "project-office-2", "hero-slide-2", "service-management"]
+    images: ["project-office-1", "project-office-2", "hero-slide-2", "service-management", "about-main"]
   },
   {
     title: "Nhà máy Chế biến Starlight",
     slug: "nha-may-che-bien-starlight",
     category: "Công trình công nghiệp",
     imageId: "project-industrial-1",
-    description: "Dự án nhà xưởng sản xuất công nghệ cao này đòi hỏi những tiêu chuẩn cực kỳ khắt khe về phòng sạch, an toàn, vệ sinh và môi trường theo chuẩn GMP và HACCP. Antcons đã tư vấn và áp dụng giải pháp xây dựng nhà thép tiền chế kết hợp sàn bê tông siêu phẳng, phủ epoxy chống tĩnh điện và kháng khuẩn. Toàn bộ hệ thống PCCC tự động, hệ thống xử lý khí và nước thải hiện đại được lắp đặt để đảm bảo an toàn tuyệt đối và tuân thủ các quy định về môi trường. Công trình đã được bàn giao vượt tiến độ 2 tuần, giúp chủ đầu tư nhanh chóng đưa dây chuyền sản xuất vào hoạt động, thể hiện sự chuyên nghiệp và hiệu quả của Antcons trong lĩnh vực xây dựng công nghiệp.",
+    description: "Đây là dự án xây dựng một nhà máy sản xuất và chế biến thực phẩm công nghệ cao, đòi hỏi những tiêu chuẩn cực kỳ khắt khe về phòng sạch (cleanroom), an toàn, vệ sinh và môi trường theo các chuẩn quốc tế như GMP và HACCP. Antcons đã tham gia từ giai đoạn tư vấn ban đầu, đề xuất giải pháp xây dựng nhà thép tiền chế để tối ưu hóa tiến độ và chi phí. Phần sàn nhà xưởng được thi công bằng bê tông siêu phẳng, sau đó phủ lớp epoxy chống tĩnh điện và kháng khuẩn để đáp ứng yêu cầu vệ sinh an toàn thực phẩm. Toàn bộ hệ thống PCCC tự động, hệ thống xử lý khí và nước thải tuần hoàn hiện đại được chúng tôi thiết kế và lắp đặt, đảm bảo an toàn tuyệt đối cho sản xuất và tuân thủ các quy định nghiêm ngặt về bảo vệ môi trường. Bằng kinh nghiệm và quy trình quản lý chuyên nghiệp, Antcons đã bàn giao công trình vượt tiến độ 2 tuần, giúp chủ đầu tư nhanh chóng đưa dây chuyền sản xuất vào hoạt động, qua đó thể hiện sự chuyên nghiệp và hiệu quả vượt trội của chúng tôi trong lĩnh vực xây dựng công nghiệp.",
     info: {
       area: "30,000 m²",
       duration: "18 tháng",
       location: "KCN Sóng Thần, Bình Dương",
     },
-    images: ["project-industrial-1", "project-industrial-2", "service-construction", "about-story"]
+    images: ["project-industrial-1", "project-industrial-2", "service-construction", "about-story", "hero-slide-1"]
   },
   {
     title: "Nhà phố Tân Cổ điển",
     slug: "nha-pho-tan-co-dien",
     category: "Nhà ở & biệt thự",
     imageId: "project-residential-2",
-    description: "Công trình là sự giao thoa tinh tế giữa vẻ đẹp lãng mạn, sang trọng của kiến trúc cổ điển châu Âu và sự tiện nghi của lối sống hiện đại. Đội ngũ kiến trúc sư và kỹ sư của Antcons đã nghiên cứu kỹ lưỡng để tạo ra một không gian sống quyền quý nhưng vẫn ấm cúng. Các chi tiết phào chỉ, hoa văn được chế tác thủ công tinh xảo bởi những người thợ lành nghề. Nội thất được lựa chọn kỹ lưỡng từ các thương hiệu cao cấp của Ý, đồng bộ với phong cách kiến trúc. Mặc dù mang dáng vẻ cổ điển, ngôi nhà vẫn được trang bị đầy đủ các thiết bị thông minh và giải pháp không gian tối ưu, đáp ứng hoàn hảo nhu cầu của một gia đình hiện đại, thành đạt.",
+    description: "Công trình này là sự giao thoa tinh tế giữa vẻ đẹp lãng mạn, sang trọng của kiến trúc cổ điển châu Âu và sự tiện nghi của lối sống hiện đại. Gia chủ là người yêu thích nghệ thuật và mong muốn một không gian sống quyền quý nhưng vẫn ấm cúng, thể hiện được cá tính của mình. Đội ngũ kiến trúc sư và kỹ sư của Antcons đã nghiên cứu kỹ lưỡng để tạo ra một bản thiết kế hoàn hảo. Các chi tiết phào chỉ, hoa văn trên tường và trần nhà được chế tác thủ công một cách tinh xảo bởi những người thợ lành nghề nhất. Phần nội thất được chúng tôi tư vấn và lựa chọn kỹ lưỡng từ các thương hiệu cao cấp của Ý, đảm bảo sự đồng bộ tuyệt đối với phong cách kiến trúc chung. Mặc dù mang dáng vẻ cổ điển, ngôi nhà vẫn được trang bị đầy đủ các thiết bị thông minh và các giải pháp không gian tối ưu như giếng trời, ban công rộng, đáp ứng hoàn hảo nhu cầu của một gia đình hiện đại, thành đạt.",
     info: {
       area: "300 m²",
       duration: "8 tháng",
       location: "Quận 7, TP.HCM",
     },
-    images: ["project-residential-2", "service-design", "hero-slide-1", "service-interior"]
+    images: ["project-residential-2", "service-design", "hero-slide-1", "service-interior", "project-residential-1"]
   },
   {
     title: "Cải tạo Khách sạn Majestic",
     slug: "cai-tao-khach-san-majestic",
     category: "Hạ tầng & công cộng",
     imageId: "project-infra-1",
-    description: "Đây là một dự án đầy thử thách và tự hào của Antcons. Công việc đòi hỏi vừa phải làm mới không gian, nâng cấp toàn bộ hệ thống kỹ thuật để đáp ứng tiêu chuẩn 5 sao hiện đại, vừa phải bảo tồn trọn vẹn giá trị lịch sử và nét đẹp kiến trúc Đông Dương của một khách sạn di sản. Antcons đã tiến hành khảo sát 3D laser scanning, lên phương án cải tạo chi tiết, phục chế các chi tiết kiến trúc cổ, đồng thời hiện đại hóa hệ thống M&E (cơ điện), PCCC và các tiện ích trong phòng. Kết quả là một khách sạn Majestic vừa mang hơi thở thời đại, vừa giữ được linh hồn và vẻ đẹp vượt thời gian, tiếp tục là một biểu tượng của thành phố.",
+    description: "Đây là một dự án đầy thử thách và cũng là niềm tự hào lớn của Antcons. Việc cải tạo một khách sạn di sản như Majestic đòi hỏi sự cân bằng tinh tế giữa hai yếu tố: vừa phải làm mới không gian, nâng cấp toàn bộ hệ thống kỹ thuật để đáp ứng tiêu chuẩn 5 sao hiện đại, vừa phải bảo tồn và phục chế trọn vẹn những giá trị lịch sử và nét đẹp kiến trúc Đông Dương vốn có. Chúng tôi đã ứng dụng công nghệ 3D laser scanning để quét và lập mô hình hiện trạng một cách chính xác tuyệt đối, từ đó lên phương án cải tạo chi tiết. Quá trình thi công là một công việc tỉ mỉ, nơi các chi tiết kiến trúc cổ như sàn gạch mosaic, lan can sắt nghệ thuật, và cửa gỗ được phục chế thủ công. Song song đó, toàn bộ hệ thống M&E (cơ điện), PCCC, và các tiện ích trong phòng được hiện đại hóa ngầm. Kết quả là một khách sạn Majestic vừa mang hơi thở thời đại, vừa giữ được linh hồn và vẻ đẹp vượt thời gian, tiếp tục là một biểu tượng của thành phố.",
     info: {
         area: "5,000 m²",
         duration: "10 tháng",
         location: "Quận 1, TP.HCM",
     },
-    images: ["project-infra-1", "project-infra-2", "about-main", "news-1"]
+    images: ["project-infra-1", "project-infra-2", "about-main", "news-1", "hero-slide-2"]
   },
   {
       title: "Khu phức hợp The Sun",
       slug: "khu-phuc-hop-the-sun",
       category: "Cao ốc văn phòng",
       imageId: "project-office-2",
-      description: "The Sun là một tổ hợp đa chức năng bao gồm trung tâm thương mại, văn phòng cho thuê và căn hộ cao cấp, được xem là một biểu tượng mới của thành phố Đà Nẵng năng động. Antcons, với vai trò tổng thầu, đã đối mặt với thách thức về quy mô, tiến độ và yêu cầu kỹ thuật phức tạp của một dự án phức hợp cao tầng. Chúng tôi đã triển khai các phương pháp quản lý dự án hiện đại, áp dụng công nghệ BIM để tối ưu hóa thiết kế và thi công, đảm bảo sự phối hợp nhịp nhàng giữa các hạng mục. Công trình hoàn thành đúng tiến độ, trở thành một điểm nhấn đô thị và góp phần vào sự phát triển của thành phố biển xinh đẹp.",
+      description: "The Sun là một tổ hợp đa chức năng bao gồm trung tâm thương mại, văn phòng cho thuê và căn hộ cao cấp, được kỳ vọng sẽ trở thành một biểu tượng mới của thành phố Đà Nẵng năng động. Antcons, với vai trò tổng thầu, đã đối mặt với thách thức về quy mô, tiến độ và yêu cầu kỹ thuật phức tạp của một dự án phức hợp cao tầng. Chúng tôi đã triển khai các phương pháp quản lý dự án hiện đại, áp dụng công nghệ BIM (Building Information Modeling) trong suốt vòng đời dự án, từ thiết kế ý tưởng, quản lý thi công đến vận hành. Việc này giúp tối ưu hóa thiết kế, phát hiện và xử lý sớm các xung đột, đảm bảo sự phối hợp nhịp nhàng giữa hàng chục nhà thầu phụ. Công trình hoàn thành đúng tiến độ cam kết, trở thành một điểm nhấn đô thị ấn tượng và góp phần vào sự phát triển của thành phố biển xinh đẹp, khẳng định vị thế của Antcons trong các dự án quy mô lớn.",
       info: {
           area: "25,000 m²",
           duration: "36 tháng",
           location: "Đà Nẵng",
       },
-      images: ["project-office-2", "project-office-1", "service-management", "news-2"]
+      images: ["project-office-2", "project-office-1", "service-management", "news-2", "project-infra-2"]
   }
 ];
 
@@ -411,3 +411,5 @@ export const commitments = [
     description: "Sẵn sàng hỗ trợ, tư vấn mọi vấn đề liên quan đến công trình ngay cả sau khi đã hết thời gian bảo hành.",
   },
 ];
+
+    
