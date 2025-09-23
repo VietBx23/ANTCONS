@@ -53,11 +53,11 @@ export default function ProjectsPage() {
   return (
     <div className="bg-background">
       <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
-        <div className="absolute inset-0 bg-black/60 z-10" />
+        <div className="absolute inset-0 bg-black/50 z-10" />
         <Image
           src={heroImage?.imageUrl || "https://picsum.photos/seed/projects-hero/1920/1080"}
-          alt="Crane at a construction site"
-          data-ai-hint="crane construction"
+          alt={heroImage?.alt || "Crane at a construction site"}
+          data-ai-hint={heroImage?.imageHint || "crane construction"}
           fill
           className="object-cover"
           priority
@@ -123,7 +123,7 @@ export default function ProjectsPage() {
               {paginatedProjects.map((project) => {
                  const projectImage = placeholderImages.find(
                     (img) => img.id === project.imageId
-                  ) || { imageUrl: project.imageId };
+                  );
 
                  return (
                 <motion.div
@@ -139,9 +139,9 @@ export default function ProjectsPage() {
                         <CardContent className="p-0 flex-grow flex flex-col">
                           <div className="relative aspect-video">
                             <Image
-                              src={projectImage.imageUrl}
+                              src={projectImage?.imageUrl || "https://picsum.photos/seed/project-default/800/600"}
                               alt={project.title}
-                              data-ai-hint={project.title.toLowerCase().split(' ').slice(0, 2).join(' ')}
+                              data-ai-hint={projectImage?.imageHint}
                               fill
                               className="object-cover transition-transform duration-300 group-hover:scale-105"
                             />
@@ -218,3 +218,5 @@ export default function ProjectsPage() {
     </div>
   );
 }
+
+    

@@ -18,11 +18,11 @@ export default function NewsPage() {
   return (
     <div className="bg-background">
       <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
-        <div className="absolute inset-0 bg-black/60 z-10" />
+        <div className="absolute inset-0 bg-black/50 z-10" />
         <Image
           src={heroImage?.imageUrl || "https://picsum.photos/seed/news-hero/1920/1080"}
-          alt="Construction tools"
-          data-ai-hint="construction tools"
+          alt={heroImage?.alt || "Construction tools"}
+          data-ai-hint={heroImage?.imageHint || "construction tools"}
           fill
           className="object-cover"
           priority
@@ -130,3 +130,5 @@ export default function NewsPage() {
     </div>
   );
 }
+
+    

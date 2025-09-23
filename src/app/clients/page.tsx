@@ -24,11 +24,11 @@ export default function ClientsPage() {
   return (
     <div className="bg-background">
        <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
-        <div className="absolute inset-0 bg-black/60 z-10" />
+        <div className="absolute inset-0 bg-black/50 z-10" />
         <Image
           src={heroImage?.imageUrl || "https://picsum.photos/seed/clients-hero/1920/1080"}
-          alt="Business handshake"
-          data-ai-hint="business handshake"
+          alt={heroImage?.alt || "Business handshake"}
+          data-ai-hint={heroImage?.imageHint || "business handshake"}
           fill
           className="object-cover"
           priority
@@ -236,3 +236,5 @@ export default function ClientsPage() {
     </div>
   );
 }
+
+    

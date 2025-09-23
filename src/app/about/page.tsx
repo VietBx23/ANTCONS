@@ -25,11 +25,11 @@ export default function AboutPage() {
   return (
     <div className="bg-background">
       <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
-        <div className="absolute inset-0 bg-black/60 z-10" />
+        <div className="absolute inset-0 bg-black/50 z-10" />
         <Image
           src={heroImage?.imageUrl || "https://picsum.photos/seed/about-hero/1920/1080"}
-          alt="Antcons Team"
-          data-ai-hint="team collaboration"
+          alt={heroImage?.alt || "Antcons Team"}
+          data-ai-hint={heroImage?.imageHint || "team collaboration"}
           fill
           className="object-cover"
           priority
@@ -99,7 +99,7 @@ export default function AboutPage() {
               <Image
                 src={aboutMainImage?.imageUrl || "https://picsum.photos/seed/about-main/600/800"}
                 alt={aboutMainImage?.alt || "Antcons Team Meeting"}
-                data-ai-hint={aboutMainImage?.imageHint}
+                data-ai-hint={aboutMainImage?.imageHint || "architect meeting"}
                 fill
                 className="rounded-xl object-cover shadow-lg"
               />
@@ -253,3 +253,5 @@ export default function AboutPage() {
     </div>
   );
 }
+
+    
