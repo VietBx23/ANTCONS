@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1495333554443-cce428a7b01b?q=80&w=1920"
+        src="https://placehold.co/1920x1080/222/FFF/png?text=BAN_VE_KIEN_TRUC"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -188,7 +188,7 @@ export default function HomePage() {
             </MotionDiv>
             <MotionDiv variants={variants} className="relative h-[400px] w-full lg:h-[500px]">
               <Image
-                src={aboutImage?.imageUrl || "https://picsum.photos/seed/about-main/800/600"}
+                src={aboutImage?.imageUrl || "https://placehold.co/800x600/555/FFF/png?text=HOP_KIEN_TRUC_SU"}
                 alt={aboutImage?.alt || "Antcons Team Meeting"}
                 data-ai-hint={aboutImage?.imageHint}
                 fill
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1504917595217-d4dc5b4720ae?q=80&w=1920"
+        src="https://placehold.co/1920x1080/333/FFF/png?text=KET_CAU_THEP"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -320,7 +320,7 @@ export default function HomePage() {
                                 <Image
                                   src={
                                     projectImage?.imageUrl ||
-                                    "https://picsum.photos/seed/project/400/300"
+                                    "https://placehold.co/400x300/555/FFF/png?text=DU_AN_TIEU_BIEU"
                                   }
                                   alt={project.title}
                                   data-ai-hint={projectImage?.imageHint}
@@ -369,7 +369,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1519995451813-39e21b0ba48a?q=80&w=1920"
+        src="https://placehold.co/1920x1080/444/FFF/png?text=CONG_TRUONG_TREN_CAO"
         alt="background with construction site top view"
         data-ai-hint="construction site top view"
       />
@@ -429,7 +429,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1590423409627-c1d5b35319da?q=80&w=1920"
+        src="https://placehold.co/1920x1080/555/FFF/png?text=CONG_NHAN_XAY_DUNG"
         alt="background with construction worker"
         data-ai-hint="construction worker"
       />
@@ -493,7 +493,7 @@ export default function HomePage() {
                             <div className="relative h-14 w-14 rounded-full overflow-hidden border-2 border-primary">
                                <Image
                                 src={
-                                  testimonialImage?.imageUrl || "https://picsum.photos/seed/person/100/100"
+                                  testimonialImage?.imageUrl || "https://placehold.co/100x100/ddd/000/png?text=Client"
                                 }
                                 alt={testimonial.name}
                                 data-ai-hint={testimonialImage?.imageHint}
@@ -559,6 +559,8 @@ export default function HomePage() {
     </div>
   );
 }
+    
+
     
 
     
