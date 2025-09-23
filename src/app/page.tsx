@@ -48,6 +48,8 @@ const heroSlides = placeholderImages.filter(img => img.id.startsWith("hero-slide
 
 export default function HomePage() {
    const autoplayPlugin = useRef(Autoplay({ delay: 5000, stopOnInteraction: true }));
+   const aboutImage = placeholderImages.find(img => img.id === 'about-main');
+
   return (
     <div className="flex flex-col min-h-[100dvh] bg-background overflow-x-hidden">
       <section className="relative w-full h-[calc(100vh-80px)] text-center group py-0">
@@ -118,7 +120,7 @@ export default function HomePage() {
         </Carousel>
       </section>
 
-      <section className="pt-32">
+      <section>
         <div className="container px-4 md:px-6">
           <MotionDiv
             initial="hidden"
@@ -148,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://wallpapers.com/images/hd/construction-background-03659pnre0vs29gf.jpg"
+        src="https://picsum.photos/seed/parallax-1/1920/1080"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
         className="opacity-[0.08]"
@@ -187,9 +189,9 @@ export default function HomePage() {
             </MotionDiv>
             <MotionDiv variants={variants} className="relative h-[400px] w-full lg:h-[500px]">
               <Image
-                src="https://picsum.photos/seed/about-main/600/800"
-                alt="Antcons Team Meeting"
-                data-ai-hint="team meeting"
+                src={aboutImage?.imageUrl || "https://picsum.photos/seed/about-main/600/800"}
+                alt={aboutImage?.alt || "Antcons Team Meeting"}
+                data-ai-hint={aboutImage?.imageHint}
                 fill
                 className="rounded-xl object-cover shadow-lg"
               />
@@ -259,7 +261,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://png.pngtree.com/thumb_back/fh260/background/20240726/pngtree-the-hoisting-crane-working-begins-building-construction-site-image_15927094.jpg"
+        src="https://picsum.photos/seed/parallax-2/1920/1080"
         alt="background with metal structure"
         data-ai-hint="metal structure"
         className="opacity-[0.08]"
@@ -369,7 +371,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.wallpaperscraft.com/image/single/building_construction_city_849772_3840x2160.jpg"
+        src="https://picsum.photos/seed/parallax-3/1920/1080"
         alt="background with concrete texture"
         data-ai-hint="concrete texture"
         className="opacity-[0.08]"
@@ -430,7 +432,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://t4.ftcdn.net/jpg/03/00/13/51/360_F_300135186_OLvr4cgD5uiiidmPKXh5dtn2we2oWDbl.jpg"
+        src="https://picsum.photos/seed/parallax-4/1920/1080"
         alt="background with wood texture"
         data-ai-hint="wood texture"
         className="opacity-[0.08]"
@@ -564,6 +566,7 @@ export default function HomePage() {
     
 
     
+
 
 
 
