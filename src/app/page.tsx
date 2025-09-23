@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=1920"
+        src="https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y29udHJ1Y3Rpb258ZW58MHx8MHx8fDA%3D"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1428790067323-e5e3d753b754?q=80&w=1920"
+        src="https://plus.unsplash.com/premium_photo-1681691912442-68c4179c530c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29udHJ1Y3Rpb258ZW58MHx8MHx8fDA%3D"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -369,7 +369,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1444493393264-a035251f284d?q=80&w=1920"
+        src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGNvbnRydWN0aW9ufGVufDB8fDB8fHww"
         alt="background with construction site top view"
         data-ai-hint="construction site top view"
       />
@@ -429,7 +429,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1524232388836-150742a37343?q=80&w=1920"
+        src="https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y29udHJ1Y3Rpb258ZW58MHx8MHx8fDA%3D"
         alt="background with construction worker"
         data-ai-hint="construction worker"
       />
@@ -559,7 +559,4 @@ export default function HomePage() {
     </div>
   );
 }
-    
-
-    
     
