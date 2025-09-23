@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax1/1920/1080"
+        src="https://images.unsplash.com/photo-1542382156909-9ae37b3f2f0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcmNoaXRlY3R1cmFsJTIwYmx1ZXByaW50fGVufDB8fHx8MTc1ODU4Mzg5M3ww&ixlib=rb-4.1.0&q=80&w=1080"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax2/1920/1080"
+        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb25zdHJ1Y3Rpb24lMjBzaXRlfGVufDB8fHx8MTc1ODU4NDY5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -369,7 +369,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax3/1920/1080"
+        src="https://images.unsplash.com/photo-1511288561582-11429e612812?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb25zdHJ1Y3Rpb24lMjBzaXRlJTIwdG9wJTIwdmlld3xlbnwwfHx8fDE3NTg2MDgwNzF8MA&ixlib=rb-4.1.0&q=80&w=1080"
         alt="background with construction site top view"
         data-ai-hint="construction site top view"
       />
@@ -429,7 +429,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://picsum.photos/seed/parallax4/1920/1080"
+        src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXJ8ZW58MHx8fHwxNzU4NTk4MjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
         alt="background with construction worker"
         data-ai-hint="construction worker"
       />
@@ -564,3 +564,4 @@ export default function HomePage() {
     
 
     
+
