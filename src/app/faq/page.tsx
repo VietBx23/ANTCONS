@@ -16,26 +16,13 @@ import { ParallaxBackground } from "@/components/parallax-background";
 const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function FAQPage() {
-  const heroImage = placeholderImages.find((img) => img.id === "faq-hero");
   const separatorImage = placeholderImages.find((img) => img.id === 'about-story');
 
   return (
     <div className="bg-background">
-      <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
-        <div className="absolute inset-0 bg-black/50 z-10" />
-        <Image
-          src={
-            heroImage?.imageUrl ||
-            "https://picsum.photos/seed/faq-hero/1920/1080"
-          }
-          alt={heroImage?.alt || "Question marks"}
-          data-ai-hint={heroImage?.imageHint || "question marks"}
-          fill
-          className="object-cover"
-          priority
-        />
-        <div className="container relative z-20 px-4 md:px-6">
-          <MotionDiv
+       <section className="bg-secondary">
+        <div className="container px-4 md:px-6 py-16 text-center">
+           <MotionDiv 
             initial="hidden"
             animate="visible"
             transition={{ staggerChildren: 0.2 }}
@@ -47,7 +34,7 @@ export default function FAQPage() {
               </h1>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <p className="mx-auto max-w-[700px] text-white/90 md:text-xl">
+              <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
                 Giải đáp những thắc mắc phổ biến nhất về dịch vụ của Antcons.
               </p>
             </MotionDiv>
@@ -56,16 +43,12 @@ export default function FAQPage() {
       </section>
 
       <section className="py-0">
-          <div className="relative h-64 w-full">
-               <div className="absolute inset-0 bg-black/40 z-10" />
-               <Image
-                    src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                    alt="Architectural plans and tools"
-                    data-ai-hint="architectural plans"
-                    fill
-                    className="object-cover"
-                />
-          </div>
+           <ParallaxBackground
+                src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Architectural plans and tools"
+                data-ai-hint="architectural plans"
+                className="py-0"
+            />
       </section>
 
       <section>
