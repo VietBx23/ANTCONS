@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { teamMembers, commitments } from "@/lib/data";
 import placeholderImagesData from "@/lib/placeholder-images.json";
-import { CheckCircle2 } from "lucide-react";
+import { Handshake, Lightbulb, ShieldCheck, UserCheck, Award } from "lucide-react";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
 import { ParallaxBackground } from "@/components/parallax-background";
@@ -13,10 +13,10 @@ const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function AboutPage() {
   const coreValues = [
-    { title: "Uy tín", description: "Luôn đặt chữ tín lên hàng đầu trong mọi hoạt động." },
-    { title: "Chuyên nghiệp", description: "Quy trình làm việc rõ ràng, đội ngũ chuyên môn cao." },
-    { title: "Sáng tạo", description: "Không ngừng đổi mới để tạo ra các giải pháp tối ưu." },
-    { title: "Hợp tác lâu dài", description: "Xây dựng mối quan hệ bền vững với khách hàng và đối tác." },
+    { title: "Uy tín", description: "Luôn đặt chữ tín lên hàng đầu trong mọi hoạt động.", icon: ShieldCheck },
+    { title: "Chuyên nghiệp", description: "Quy trình làm việc rõ ràng, đội ngũ chuyên môn cao.", icon: UserCheck },
+    { title: "Sáng tạo", description: "Không ngừng đổi mới để tạo ra các giải pháp tối ưu.", icon: Lightbulb },
+    { title: "Hợp tác lâu dài", description: "Xây dựng mối quan hệ bền vững với khách hàng và đối tác.", icon: Handshake },
   ];
 
   const aboutMainImage = placeholderImages.find(img => img.id === 'about-main');
@@ -70,28 +70,19 @@ export default function AboutPage() {
                 Chất lượng – Uy tín – Bền vững
               </h2>
               <p className="text-muted-foreground text-lg">
-                Antcons được thành lập từ năm 2010 với định hướng trở thành công
-                ty xây dựng hàng đầu Việt Nam, áp dụng những công nghệ tiên
-                tiến và quy trình quản lý chuyên nghiệp. Triết lý của chúng tôi
-                xoay quanh ba trụ cột chính: Chất lượng công trình là ưu tiên
-                số một, Uy tín với khách hàng và đối tác là tài sản vô giá, và
-                hướng tới sự phát triển Bền vững cho cộng đồng và môi trường.
+                Antcons được thành lập từ năm 2010 với định hướng trở thành công ty xây dựng hàng đầu Việt Nam, áp dụng những công nghệ tiên tiến và quy trình quản lý chuyên nghiệp. Triết lý của chúng tôi xoay quanh ba trụ cột chính: Chất lượng công trình là ưu tiên số một, Uy tín với khách hàng và đối tác là tài sản vô giá, và hướng tới sự phát triển Bền vững cho cộng đồng và môi trường.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Tầm nhìn</h3>
                   <p className="text-muted-foreground">
-                    Trở thành thương hiệu dẫn đầu trong ngành xây dựng tại Việt
-                    Nam và vươn tầm khu vực, tiên phong trong các giải pháp
-                    xây dựng thông minh và bền vững.
+                    Trở thành thương hiệu dẫn đầu trong ngành xây dựng tại Việt Nam và vươn tầm khu vực, tiên phong trong các giải pháp xây dựng thông minh và bền vững.
                   </p>
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Sứ mệnh</h3>
                   <p className="text-muted-foreground">
-                    Mang đến giải pháp xây dựng hiện đại, an toàn, tiết kiệm
-                    chi phí và tối ưu công năng cho mọi khách hàng, góp phần
-                    tạo nên những công trình mang giá trị vượt thời gian.
+                    Mang đến giải pháp xây dựng hiện đại, an toàn, tiết kiệm chi phí và tối ưu công năng cho mọi khách hàng, góp phần tạo nên những công trình mang giá trị vượt thời gian.
                   </p>
                 </div>
               </div>
@@ -139,11 +130,13 @@ export default function AboutPage() {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ staggerChildren: 0.1 }} 
             className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {coreValues.map((value, i) => (
+            {coreValues.map((value, i) => {
+              const Icon = value.icon;
+              return (
               <MotionDiv variants={variants} custom={i} key={value.title}>
                 <Card className="text-center py-6 h-full hover:-translate-y-2 transition-transform duration-300 bg-card border shadow-md hover:shadow-xl">
                   <CardHeader>
-                    <CheckCircle2 className="mx-auto h-10 w-10 text-accent" />
+                    <Icon className="mx-auto h-10 w-10 text-accent" />
                     <CardTitle>{value.title}</CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -151,7 +144,7 @@ export default function AboutPage() {
                   </CardContent>
                 </Card>
               </MotionDiv>
-            ))}
+            )})}
           </MotionDiv>
         </div>
       </section>
