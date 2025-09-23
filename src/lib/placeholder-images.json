@@ -122,26 +122,26 @@
     },
     {
       "id": "team-1",
-      "description": "A handsome, experienced male leader in his office.",
-      "imageUrl": "https://images.unsplash.com/photo-1581961481337-ff5b6980c4b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwbGVhZGVyfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "male leader"
+      "alt": "Portrait of a confident male leader in a modern office.",
+      "imageUrl": "https://images.unsplash.com/photo-1557862921-37829c790f19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlJTIwbWFsZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc1ODY4MzU4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
     },
     {
       "id": "team-2",
-      "description": "A creative female architect with a warm smile.",
-      "imageUrl": "https://images.unsplash.com/photo-1667400104797-132f6be037ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmZW1hbGUlMjBhcmNoaXRlY3R8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "Portrait of a creative female architect smiling warmly.",
+      "imageUrl": "https://images.unsplash.com/photo-1594744806549-81a8292b3c10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmZW1hbGUlMjBhcmNoaXRlY3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2ODQwNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "female architect"
     },
     {
       "id": "team-3",
-      "description": "A focused male project manager at a construction site.",
-      "imageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9qZWN0JTIwbWFuYWdlcnxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "project manager"
+      "alt": "Portrait of a male project manager wearing a hard hat on a construction site.",
+      "imageUrl": "https://images.unsplash.com/photo-1520984936120-d401a755d735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbmdpbmVlciUyMHBvcnRyYWl0fGVufDB8fHx8fDE3NTg2ODM1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engineer portrait"
     },
     {
       "id": "team-4",
-      "description": "A stylish female head of engineering.",
-      "imageUrl": "https://images.unsplash.com/photo-1573496358961-3c82861ab8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NTg1ODY0NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "Portrait of a professional female engineer in an office setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlJTIwd29tYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2ODM1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "professional woman"
     },
     {
@@ -206,9 +206,9 @@
     },
     {
       "id": "about-main",
-      "description": "A diverse team of professionals collaborating around a table with blueprints.",
-      "imageUrl": "https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3NTg1NzMzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "team meeting"
+      "alt": "A group of architects and engineers discussing blueprints in a modern office.",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcmNoaXRlY3QlMjBtZWV0aW5nfGVufDB8fHx8MTc1ODY4MzU4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architect meeting"
     },
     {
       "id": "blueprint-bg",

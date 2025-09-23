@@ -18,6 +18,8 @@ export default function AboutPage() {
     { title: "Hợp tác lâu dài", description: "Xây dựng mối quan hệ bền vững với khách hàng và đối tác." },
   ];
 
+  const aboutMainImage = placeholderImages.find(img => img.id === 'about-main');
+
   return (
     <div className="bg-background">
       <section className="bg-secondary">
@@ -84,9 +86,9 @@ export default function AboutPage() {
             </MotionDiv>
             <MotionDiv variants={variants} className="relative h-[400px] w-full lg:h-[500px]">
               <Image
-                src="https://picsum.photos/seed/about-main/600/800"
-                alt="Antcons Team Meeting"
-                data-ai-hint="team meeting"
+                src={aboutMainImage?.imageUrl || "https://picsum.photos/seed/about-main/600/800"}
+                alt={aboutMainImage?.alt || "Antcons Team Meeting"}
+                data-ai-hint={aboutMainImage?.imageHint}
                 fill
                 className="rounded-xl object-cover shadow-lg"
               />
