@@ -54,7 +54,7 @@ export function Header() {
                 "rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300 hover:text-primary",
                 pathname === link.href
                   ? "text-primary"
-                  : isScrolled ? "text-foreground" : "text-gray-200"
+                  : isScrolled ? "text-foreground" : "text-white"
               )}
             >
               {link.label}
