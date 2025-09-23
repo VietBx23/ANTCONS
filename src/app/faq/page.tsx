@@ -17,7 +17,7 @@ const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function FAQPage() {
   const separatorImage = placeholderImages.find((img) => img.id === 'about-story');
-  const heroImage = placeholderImages.find((img) => img.id === 'faq-hero');
+  const heroImage = placeholderImages.find((img) => img.id === 'news-3');
 
   return (
     <div className="bg-background">
@@ -25,8 +25,8 @@ export default function FAQPage() {
         <div className="absolute inset-0 bg-black/50 z-10" />
         <Image
           src={heroImage?.imageUrl || "https://picsum.photos/seed/faq-hero/1920/1080"}
-          alt={heroImage?.alt || "Question marks"}
-          data-ai-hint={heroImage?.imageHint || "question marks"}
+          alt={heroImage?.alt || "Business handshake"}
+          data-ai-hint={heroImage?.imageHint || "business handshake"}
           fill
           className="object-cover"
           priority
@@ -52,14 +52,11 @@ export default function FAQPage() {
         </div>
       </section>
 
-      <section className="py-0">
-           <ParallaxBackground
-                src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                alt="Architectural plans and tools"
-                data-ai-hint="architectural plans"
-                className="py-0"
-            />
-      </section>
+      <ParallaxBackground
+          src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Architectural plans and tools"
+          data-ai-hint="architectural plans"
+      />
 
       <section>
         <div className="container px-4 md:px-6">
