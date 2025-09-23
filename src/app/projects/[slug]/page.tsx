@@ -37,7 +37,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
   const otherProjects = projects.filter(p => p.slug !== params.slug).slice(0, 3);
 
   return (
-    <div className="bg-background pt-16">
+    <div className="bg-background">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
            <MotionDiv 

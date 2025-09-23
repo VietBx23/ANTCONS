@@ -17,7 +17,7 @@ export default function NewsPage() {
   const otherArticles = newsArticles.slice(1);
 
   return (
-    <div className="bg-background pt-16">
+    <div className="bg-background">
       <section className="bg-secondary">
         <div className="container px-4 md:px-6 py-16 text-center">
           <MotionDiv 

@@ -29,7 +29,7 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
   const serviceImage = placeholderImages.find(img => img.id === service.imageId);
 
   return (
-    <div className="bg-background pt-16">
+    <div className="bg-background">
       <section className="bg-secondary relative h-[50vh] flex items-center justify-center text-center">
         <div className="absolute inset-0 bg-black/60 z-10" />
         <Image 
