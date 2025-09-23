@@ -22,7 +22,8 @@ import {
   Gem,
   LifeBuoy,
   CircleCheckBig,
-  Wrench
+  Wrench,
+  HelpCircle
 } from "lucide-react";
 import { CraneIcon } from "@/components/icons";
 
@@ -33,6 +34,7 @@ export const navLinks = [
   { href: "/projects", label: "Dự án" },
   { href: "/news", label: "Tin tức" },
   { href: "/clients", label: "Khách hàng" },
+  { href: "/faq", label: "Hỏi & Đáp" },
   { href: "/contact", label: "Liên hệ" },
 ];
 
@@ -428,7 +430,7 @@ export const workflowSteps = [
     title: "Triển khai Thi công",
     description: "Tổ chức thi công chuyên nghiệp, giám sát chặt chẽ, đảm bảo an toàn và tiến độ.",
   },
-    {
+  {
     icon: CircleCheckBig,
     title: "Nghiệm thu & Hoàn thiện",
     description: "Kiểm tra chất lượng công trình, hoàn thiện các chi tiết cuối cùng trước khi bàn giao.",
@@ -489,3 +491,30 @@ export const commitments = [
     description: "Luôn sẵn sàng lắng nghe và giải quyết mọi thắc mắc, vấn đề của khách hàng một cách nhanh chóng và hiệu quả.",
   },
 ];
+
+export const faqs = [
+    {
+        question: "Quy trình làm việc của Antcons diễn ra như thế nào?",
+        answer: "Quy trình của chúng tôi gồm 6 bước rõ ràng: 1. Tư vấn & Tiếp nhận yêu cầu; 2. Thiết kế & Báo giá chi tiết; 3. Ký kết hợp đồng; 4. Triển khai thi công; 5. Nghiệm thu & Hoàn thiện; 6. Bàn giao & Bảo hành. Bạn có thể xem chi tiết hơn tại trang chủ của chúng tôi."
+    },
+    {
+        question: "Antcons có nhận thi công các dự án ở tỉnh không?",
+        answer: "Có. Chúng tôi có khả năng và kinh nghiệm triển khai các dự án trên khắp các tỉnh thành của Việt Nam. Vui lòng liên hệ trực tiếp với chúng tôi để thảo luận về dự án cụ thể của bạn."
+    },
+    {
+        question: "Chi phí xây dựng được tính như thế nào?",
+        answer: "Chi phí xây dựng phụ thuộc vào nhiều yếu tố như quy mô dự án, vị trí, mức độ phức tạp của thiết kế, và chủng loại vật liệu hoàn thiện. Sau khi tiếp nhận yêu cầu và có bản vẽ sơ bộ, chúng tôi sẽ cung cấp cho bạn một bảng dự toán chi tiết và minh bạch."
+    },
+    {
+        question: "Chính sách bảo hành của công ty ra sao?",
+        answer: "Antcons cam kết về chất lượng công trình. Chúng tôi cung cấp chính sách bảo hành rõ ràng, thường là 12 tháng cho phần hoàn thiện và 5 năm cho phần kết cấu. Mọi vấn đề phát sinh trong thời gian bảo hành sẽ được chúng tôi xử lý nhanh chóng và hoàn toàn miễn phí."
+    },
+    {
+        question: "Tôi có thể sử dụng bản vẽ thiết kế từ một đơn vị khác để Antcons thi công không?",
+        answer: "Hoàn toàn có thể. Chúng tôi cung cấp dịch vụ thi công xây dựng dựa trên hồ sơ thiết kế có sẵn. Đội ngũ kỹ sư của chúng tôi sẽ nghiên cứu kỹ lưỡng bản vẽ để đảm bảo quá trình thi công diễn ra chính xác và hiệu quả nhất."
+    },
+     {
+        question: "Thời gian hoàn thành một dự án nhà phố trung bình là bao lâu?",
+        answer: "Thời gian thi công phụ thuộc vào quy mô và độ phức tạp. Đối với một nhà phố tiêu chuẩn, thời gian thi công phần thô và hoàn thiện cơ bản thường mất khoảng 4-6 tháng. Chúng tôi sẽ cung cấp một tiến độ chi tiết và cam kết tuân thủ trong hợp đồng."
+    }
+]

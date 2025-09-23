@@ -81,7 +81,7 @@
     {
       "id": "testimonial-2",
       "alt": "A confident businesswoman in a modern office.",
-      "imageUrl": "https://images.unsplash.com/photo-1600275669283-4bf2bb8a990c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVzaW5lc3MlMjB3b21hbnxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600275669283-4bf2bb8a990c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVzaW5lc3MlMjB3b21hbnxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "business woman"
     },
     {
@@ -93,152 +93,158 @@
     {
       "id": "partner-vingroup",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1627843563095-f6e94676cfe0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTg1ODMxOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627843563095-f6e94676cfe0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTg1ODMxOTh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "company logo"
     },
     {
       "id": "partner-novaland",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1612810806563-4cb8265db55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxicmFuZCUyMGxvZ298ZW58MHx8fHwxNzU4NTg5ODM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1612810806563-4cb8265db55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxicmFuZCUyMGxvZ298ZW58MHx8fHwxNzU4NTg5ODM0fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "brand logo"
     },
     {
       "id": "partner-sungroup",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1505156868547-9b49f4df4e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NTg1ODQ2OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1505156868547-9b49f4df4e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NTg1ODQ2OTJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "tech logo"
     },
     {
       "id": "partner-other1",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1706086699518-ebc67759cdcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTg1OTMyNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1706086699518-ebc67759cdcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTg1OTMyNDR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "finance logo"
     },
     {
       "id": "partner-other2",
       "alt": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1660071155921-7204712d7d1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2xvYmFsJTIwbG9nb3xlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1660071155921-7204712d7d1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2xvYmFsJTIwbG9nb3xlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "global logo"
     },
     {
       "id": "team-1",
       "alt": "Portrait of a confident male leader in a modern office.",
-      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzU4NTg3ODgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzU4NTg3ODgxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "professional man"
     },
     {
       "id": "team-2",
       "alt": "Portrait of a creative female architect smiling warmly.",
-      "imageUrl": "https://images.unsplash.com/photo-1685540127257-dcb53cb9f22e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmZW1hbGUlMjBhcmNoaXRlY3R8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1685540127257-dcb53cb9f22e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmZW1hbGUlMjBhcmNoaXRlY3R8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "female architect"
     },
     {
       "id": "team-3",
       "alt": "Portrait of a male project manager wearing a hard hat on a construction site.",
-      "imageUrl": "https://images.unsplash.com/photo-1660074127797-1c429fbb8cd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZW5naW5lZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2MDgzMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1660074127797-1c429fbb8cd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZW5naW5lZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2MDgzMTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "engineer portrait"
     },
     {
       "id": "team-4",
       "alt": "Portrait of a professional female engineer in an office setting.",
-      "imageUrl": "https://images.unsplash.com/photo-1590650153855-d9e808231d41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwd29tYW58ZW58MHx8fHwxNzU4NTg2NDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590650153855-d9e808231d41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwd29tYW58ZW58MHx8fHwxNzU4NTg2NDYwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "professional woman"
     },
     {
       "id": "service-design",
       "alt": "A detailed architectural model on a desk.",
-      "imageUrl": "https://images.unsplash.com/photo-1653164494885-a8526f62678c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcmNoaXRlY3R1cmFsJTIwbW9kZWx8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653164494885-a8526f62678c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcmNoaXRlY3R1cmFsJTIwbW9kZWx8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "architectural model"
     },
     {
       "id": "service-construction",
       "alt": "A high-rise building under construction against a blue sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTg1OTYwNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTg1OTYwNjF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "building construction"
     },
     {
       "id": "service-interior",
       "alt": "A beautifully designed modern living room interior.",
-      "imageUrl": "https://images.unsplash.com/photo-1628744876497-eb30460be9f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NTg2MDEwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1628744876497-eb30460be9f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NTg2MDEwNzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "modern interior"
     },
     {
       "id": "service-consulting",
       "alt": "Two engineers in hard hats reviewing blueprints on-site.",
-      "imageUrl": "https://images.unsplash.com/photo-1729551610640-e8adee1172e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbmdpbmVlcnMlMjBibHVlcHJpbnRzfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1729551610640-e8adee1172e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbmdpbmVlcnMlMjBibHVlcHJpbnRzfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "engineers blueprints"
     },
     {
       "id": "service-management",
       "alt": "A group of professionals in a bright, modern meeting room discussing over blueprints.",
-      "imageUrl": "https://images.unsplash.com/photo-1688380692117-63178554d76d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVzaW5lc3MlMjBtZWV0aW5nfGVufDB8fHx8MTc1ODU4NTYxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1688380692117-63178554d76d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVzaW5lc3MlMjBtZWV0aW5nfGVufDB8fHx8MTc1ODU4NTYxNnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "business meeting"
     },
     {
       "id": "service-renovation",
       "alt": "A stylishly renovated kitchen with new appliances.",
-      "imageUrl": "https://images.unsplash.com/photo-1649083048597-d7b4f1e8a386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a2l0Y2hlbiUyMHJlbm92YXRpb258ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1649083048597-d7b4f1e8a386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a2l0Y2hlbiUyMHJlbm92YXRpb258ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "kitchen renovation"
     },
     {
       "id": "news-1",
       "alt": "An innovative building with a sustainable green roof.",
-      "imageUrl": "https://images.unsplash.com/photo-1569227997603-33b9f12af927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmVlbiUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1569227997603-33b9f12af927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmVlbiUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "green architecture"
     },
     {
       "id": "news-2",
       "alt": "A close-up of a 3D printer creating an architectural model.",
-      "imageUrl": "https://images.unsplash.com/photo-1563520239648-a24e51d4b570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHwzZCUyMHByaW50aW5nfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1563520239648-a24e51d4b570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHwzZCUyMHByaW50aW5nfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "3d printing"
     },
     {
       "id": "news-3",
       "alt": "A firm handshake in front of construction blueprints.",
-      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "business handshake"
     },
     {
       "id": "about-story",
       "alt": "A diverse team of professionals collaborating around a table with blueprints.",
-      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NTg1ODUzMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NTg1ODUzMjF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "team collaboration"
     },
     {
       "id": "about-main",
       "alt": "A group of architects and engineers discussing blueprints in a modern office.",
-      "imageUrl": "https://images.unsplash.com/photo-1748346674126-8c0df10f2f61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcmNoaXRlY3QlMjBtZWV0aW5nfGVufDB8fHx8MTc1ODYxMjA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1748346674126-8c0df10f2f61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcmNoaXRlY3QlMjBtZWV0aW5nfGVufDB8fHx8MTc1ODYxMjA4OXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "architect meeting"
     },
     {
       "id": "blueprint-bg",
       "alt": "Construction background with tools and helmet.",
-      "imageUrl": "https://images.unsplash.com/photo-1518709414768-a88981a4515d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb25zdHJ1Y3Rpb24lMjB0b29sc3xlbnwwfHx8fDE3NTg1OTEzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1518709414768-a88981a4515d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb25zdHJ1Y3Rpb24lMjB0b29sc3xlbnwwfHx8fDE3NTg1OTEzNTB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "construction tools"
     },
     {
       "id": "concrete-bg",
       "alt": "High-rise building construction in a city.",
-      "imageUrl": "https://images.unsplash.com/photo-1516174881421-64f2583616a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwY29uc3RydWN0aW9ufGVufDB8fHx8MTc1ODYxMjA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1516174881421-64f2583616a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwY29uc3RydWN0aW9ufGVufDB8fHx8MTc1ODYxMjA4OXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "city construction"
     },
     {
       "id": "metal-bg",
       "alt": "A hoisting crane working at a construction site.",
-      "imageUrl": "https://images.unsplash.com/photo-1662318683384-fdf0ed9d68ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjcmFuZSUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTg2MTIwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1662318683384-fdf0ed9d68ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjcmFuZSUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTg2MTIwODl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "crane construction"
     },
     {
       "id": "wood-bg",
       "alt": "Construction worker on a building site.",
-      "imageUrl": "https://images.unsplash.com/photo-1513692398020-cbaea622c427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXJ8ZW58MHx8fHwxNzU4NTk4MjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1513692398020-cbaea622c427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXJ8ZW58MHx8fHwxNzU4NTk4MjA3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "construction worker"
     },
     {
       "id": "clients-hero",
       "alt": "Business handshake.",
-      "imageUrl": "https://images.unsplash.com/photo-1638262052640-82e94d64664a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1638262052640-82e94d64664a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "business handshake"
+    },
+    {
+      "id": "faq-hero",
+      "alt": "A wall covered in various question marks.",
+      "imageUrl": "https://images.unsplash.com/photo-1588666307612-4ce8a4de3541?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxxdWVzdGlvbiUyMG1hcmtzfGVufDB8fHx8MTc1ODYxMzU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "question marks"
     }
   ]
 }

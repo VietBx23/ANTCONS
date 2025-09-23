@@ -4,7 +4,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, Phone, Home, Info, Briefcase, Newspaper, Users, Mail, PhoneCall } from "lucide-react";
+import { Menu, Phone, Home, Info, Briefcase, Newspaper, Users, Mail, PhoneCall, HelpCircle } from "lucide-react";
 import Image from "next/image";
 
 import { Button } from "@/components/ui/button";
@@ -25,6 +25,7 @@ export function Header() {
     { href: "/projects", label: "Dự án", icon: Newspaper },
     { href: "/news", label: "Tin tức", icon: Newspaper },
     { href: "/clients", label: "Khách hàng", icon: Users },
+    { href: "/faq", label: "Hỏi & Đáp", icon: HelpCircle },
     { href: "/contact", label: "Liên hệ", icon: Mail },
   ];
 

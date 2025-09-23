@@ -25,7 +25,7 @@ export function ParallaxBackground({ src, alt, className, 'data-ai-hint': dataAi
       data-ai-hint={dataAiHint}
       {...props}
     >
-       <div className="absolute inset-0 bg-black/20" />
+       <div className="absolute inset-0 bg-black/40" />
     </div>
   );
 }
