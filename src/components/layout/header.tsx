@@ -20,7 +20,7 @@ export function Header() {
 
   return (
     <header className={cn(
-        "sticky top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/80 backdrop-blur-lg border-b shadow-sm"
+        "sticky top-0 z-50 w-full border-b bg-background shadow-sm"
     )}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
@@ -49,15 +49,22 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-2">
            <div className="hidden sm:flex items-center gap-2">
-              <Button asChild variant="ghost" size="icon" className="text-foreground">
-                <a href="tel:0934038567" aria-label="Call Antcons">
-                  <Phone className="h-5 w-5"/>
-                </a>
-              </Button>
-               <Button asChild variant="ghost" size="icon" className="text-foreground">
-                <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer" aria-label="Chat on Zalo">
-                  <ZaloIcon className="h-5 w-5"/>
-                </a>
+               <Button asChild variant="ghost" size="icon" className="hover:bg-accent hover:text-accent-foreground hover:border-accent">
+                    <a href="#">
+                        <FacebookIcon className="w-5 h-5" />
+                        <span className="sr-only">Facebook</span>
+                    </a>
+                </Button>
+                 <Button asChild variant="ghost" size="icon" className="hover:bg-accent hover:text-accent-foreground hover:border-accent">
+                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
+                        <ZaloIcon className="w-6 h-6" />
+                        <span className="sr-only">Zalo</span>
+                    </a>
+                </Button>
+                <Button asChild variant="ghost" size="icon" className="text-foreground">
+                  <a href="tel:0934038567" aria-label="Call Antcons">
+                    <Phone className="h-5 w-5"/>
+                  </a>
               </Button>
            </div>
           <Sheet open={isOpen} onOpenChange={setIsOpen}>

@@ -50,7 +50,7 @@ export default function HomePage() {
    const autoplayPlugin = useRef(Autoplay({ delay: 5000, stopOnInteraction: true }));
   return (
     <div className="flex flex-col min-h-[100dvh] bg-background overflow-x-hidden">
-      <section className="relative w-full h-[90vh] md:h-screen text-center group">
+      <section className="relative w-full h-[calc(100vh-80px)] text-center group py-0">
         <Carousel 
           plugins={[autoplayPlugin.current]}
           className="w-full h-full"
@@ -61,7 +61,7 @@ export default function HomePage() {
           <CarouselContent>
             {heroSlides.map((slide, index) => (
               <CarouselItem key={slide.id}>
-                <div className="w-full h-[90vh] md:h-screen relative">
+                <div className="w-full h-[calc(100vh-80px)] relative">
                   <div className="absolute inset-0 bg-black/60 z-10" />
                   <Image
                     src={slide.imageUrl}
@@ -520,3 +520,4 @@ export default function HomePage() {
     
 
     
+

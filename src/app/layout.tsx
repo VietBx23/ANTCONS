@@ -28,7 +28,7 @@ export default function RootLayout({
     <html lang="vi" suppressHydrationWarning>
       <body className={`${beVietnamPro.variable} font-sans antialiased bg-background text-foreground`}>
         <Header />
-        <main className="min-h-screen">{children}</main>
+        <main>{children}</main>
         <Footer />
         <Toaster />
         <FloatingButtons />
