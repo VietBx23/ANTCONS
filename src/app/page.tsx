@@ -153,6 +153,50 @@ export default function HomePage() {
         data-ai-hint="architectural blueprints"
         className="opacity-[0.08]"
       />
+      
+      <section>
+        <div className="container px-4 md:px-6">
+          <MotionDiv 
+             initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ staggerChildren: 0.2 }}
+            className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <MotionDiv variants={variants} className="space-y-6">
+              <Badge variant="outline">Về chúng tôi</Badge>
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">
+                Chất lượng – Uy tín – Bền vững
+              </h2>
+              <p className="text-muted-foreground text-lg">
+                Antcons được thành lập với định hướng trở thành công
+                ty xây dựng hàng đầu, áp dụng những công nghệ tiên
+                tiến và quy trình quản lý chuyên nghiệp. Triết lý của chúng tôi
+                xoay quanh ba trụ cột chính: Chất lượng, Uy tín, và
+                hướng tới sự phát triển Bền vững.
+              </p>
+               <p className="text-muted-foreground">
+                    Sứ mệnh của chúng tôi là mang đến giải pháp xây dựng hiện đại, an toàn, tiết kiệm
+                    chi phí và tối ưu công năng cho mọi khách hàng, góp phần
+                    tạo nên những công trình mang giá trị vượt thời gian.
+               </p>
+                <Button asChild>
+                  <Link href="/about">
+                    Tìm hiểu thêm <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
+                </Button>
+            </MotionDiv>
+            <MotionDiv variants={variants} className="relative h-[400px] w-full lg:h-[500px]">
+              <Image
+                src="https://picsum.photos/seed/about-main/600/800"
+                alt="Antcons Team Meeting"
+                data-ai-hint="team meeting"
+                fill
+                className="rounded-xl object-cover shadow-lg"
+              />
+            </MotionDiv>
+          </MotionDiv>
+        </div>
+      </section>
 
       <section>
         <div className="container px-4 md:px-6 relative z-10">
@@ -520,5 +564,6 @@ export default function HomePage() {
     
 
     
+
 
 
