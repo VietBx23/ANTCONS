@@ -7,6 +7,7 @@ import placeholderImagesData from "@/lib/placeholder-images.json";
 import { CheckCircle2 } from "lucide-react";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
+import { ParallaxBackground } from "@/components/parallax-background";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
 
@@ -108,6 +109,13 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <ParallaxBackground
+        src="https://images.unsplash.com/photo-1729551610640-e8adee1172e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbmdpbmVlcnMlMjBibHVlcHJpbnRzfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+        alt="Engineers reviewing blueprints"
+        data-ai-hint="engineers blueprints"
+        className="py-0"
+      />
+
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <MotionDiv 
@@ -187,6 +195,13 @@ export default function AboutPage() {
         </div>
       </section>
 
+       <ParallaxBackground
+        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="Construction site"
+        data-ai-hint="construction site"
+        className="py-0"
+      />
+
       <section className="bg-secondary">
         <div className="container px-4 md:px-6">
           <MotionDiv 
@@ -253,5 +268,3 @@ export default function AboutPage() {
     </div>
   );
 }
-
-    
