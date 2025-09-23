@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1542120526-89a702677a28?q=80&w=1920"
+        src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=1920"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1920"
+        src="https://images.unsplash.com/photo-1428790067323-e5e3d753b754?q=80&w=1920"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -369,7 +369,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?q=80&w=1920"
+        src="https://images.unsplash.com/photo-1444493393264-a035251f284d?q=80&w=1920"
         alt="background with construction site top view"
         data-ai-hint="construction site top view"
       />
@@ -429,7 +429,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1520095972714-909e91b038e8?q=80&w=1920"
+        src="https://images.unsplash.com/photo-1524232388836-150742a37343?q=80&w=1920"
         alt="background with construction worker"
         data-ai-hint="construction worker"
       />
@@ -559,4 +559,6 @@ export default function HomePage() {
     </div>
   );
 }
+    
+
     
