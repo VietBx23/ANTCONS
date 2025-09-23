@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb25zdHJ1Y3Rpb24lMjBzaXRlfGVufDB8fHx8MTc1ODU4NDY5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+        src="https://images.unsplash.com/photo-1511875762315-c16d5d14a237?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZXRhbCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3NTg1ODQ5MDB8MA&ixlib=rb-4.1.0&q=80&w=1080"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -559,6 +559,4 @@ export default function HomePage() {
     </div>
   );
 }
-    
-
     
