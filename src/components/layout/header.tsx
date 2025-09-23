@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { navLinks } from "@/lib/data";
 import { cn } from "@/lib/utils";
-import { FacebookIcon, ZaloIcon } from "@/components/icons";
+import { FacebookIcon } from "@/components/icons";
 
 export function Header() {
   const pathname = usePathname();
@@ -48,10 +48,6 @@ export function Header() {
                 <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer" className="block w-7 h-7 hover:opacity-80 transition-opacity">
                     <FacebookIcon />
                     <span className="sr-only">Facebook</span>
-                </a>
-                 <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer" className="block w-7 h-7 hover:opacity-80 transition-opacity">
-                    <ZaloIcon />
-                    <span className="sr-only">Zalo</span>
                 </a>
                 <Button asChild variant="ghost" size="icon" className="text-foreground group">
                   <a href="tel:0934038567" aria-label="Call Antcons">
