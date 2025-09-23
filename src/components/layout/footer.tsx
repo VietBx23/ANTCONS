@@ -4,7 +4,7 @@ import { navLinks } from "@/lib/data";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { ZaloIcon, FacebookIcon } from "@/components/icons";
+import { FacebookIcon } from "@/components/icons";
 
 export function Footer() {
   const logoUrl = "https://static.wixstatic.com/media/9671d8_32bf14cba5e846c587e51a4df4e9e0c6~mv2.png";
@@ -76,12 +76,6 @@ export function Footer() {
                     <a href="#">
                         <FacebookIcon className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
                         <span className="sr-only">Facebook</span>
-                    </a>
-                </Button>
-                 <Button asChild variant="outline" size="icon" className="group">
-                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
-                        <ZaloIcon className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
-                        <span className="sr-only">Zalo</span>
                     </a>
                 </Button>
              </div>

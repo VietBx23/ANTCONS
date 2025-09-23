@@ -4,7 +4,6 @@ import { useState, useEffect } from "react";
 import { ArrowUp, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { ZaloIcon } from "@/components/icons";
 
 export function FloatingButtons() {
   const [isVisible, setIsVisible] = useState(false);
@@ -33,17 +32,6 @@ export function FloatingButtons() {
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-center gap-3">
-        <Button
-            asChild
-            size="icon"
-            className="rounded-full w-12 h-12 bg-[#0068ff] hover:bg-[#005ae0] shadow-lg transition-transform hover:scale-110"
-            aria-label="Chat on Zalo"
-        >
-            <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
-                <ZaloIcon className="w-8 h-8 text-white"/>
-            </a>
-        </Button>
-
          <Button
             asChild
             size="icon"

@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { navLinks } from "@/lib/data";
 import { cn } from "@/lib/utils";
-import { ZaloIcon, FacebookIcon } from "@/components/icons";
+import { FacebookIcon } from "@/components/icons";
 
 export function Header() {
   const pathname = usePathname();
@@ -48,12 +48,6 @@ export function Header() {
                     <a href="#">
                         <FacebookIcon className="w-5 h-5 text-foreground transition-colors group-hover:text-primary" />
                         <span className="sr-only">Facebook</span>
-                    </a>
-                </Button>
-                 <Button asChild variant="ghost" size="icon" className="group">
-                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
-                        <ZaloIcon className="w-5 h-5 text-foreground transition-colors group-hover:text-primary" />
-                        <span className="sr-only">Zalo</span>
                     </a>
                 </Button>
                 <Button asChild variant="ghost" size="icon" className="text-foreground group">
