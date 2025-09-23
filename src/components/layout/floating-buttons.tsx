@@ -37,31 +37,31 @@ export function FloatingButtons() {
          <Button
             asChild
             size="icon"
-            className="rounded-full w-12 h-12 bg-blue-600 hover:bg-blue-700 shadow-lg transition-transform hover:scale-110"
+            className="rounded-full w-12 h-12 bg-[#1877F2] hover:bg-[#166eeb] shadow-lg transition-transform hover:scale-110"
             aria-label="Facebook"
         >
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
                 <FacebookIcon className="w-6 h-6 text-white"/>
             </a>
         </Button>
         <Button
             asChild
             size="icon"
-            className="rounded-full w-12 h-12 bg-blue-500 hover:bg-blue-600 shadow-lg transition-transform hover:scale-110"
+            className="rounded-full w-12 h-12 bg-[#0068FF] hover:bg-[#005ae0] shadow-lg transition-transform hover:scale-110"
             aria-label="Zalo"
         >
-            <a href="#" target="_blank" rel="noopener noreferrer">
-                <ZaloIcon className="w-8 h-8 text-white p-0.5"/>
+            <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
+                <ZaloIcon className="w-7 h-7 text-white p-0.5"/>
             </a>
         </Button>
          <Button
             asChild
             size="icon"
-            className="rounded-full w-12 h-12 bg-primary hover:bg-primary/90 shadow-lg transition-transform hover:scale-110"
+            className="rounded-full w-14 h-14 bg-primary hover:bg-primary/90 shadow-lg transition-transform hover:scale-110"
             aria-label="Call Now"
         >
             <a href="tel:0934038567">
-                <Phone className="w-6 h-6 text-primary-foreground"/>
+                <Phone className="w-7 h-7 text-primary-foreground"/>
             </a>
         </Button>
       

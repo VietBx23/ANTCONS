@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import Image from "next/image";
 import { navLinks } from "@/lib/data";
@@ -26,14 +27,14 @@ export function Footer() {
                 MST: 0318678245
             </p>
              <div className="flex gap-3 pt-2">
-                <Button asChild variant="outline" size="icon" className="group rounded-full bg-background/10 border-muted-foreground/30 hover:bg-primary hover:border-primary">
-                    <a href="#">
-                        <FacebookIcon className="w-5 h-5 text-muted-foreground group-hover:text-primary-foreground transition-colors" />
+                <Button asChild variant="outline" size="icon" className="group rounded-full bg-background/10 border-muted-foreground/30 hover:bg-[#1877F2] hover:border-[#1877F2]">
+                    <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
+                        <FacebookIcon className="w-5 h-5 text-muted-foreground group-hover:text-white transition-colors" />
                         <span className="sr-only">Facebook</span>
                     </a>
                 </Button>
                  <Button asChild variant="outline" size="icon" className="group rounded-full bg-background/10 border-muted-foreground/30 hover:bg-[#0068FF] hover:border-[#0068FF]">
-                    <a href="#">
+                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
                         <ZaloIcon className="w-5 h-5 text-muted-foreground group-hover:text-white transition-colors" />
                         <span className="sr-only">Zalo</span>
                     </a>

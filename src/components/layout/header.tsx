@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { navLinks } from "@/lib/data";
 import { cn } from "@/lib/utils";
-import { FacebookIcon } from "@/components/icons";
+import { FacebookIcon, ZaloIcon } from "@/components/icons";
 
 export function Header() {
   const pathname = usePathname();
@@ -43,12 +43,18 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <div className="flex items-center gap-2">
-           <div className="hidden sm:flex items-center gap-2">
+        <div className="flex items-center gap-1">
+           <div className="hidden sm:flex items-center gap-1">
                <Button asChild variant="ghost" size="icon" className="group">
-                    <a href="#">
-                        <FacebookIcon className="w-5 h-5 text-foreground transition-colors group-hover:text-primary" />
+                    <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
+                        <FacebookIcon className="w-5 h-5 text-foreground transition-colors group-hover:text-[#1877F2]" />
                         <span className="sr-only">Facebook</span>
+                    </a>
+                </Button>
+                 <Button asChild variant="ghost" size="icon" className="group">
+                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
+                        <ZaloIcon className="w-5 h-5 text-foreground transition-colors group-hover:text-[#0068FF]" />
+                        <span className="sr-only">Zalo</span>
                     </a>
                 </Button>
                 <Button asChild variant="ghost" size="icon" className="text-foreground group">
@@ -73,7 +79,6 @@ export function Header() {
                       ANT<span className="text-primary">CONS</span>
                     </span>
                   </Link>
-                   {/* This button was removed as SheetContent already provides a close button */}
                 </div>
                 <nav className="flex-1 space-y-2 p-4">
                   {navLinks.map((link) => (
