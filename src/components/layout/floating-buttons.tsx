@@ -34,26 +34,12 @@ export function FloatingButtons() {
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-center gap-3">
-         <Button
-            asChild
-            size="icon"
-            className="rounded-full w-12 h-12 bg-transparent hover:bg-transparent shadow-lg transition-transform hover:scale-110 p-0"
-            aria-label="Facebook"
-        >
-            <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
-                <FacebookIcon className="w-12 h-12"/>
-            </a>
-        </Button>
-        <Button
-            asChild
-            size="icon"
-            className="rounded-full w-12 h-12 bg-transparent hover:bg-transparent shadow-lg transition-transform hover:scale-110 p-0"
-            aria-label="Zalo"
-        >
-            <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
-                <ZaloIcon className="w-12 h-12"/>
-            </a>
-        </Button>
+        <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer" className="block w-12 h-12 rounded-full shadow-lg transition-transform hover:scale-110" aria-label="Facebook">
+            <FacebookIcon className="w-full h-full"/>
+        </a>
+        <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer" className="block w-12 h-12 rounded-full shadow-lg transition-transform hover:scale-110" aria-label="Zalo">
+            <ZaloIcon className="w-full h-full"/>
+        </a>
          <Button
             asChild
             size="icon"

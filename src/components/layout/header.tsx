@@ -45,18 +45,14 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-1">
            <div className="hidden sm:flex items-center gap-2">
-               <Button asChild variant="ghost" size="icon" className="group p-0 hover:bg-transparent w-7 h-7">
-                    <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
-                        <FacebookIcon />
-                        <span className="sr-only">Facebook</span>
-                    </a>
-                </Button>
-                 <Button asChild variant="ghost" size="icon" className="group p-0 hover:bg-transparent w-7 h-7">
-                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
-                        <ZaloIcon />
-                        <span className="sr-only">Zalo</span>
-                    </a>
-                </Button>
+                <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer" className="block w-7 h-7 hover:opacity-80 transition-opacity">
+                    <FacebookIcon />
+                    <span className="sr-only">Facebook</span>
+                </a>
+                 <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer" className="block w-7 h-7 hover:opacity-80 transition-opacity">
+                    <ZaloIcon />
+                    <span className="sr-only">Zalo</span>
+                </a>
                 <Button asChild variant="ghost" size="icon" className="text-foreground group">
                   <a href="tel:0934038567" aria-label="Call Antcons">
                     <Phone className="h-5 w-5 transition-colors group-hover:text-primary"/>
