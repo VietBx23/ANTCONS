@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1581092446347-a8b2f159a7a6?ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcmNoaXRlY3R1cmFsJTIwYmx1ZXByaW50c3xlbnwwfHx8fDE2NzM5MjA0NjZ8MA&ixlib=rb-4.1.0&q=80&w=1920"
+        src="https://images.unsplash.com/photo-1542120526-89a702677a28?q=80&w=1920"
         alt="background with architectural blueprints"
         data-ai-hint="architectural blueprints"
       />
@@ -260,7 +260,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGVlbCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3MTI5MDYyODR8MA&ixlib=rb-4.1.0&q=80&w=1920"
+        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1920"
         alt="background with metal structure"
         data-ai-hint="metal structure"
       />
@@ -369,7 +369,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb25zdHJ1Y3Rpb24lMjBzaXRlJTIwYWVyaWFsfGVufDB8fHx8MTcxMjkwNjMwNnww&ixlib=rb-4.1.0&q=80&w=1920"
+        src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?q=80&w=1920"
         alt="background with construction site top view"
         data-ai-hint="construction site top view"
       />
@@ -429,7 +429,7 @@ export default function HomePage() {
       </section>
 
       <ParallaxBackground
-        src="https://images.unsplash.com/photo-1581092580425-c3c2e118c7f2?ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXJ8ZW58MHx8fHwxNzEyOTA2MzQ3fDA&ixlib=rb-4.1.0&q=80&w=1920"
+        src="https://images.unsplash.com/photo-1520095972714-909e91b038e8?q=80&w=1920"
         alt="background with construction worker"
         data-ai-hint="construction worker"
       />
@@ -559,6 +559,4 @@ export default function HomePage() {
     </div>
   );
 }
-    
-
     
