@@ -47,7 +47,7 @@ export function Header() {
            <div className="hidden sm:flex items-center gap-1">
                <Button asChild variant="ghost" size="icon" className="group">
                     <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
-                        <FacebookIcon className="w-5 h-5 text-foreground transition-colors group-hover:text-[#1877F2]" />
+                        <FacebookIcon className="w-6 h-6" />
                         <span className="sr-only">Facebook</span>
                     </a>
                 </Button>
