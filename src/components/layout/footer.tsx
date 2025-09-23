@@ -11,8 +11,8 @@ import { ParallaxBackground } from "../parallax-background";
 export function Footer() {
   const logoUrl = "https://static.wixstatic.com/media/9671d8_32bf14cba5e846c587e51a4df4e9e0c6~mv2.png";
   return (
-    <footer className="relative bg-secondary text-secondary-foreground border-t bg-gray-900 text-white">
-       <div className="absolute inset-0 bg-black/70 z-10" />
+    <footer className="relative bg-black text-white border-t">
+       <div className="absolute inset-0 bg-black/80 z-10" />
        <ParallaxBackground
           src="https://images.unsplash.com/photo-1581094369391-1a68aa03c8b5?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
           alt="Architectural drawing"

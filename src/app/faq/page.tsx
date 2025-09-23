@@ -11,6 +11,7 @@ import { faqs } from "@/lib/data";
 import placeholderImagesData from "@/lib/placeholder-images.json";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
+import { ParallaxBackground } from "@/components/parallax-background";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
 
@@ -52,6 +53,13 @@ export default function FAQPage() {
           </MotionDiv>
         </div>
       </section>
+
+      <ParallaxBackground
+        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="Construction site"
+        data-ai-hint="construction site"
+        className="py-0 h-64"
+      />
 
       <section>
         <div className="container px-4 md:px-6">
