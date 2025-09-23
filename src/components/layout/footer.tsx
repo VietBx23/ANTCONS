@@ -27,15 +27,15 @@ export function Footer() {
                 MST: 0318678245
             </p>
              <div className="flex gap-3 pt-2">
-                <Button asChild variant="ghost" size="icon" className="group rounded-full">
-                    <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
-                        <FacebookIcon className="w-8 h-8" />
+                <Button asChild variant="ghost" size="icon" className="group rounded-full hover:bg-transparent focus:bg-transparent p-0">
+                    <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer" className="block w-8 h-8">
+                        <FacebookIcon />
                         <span className="sr-only">Facebook</span>
                     </a>
                 </Button>
-                 <Button asChild variant="ghost" size="icon" className="group rounded-full">
-                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
-                        <ZaloIcon className="w-8 h-8" />
+                 <Button asChild variant="ghost" size="icon" className="group rounded-full hover:bg-transparent focus:bg-transparent p-0">
+                    <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer" className="block w-8 h-8">
+                        <ZaloIcon />
                         <span className="sr-only">Zalo</span>
                     </a>
                 </Button>

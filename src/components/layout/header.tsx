@@ -44,16 +44,16 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-1">
-           <div className="hidden sm:flex items-center gap-1">
-               <Button asChild variant="ghost" size="icon" className="group">
+           <div className="hidden sm:flex items-center gap-2">
+               <Button asChild variant="ghost" size="icon" className="group p-0 hover:bg-transparent w-7 h-7">
                     <a href="https://www.facebook.com/antcons" target="_blank" rel="noopener noreferrer">
-                        <FacebookIcon className="w-6 h-6" />
+                        <FacebookIcon />
                         <span className="sr-only">Facebook</span>
                     </a>
                 </Button>
-                 <Button asChild variant="ghost" size="icon" className="group">
+                 <Button asChild variant="ghost" size="icon" className="group p-0 hover:bg-transparent w-7 h-7">
                     <a href="https://zalo.me/0934038567" target="_blank" rel="noopener noreferrer">
-                        <ZaloIcon className="w-5 h-5 text-foreground transition-colors group-hover:text-[#0068FF]" />
+                        <ZaloIcon />
                         <span className="sr-only">Zalo</span>
                     </a>
                 </Button>
