@@ -2,7 +2,7 @@
   "placeholderImages": [
     {
       "id": "hero-slide-1",
-      "title": "Kiến Tạo Tương Lai,<br /><span class=\"text-primary\">Xây Dựng Đẳng Cấp</span>",
+      "title": "Kiến Tạo Tương Lai<br /><span class=\"text-primary\">Xây Dựng Đẳng Cấp</span>",
       "description": "Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự án, từ thiết kế đến thi công hoàn thiện.",
       "alt": "A wide shot of a modern building under construction against a clear sky, showcasing architectural progress.",
       "imageUrl": "https://images.unsplash.com/photo-1494523257926-2a9c37a63b9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTg1OTYwNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -10,7 +10,7 @@
     },
     {
       "id": "hero-slide-2",
-      "title": "Uy Tín Làm Nên Thương Hiệu,<br /><span class=\"text-primary\">Chất Lượng Tạo Dựng Niềm Tin</span>",
+      "title": "Uy Tín Làm Nên Thương Hiệu<br /><span class=\"text-primary\">Chất Lượng Tạo Dựng Niềm Tin</span>",
       "description": "Chúng tôi cam kết mang đến những công trình vượt trội, bền vững với thời gian và đáp ứng mọi kỳ vọng của khách hàng.",
       "alt": "High-angle view of a team of architects and engineers working on a construction site.",
       "imageUrl": "https://images.unsplash.com/photo-1708288601954-e4d39ce72ba8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcmNoaXRlY3RzJTIwc2l0ZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -18,7 +18,7 @@
     },
     {
       "id": "hero-slide-3",
-      "title": "Biến Tầm Nhìn Thành Hiện Thực,<br /><span class=\"text-primary\">Kiến Tạo Không Gian Sống Mơ Ước</span>",
+      "title": "Biến Tầm Nhìn Thành Hiện Thực<br /><span class=\"text-primary\">Kiến Tạo Không Gian Sống Mơ Ước</span>",
       "description": "Từ bản vẽ đến thực tế, Antcons đồng hành cùng bạn để tạo nên những không gian sống và làm việc đẳng cấp, tinh tế.",
       "alt": "A dramatic shot of a crane lifting materials on a skyscraper construction project at sunset.",
       "imageUrl": "https://images.unsplash.com/photo-1568920166392-66f03f58c559?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjcmFuZSUyMHN1bnNldHxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",

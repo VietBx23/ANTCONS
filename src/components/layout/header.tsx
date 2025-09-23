@@ -73,10 +73,7 @@ export function Header() {
                       ANT<span className="text-primary">CONS</span>
                     </span>
                   </Link>
-                   <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
-                    <X className="h-6 w-6" />
-                    <span className="sr-only">Đóng menu</span>
-                   </Button>
+                   {/* This button was removed as SheetContent already provides a close button */}
                 </div>
                 <nav className="flex-1 space-y-2 p-4">
                   {navLinks.map((link) => (
