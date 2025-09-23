@@ -235,6 +235,84 @@ export const projects = [
           location: "Đà Nẵng",
       },
       images: ["project-office-2", "project-office-1", "service-management", "news-2", "project-infra-2"]
+  },
+  {
+    title: "Biệt thự Vườn Nhiệt Đới",
+    slug: "biet-thu-vuon-nhiet-doi",
+    category: "Nhà ở & biệt thự",
+    imageId: "project-new-1",
+    description: "Một không gian sống xanh mát, hòa mình với thiên nhiên ngay giữa lòng đô thị. Dự án này tập trung vào việc tạo ra các mảng xanh, hồ nước và không gian mở, mang lại cảm giác thư thái và trong lành. Antcons đã thực hiện từ khâu thiết kế cảnh quan đến thi công hoàn thiện, sử dụng các vật liệu thân thiện môi trường và giải pháp thông gió tự nhiên, giúp tiết kiệm năng lượng và nâng cao chất lượng sống.",
+    info: {
+      area: "600 m²",
+      duration: "14 tháng",
+      location: "TP. Thủ Đức, TP.HCM",
+    },
+    images: ["project-new-1", "project-new-2", "service-design", "hero-slide-1", "service-interior"]
+  },
+  {
+    title: "Nhà xưởng Bao bì Delta",
+    slug: "nha-xuong-bao-bi-delta",
+    category: "Công trình công nghiệp",
+    imageId: "project-new-3",
+    description: "Dự án nhà xưởng sản xuất bao bì với quy mô lớn, yêu cầu tiến độ nhanh và tối ưu hóa chi phí. Antcons đã áp dụng giải pháp nhà thép tiền chế kết hợp hệ thống panel cách nhiệt, giúp rút ngắn thời gian thi công đáng kể. Hệ thống thông gió và chiếu sáng được thiết kế khoa học, tạo môi trường làm việc an toàn, hiệu quả cho công nhân và đáp ứng các tiêu chuẩn sản xuất công nghiệp hiện đại.",
+    info: {
+      area: "15,000 m²",
+      duration: "9 tháng",
+      location: "KCN Long Hậu, Long An",
+    },
+    images: ["project-new-3", "project-industrial-2", "service-construction", "hero-slide-1", "about-story"]
+  },
+  {
+    title: "Nhà phố Phong cách Tối giản",
+    slug: "nha-pho-phong-cach-toi-gian",
+    category: "Nhà ở & biệt thự",
+    imageId: "project-new-4",
+    description: "Một dự án cải tạo toàn diện nhà phố cũ thành không gian sống hiện đại, tinh tế theo phong cách tối giản (minimalism). Chúng tôi tập trung vào việc loại bỏ các chi tiết thừa, sử dụng các gam màu trung tính và tối ưu hóa công năng trong từng mét vuông. Giải pháp giếng trời và các vách kính lớn được đưa vào để giải quyết vấn đề thiếu sáng, tạo ra một ngôi nhà tràn ngập ánh sáng tự nhiên và thông thoáng.",
+    info: {
+      area: "250 m²",
+      duration: "6 tháng",
+      location: "Quận Bình Thạnh, TP.HCM",
+    },
+    images: ["project-new-4", "project-new-5", "service-renovation", "service-interior", "hero-slide-3"]
+  },
+  {
+    title: "Tổ hợp Văn phòng & Thương mại Connect",
+    slug: "van-phong-thuong-mai-connect",
+    category: "Cao ốc văn phòng",
+    imageId: "project-new-6",
+    description: "Dự án Connect là một tòa nhà phức hợp hiện đại, kết hợp không gian làm việc chung (co-working), văn phòng truyền thống và các cửa hàng bán lẻ. Antcons đã đảm nhiệm vai trò tổng thầu thi công, áp dụng các giải pháp kết cấu linh hoạt để dễ dàng phân chia không gian. Mặt tiền tòa nhà sử dụng hệ lam nhôm trang trí, vừa tạo điểm nhấn kiến trúc độc đáo, vừa có tác dụng chắn nắng, giảm nhiệt hiệu quả.",
+    info: {
+      area: "8,500 m²",
+      duration: "20 tháng",
+      location: "Quận 3, TP.HCM",
+    },
+    images: ["project-new-6", "project-office-1", "service-management", "hero-slide-2", "about-main"]
+  },
+  {
+    title: "Resort nghỉ dưỡng The Coast",
+    slug: "resort-nghi-duong-the-coast",
+    category: "Hạ tầng & công cộng",
+    imageId: "project-new-7",
+    description: "Xây dựng khu nghỉ dưỡng ven biển đẳng cấp 5 sao, bao gồm các bungalow, biệt thự và khu tiện ích chung như nhà hàng, spa, hồ bơi. Thách thức của dự án là thi công trên nền đất cát và chịu ảnh hưởng của khí hậu biển. Antcons đã sử dụng các giải pháp móng đặc biệt và vật liệu chống ăn mòn cao cấp để đảm bảo sự bền vững của công trình. Kiến trúc hòa hợp với cảnh quan thiên nhiên, mang lại trải nghiệm nghỉ dưỡng đích thực.",
+    info: {
+      area: "5 hecta",
+      duration: "28 tháng",
+      location: "Hồ Tràm, Bà Rịa - Vũng Tàu",
+    },
+    images: ["project-new-7", "project-new-8", "project-infra-1", "project-residential-1", "hero-slide-1"]
+  },
+  {
+    title: "Nhà máy Dược phẩm Mediphar",
+    slug: "nha-may-duoc-pham-mediphar",
+    category: "Công trình công nghiệp",
+    imageId: "project-new-9",
+    description: "Một dự án đặc thù với các yêu cầu cực kỳ nghiêm ngặt về phòng sạch cấp độ cao (chuẩn GMP-WHO) và hệ thống kiểm soát môi trường. Antcons đã tư vấn và thi công toàn bộ hệ thống HVAC, xử lý không khí và kiểm soát áp suất, đảm bảo môi trường sản xuất vô trùng tuyệt đối. Sự chính xác trong từng chi tiết thi công đã giúp dự án đạt được chứng nhận quốc tế, khẳng định năng lực của Antcons trong lĩnh vực xây dựng chuyên biệt.",
+    info: {
+      area: "18,000 m²",
+      duration: "16 tháng",
+      location: "Khu Công nghệ cao, TP.HCM",
+    },
+    images: ["project-new-9", "project-industrial-1", "service-construction", "hero-slide-2", "project-industrial-2"]
   }
 ];
 
@@ -407,9 +485,7 @@ export const commitments = [
   },
   {
     icon: LifeBuoy,
-    title: "Tư vấn miễn phí trọn đời",
-    description: "Sẵn sàng hỗ trợ, tư vấn mọi vấn đề liên quan đến công trình ngay cả sau khi đã hết thời gian bảo hành.",
+    title: "Hỗ trợ tận tâm 24/7",
+    description: "Luôn sẵn sàng lắng nghe và giải quyết mọi thắc mắc, vấn đề của khách hàng một cách nhanh chóng và hiệu quả.",
   },
 ];
-
-    
