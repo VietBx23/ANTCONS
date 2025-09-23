@@ -1,16 +1,31 @@
 
 import { Mail, Phone, MapPin } from "lucide-react";
+import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { ContactForm } from "./contact-form";
 import { MotionDiv } from "@/components/motion-div";
 import { variants } from "@/lib/animations";
+import placeholderImagesData from "@/lib/placeholder-images.json";
+
+const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function ContactPage() {
+  const heroImage = placeholderImages.find(img => img.id === 'wood-bg');
+
   return (
     <div className="bg-background">
-      <section className="bg-secondary">
-        <div className="container px-4 md:px-6 py-16 text-center">
+      <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
+        <div className="absolute inset-0 bg-black/60 z-10" />
+        <Image
+          src={heroImage?.imageUrl || "https://picsum.photos/seed/contact-hero/1920/1080"}
+          alt="Construction worker"
+          data-ai-hint="construction worker"
+          fill
+          className="object-cover"
+          priority
+        />
+        <div className="container relative z-20 px-4 md:px-6">
            <MotionDiv 
             initial="hidden"
             animate="visible"
@@ -23,7 +38,7 @@ export default function ContactPage() {
               </h1>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
+              <p className="mx-auto max-w-[700px] text-white/90 md:text-xl mt-4">
                 Sẵn sàng lắng nghe và tư vấn giải pháp tối ưu nhất cho dự án của bạn.
               </p>
             </MotionDiv>

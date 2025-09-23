@@ -13,6 +13,8 @@ import { projects, projectCategories } from "@/lib/data";
 import { motion, AnimatePresence } from "framer-motion";
 import placeholderImagesData from "@/lib/placeholder-images.json";
 import { Calendar, Maximize, MapPin, Search } from "lucide-react";
+import { MotionDiv } from "@/components/motion-div";
+import { variants } from "@/lib/animations";
 
 const placeholderImages = placeholderImagesData.placeholderImages;
 const PROJECTS_PER_PAGE = 6;
@@ -21,6 +23,8 @@ export default function ProjectsPage() {
   const [activeCategory, setActiveCategory] = useState("Tất cả");
   const [searchTerm, setSearchTerm] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
+
+  const heroImage = placeholderImages.find(img => img.id === 'metal-bg');
 
   const filteredProjects = useMemo(() => {
     let allProjects = projects;
@@ -48,25 +52,35 @@ export default function ProjectsPage() {
 
   return (
     <div className="bg-background">
-      <section className="bg-secondary">
-        <div className="container px-4 md:px-6 py-16 text-center">
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl"
+      <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
+        <div className="absolute inset-0 bg-black/60 z-10" />
+        <Image
+          src={heroImage?.imageUrl || "https://picsum.photos/seed/projects-hero/1920/1080"}
+          alt="Crane at a construction site"
+          data-ai-hint="crane construction"
+          fill
+          className="object-cover"
+          priority
+        />
+        <div className="container relative z-20 px-4 md:px-6">
+          <MotionDiv 
+            initial="hidden"
+            animate="visible"
+            transition={{ staggerChildren: 0.2 }}
+            className="max-w-4xl mx-auto space-y-4"
           >
-            Dự Án Của Chúng Tôi
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4"
-          >
-            Khám phá những công trình chất lượng, đa dạng mà Antcons đã kiến
-            tạo.
-          </motion.p>
+            <MotionDiv variants={variants}>
+              <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+                Dự Án Của Chúng Tôi
+              </h1>
+            </MotionDiv>
+            <MotionDiv variants={variants}>
+              <p className="mx-auto max-w-[700px] text-white/90 md:text-xl">
+                Khám phá những công trình chất lượng, đa dạng mà Antcons đã kiến
+                tạo.
+              </p>
+            </MotionDiv>
+          </MotionDiv>
         </div>
       </section>
 

@@ -13,13 +13,21 @@ import { variants } from "@/lib/animations";
 const placeholderImages = placeholderImagesData.placeholderImages;
 
 export default function NewsPage() {
-  const featuredArticle = newsArticles[0];
-  const otherArticles = newsArticles.slice(1);
+  const heroImage = placeholderImages.find(img => img.id === 'blueprint-bg');
 
   return (
     <div className="bg-background">
-      <section className="bg-secondary">
-        <div className="container px-4 md:px-6 py-16 text-center">
+      <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
+        <div className="absolute inset-0 bg-black/60 z-10" />
+        <Image
+          src={heroImage?.imageUrl || "https://picsum.photos/seed/news-hero/1920/1080"}
+          alt="Construction tools"
+          data-ai-hint="construction tools"
+          fill
+          className="object-cover"
+          priority
+        />
+        <div className="container relative z-20 px-4 md:px-6">
           <MotionDiv 
             initial="hidden"
             animate="visible"
@@ -32,7 +40,7 @@ export default function NewsPage() {
               </h1>
             </MotionDiv>
             <MotionDiv variants={variants}>
-              <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
+              <p className="mx-auto max-w-[700px] text-white/90 md:text-xl">
                 Cập nhật những tin tức mới nhất và kiến thức chuyên sâu về ngành xây dựng và kiến trúc.
               </p>
             </MotionDiv>
