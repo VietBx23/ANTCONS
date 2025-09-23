@@ -30,5 +30,3 @@ export function ParallaxBackground({ src, alt, className, 'data-ai-hint': dataAi
     </div>
   );
 }
-
-    

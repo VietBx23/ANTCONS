@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -6,7 +5,7 @@
       "title": "Kiến Tạo Tương Lai,<br /><span class=\"text-primary\">Xây Dựng Đẳng Cấp</span>",
       "description": "Giải pháp xây dựng chuyên nghiệp, uy tín và bền vững cho mọi dự án, từ thiết kế đến thi công hoàn thiện.",
       "alt": "A wide shot of a modern building under construction against a clear sky, showcasing architectural progress.",
-      "imageUrl": "https://picsum.photos/seed/construction-site/1920/1080",
+      "imageUrl": "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTg1OTYwNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "building construction"
     },
     {
@@ -14,7 +13,7 @@
       "title": "Uy Tín Làm Nên Thương Hiệu,<br /><span class=\"text-primary\">Chất Lượng Tạo Dựng Niềm Tin</span>",
       "description": "Chúng tôi cam kết mang đến những công trình vượt trội, bền vững với thời gian và đáp ứng mọi kỳ vọng của khách hàng.",
       "alt": "High-angle view of a team of architects and engineers working on a construction site.",
-      "imageUrl": "https://picsum.photos/seed/architect-team/1920/1080",
+      "imageUrl": "https://images.unsplash.com/photo-1615725475020-1f7625d5ac72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmNoaXRlY3RzJTIwc2l0ZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "architects site"
     },
     {
@@ -22,193 +21,193 @@
       "title": "Biến Tầm Nhìn Thành Hiện Thực,<br /><span class=\"text-primary\">Kiến Tạo Không Gian Sống Mơ Ước</span>",
       "description": "Từ bản vẽ đến thực tế, Antcons đồng hành cùng bạn để tạo nên những không gian sống và làm việc đẳng cấp, tinh tế.",
       "alt": "A dramatic shot of a crane lifting materials on a skyscraper construction project at sunset.",
-      "imageUrl": "https://picsum.photos/seed/crane-sunset/1920/1080",
+      "imageUrl": "https://images.unsplash.com/photo-1629025191802-e3c41b371639?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3JhbmUlMjBzdW5zZXR8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "crane sunset"
     },
     {
       "id": "project-residential-1",
       "description": "Exterior of a luxurious modern house with a swimming pool.",
-      "imageUrl": "https://picsum.photos/seed/luxury-house/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1544984243-ec57ea16fe25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBob3VzZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury house"
     },
     {
       "id": "project-residential-2",
       "description": "Minimalist living room with designer furniture.",
-      "imageUrl": "https://picsum.photos/seed/minimalist-living/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1567016376408-0226e4d0c1ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU4NTkzMDgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "minimalist interior"
     },
     {
       "id": "project-office-1",
       "description": "A modern corporate building with a glass facade reflecting the sky.",
-      "imageUrl": "https://picsum.photos/seed/corporate-building/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1641760372370-1c86b2f38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3Jwb3JhdGUlMjBidWlsZGluZ3xlbnwwfHx8fDE3NTg1OTEyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "corporate building"
     },
     {
       "id": "project-office-2",
       "description": "An open-plan office with contemporary design and natural light.",
-      "imageUrl": "https://picsum.photos/seed/modern-office/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1571624436279-b272aff752b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzU4NTg4NTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "modern office"
     },
     {
       "id": "project-industrial-1",
       "description": "A large, clean, and modern industrial warehouse interior.",
-      "imageUrl": "https://picsum.photos/seed/modern-warehouse/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1726866492047-7f9516558c6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjB3YXJlaG91c2V8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "modern warehouse"
     },
     {
       "id": "project-industrial-2",
       "description": "Automated production line in a high-tech factory.",
-      "imageUrl": "https://picsum.photos/seed/hitech-factory/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1579784340946-55a7bbd51d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoaWdodGVjaCUyMGZhY3Rvcnl8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "hightech factory"
     },
     {
       "id": "project-infra-1",
       "description": "An elegantly designed modern bridge at twilight.",
-      "imageUrl": "https://picsum.photos/seed/modern-bridge/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1738938592340-028bd0b9d941?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBicmlkZ2V8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "modern bridge"
     },
     {
       "id": "project-infra-2",
       "description": "A clean and well-lit modern subway station.",
-      "imageUrl": "https://picsum.photos/seed/subway-station/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1544455665-89d8ee280cfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdWJ3YXklMjBzdGF0aW9ufGVufDB8fHx8MTc1ODYwNTk4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "subway station"
     },
     {
       "id": "testimonial-1",
       "description": "A professionally dressed man smiling.",
-      "imageUrl": "https://picsum.photos/seed/client-man/100/100",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1573603867003-89f5fd7a7576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwbWFufGVufDB8fHx8MTc1ODU4Nzg4MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "professional man"
     },
     {
       "id": "testimonial-2",
       "description": "A confident businesswoman in a modern office.",
-      "imageUrl": "https://picsum.photos/seed/business-woman/100/100",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMHdvbWFufGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "business woman"
     },
     {
       "id": "testimonial-3",
       "description": "A smiling senior executive.",
-      "imageUrl": "https://picsum.photos/seed/senior-executive/100/100",
+      "imageUrl": "https://images.unsplash.com/photo-1584940120743-8981ca35b012?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzZW5pb3IlMjBleGVjdXRpdmV8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "senior executive"
     },
     {
       "id": "partner-vingroup",
       "description": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://picsum.photos/seed/logo1/140/60",
+      "imageUrl": "https://images.unsplash.com/photo-1549924231-f129b911e442?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTg1ODMxOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "company logo"
     },
     {
       "id": "partner-novaland",
       "description": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://picsum.photos/seed/logo2/140/60",
+      "imageUrl": "https://images.unsplash.com/photo-1545231027-637d2f6210f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxicmFuZCUyMGxvZ298ZW58MHx8fHwxNzU4NTg5ODM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "brand logo"
     },
     {
       "id": "partner-sungroup",
       "description": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://picsum.photos/seed/logo3/140/60",
+      "imageUrl": "https://images.unsplash.com/photo-1661348027215-08382c6628ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NTg1ODQ2OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tech logo"
     },
     {
       "id": "partner-other1",
       "description": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://picsum.photos/seed/logo4/140/60",
+      "imageUrl": "https://images.unsplash.com/photo-1639603683079-7398c604497a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTg1OTMyNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "finance logo"
     },
     {
       "id": "partner-other2",
       "description": "Placeholder for a corporate partner logo.",
-      "imageUrl": "https://picsum.photos/seed/logo5/140/60",
+      "imageUrl": "https://images.unsplash.com/photo-1737804719022-f70a238a65ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnbG9iYWwlMjBsb2dvfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "global logo"
     },
     {
       "id": "team-1",
       "description": "A handsome, experienced male leader in his office.",
-      "imageUrl": "https://picsum.photos/seed/male-leader/400/400",
+      "imageUrl": "https://images.unsplash.com/photo-1581961481337-ff5b6980c4b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwbGVhZGVyfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male leader"
     },
     {
       "id": "team-2",
       "description": "A creative female architect with a warm smile.",
-      "imageUrl": "https://picsum.photos/seed/female-architect/400/400",
+      "imageUrl": "https://images.unsplash.com/photo-1667400104797-132f6be037ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmZW1hbGUlMjBhcmNoaXRlY3R8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "female architect"
     },
     {
       "id": "team-3",
       "description": "A focused male project manager at a construction site.",
-      "imageUrl": "https://picsum.photos/seed/male-manager/400/400",
+      "imageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9qZWN0JTIwbWFuYWdlcnxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "project manager"
     },
     {
       "id": "team-4",
       "description": "A stylish female head of engineering.",
-      "imageUrl": "https://picsum.photos/seed/female-head/400/400",
+      "imageUrl": "https://images.unsplash.com/photo-1573496358961-3c82861ab8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NTg1ODY0NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "professional woman"
     },
     {
       "id": "service-design",
       "description": "A detailed architectural model on a desk.",
-      "imageUrl": "https://picsum.photos/seed/arch-model/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1618284182358-e503ae2127b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcmNoaXRlY3R1cmFsJTIwbW9kZWx8ZW58MHx8fHwxNzU4NjA4MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "architectural model"
     },
     {
       "id": "service-construction",
       "description": "A high-rise building under construction against a blue sky.",
-      "imageUrl": "https://picsum.photos/seed/building-construction/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1693639385915-d7a7ddefe8e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTg1OTYwNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "building construction"
     },
     {
       "id": "service-interior",
       "description": "A beautifully designed modern living room interior.",
-      "imageUrl": "https://picsum.photos/seed/modern-interior/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1648536474504-7bbf8a1ee3ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NTg2MDEwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "modern interior"
     },
     {
       "id": "service-consulting",
       "description": "Two engineers in hard hats reviewing blueprints on-site.",
-      "imageUrl": "https://picsum.photos/seed/engineers-reviewing/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1581092335331-5e00ac65e934?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbmdpbmVlcnMlMjBibHVlcHJpbnRzfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "engineers blueprints"
     },
     {
       "id": "service-management",
       "description": "A group of professionals in a bright, modern meeting room.",
-      "imageUrl": "https://picsum.photos/seed/pro-meeting/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzU4NTg1NjE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "business meeting"
     },
     {
       "id": "service-renovation",
       "description": "A stylishly renovated kitchen with new appliances.",
-      "imageUrl": "https://picsum.photos/seed/kitchen-reno/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1484154218962-a197022b5858?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxraXRjaGVuJTIwcmVub3ZhdGlvbnxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "kitchen renovation"
     },
     {
       "id": "news-1",
       "description": "An innovative building with a sustainable green roof.",
-      "imageUrl": "https://picsum.photos/seed/sustainable-roof/400/250",
+      "imageUrl": "https://images.unsplash.com/photo-1556983852-43bf21186b2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmVlbiUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "green architecture"
     },
     {
       "id": "news-2",
       "description": "A close-up of a 3D printer creating an architectural model.",
-      "imageUrl": "https://picsum.photos/seed/3d-printing-arch/400/250",
+      "imageUrl": "https://images.unsplash.com/photo-1611505982706-9ebc79e5d3f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHwzZCUyMHByaW50aW5nfGVufDB8fHx8MTc1ODYwODE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "3d printing"
     },
     {
       "id": "news-3",
       "description": "A firm handshake in front of construction blueprints.",
-      "imageUrl": "https://picsum.photos/seed/construction-handshake/400/250",
+      "imageUrl": "https://images.unsplash.com/photo-1686771416282-3888ddaf249b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3NTg2MDgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "business handshake"
     },
     {
       "id": "about-story",
       "description": "A diverse team of professionals collaborating around a table with blueprints.",
-      "imageUrl": "https://picsum.photos/seed/team-collaboration/600/800",
+      "imageUrl": "https://images.unsplash.com/photo-1566140967404-b8b3932483f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVhbSUyMGNvbGxhYm9yYXRpb258ZW58MHx8fHwxNzU4NTg1MzIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "team collaboration"
     },
     {
       "id": "about-main",
       "description": "A diverse team of professionals collaborating around a table with blueprints.",
-      "imageUrl": "https://picsum.photos/seed/about-main/600/800",
+      "imageUrl": "https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3NTg1NzMzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "team meeting"
     },
     {
@@ -237,5 +236,3 @@
     }
   ]
 }
-
-    

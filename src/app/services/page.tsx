@@ -64,7 +64,7 @@ export default function ServicesPage() {
                       {service.title}
                     </h2>
                     <p className="text-muted-foreground text-lg">
-                      {service.details}
+                      {service.description}
                     </p>
                     <Button asChild>
                       <Link href={`/services/${service.slug}`}>

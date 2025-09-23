@@ -82,7 +82,7 @@ export default function ContactPage() {
                             <div>
                                 <h3 className="font-semibold">Email hỗ trợ</h3>
                                 <a href="mailto:antcons68@gmail.com" className="text-muted-foreground hover:text-primary">antcons68@gmail.com</a>
-                                <p className="text-sm text-muted-foreground mt-1">Để ứng tuyển, vui lòng gửi CV về địa chỉ email này.</p>
+                                <p className="text-sm text-muted-foreground mt-1">Để ứng tuyển, vui lòng gửi CV về địa chỉ này.</p>
                             </div>
                         </div>
                     </div>
